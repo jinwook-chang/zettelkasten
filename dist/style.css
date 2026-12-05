@@ -125,7 +125,6 @@ dialog::backdrop { background: #201c16ad; }
   .grid { grid-template-columns: 1fr; }
   .entry:nth-child(n) { padding: 15px 0; border-right: 0; }
   .quote { font-size: 1.47rem; }
-  .card .quote + .quote { font-size: 1.17rem; }
   dialog { padding-inline: 15px; }
 }
 @media (max-width: 350px) {
