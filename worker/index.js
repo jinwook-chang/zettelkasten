@@ -1,3 +1,5 @@
+import { syncGithubHighlight } from './github-highlights.js';
+
 function highlightResponse(body, status = 200) {
   return Response.json(body, { status, headers: { 'Cache-Control': 'private, no-store' } });
 }
@@ -78,20 +80,26 @@ async function handleHighlights(request, env, url) {
   }
 
   const key = prefix + input.part;
+  const reset = request.method === 'DELETE';
+  const phrase = reset ? '' : input.phrase;
 
-  if (request.method === 'DELETE') {
+  if (Object(phrase) === phrase || String(phrase) !== phrase || phrase.length > 3000) {
+    return highlightResponse({ error: 'Invalid highlight' }, 400);
+  }
+
+  if (env.GITHUB_HIGHLIGHTS_TOKEN) {
+    const result = await syncGithubHighlight(env.GITHUB_HIGHLIGHTS_TOKEN, card, input.part, phrase, reset);
+
+    if (result.error) return highlightResponse({ error: result.error }, result.status);
+  }
+
+  if (reset) {
     await env.BUCKET.delete(key);
   } else {
-    const phrase = input.phrase;
-
-    if (Object(phrase) === phrase || String(phrase) !== phrase || phrase.length > 3000) {
-      return highlightResponse({ error: 'Invalid highlight' }, 400);
-    }
-
     await env.BUCKET.put(key, phrase);
   }
 
-  return highlightResponse({ saved: true });
+  return highlightResponse({ saved: true, githubSynced: Boolean(env.GITHUB_HIGHLIGHTS_TOKEN) });
 }
 
 export default {

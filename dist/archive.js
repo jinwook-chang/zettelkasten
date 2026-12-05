@@ -338,7 +338,9 @@ async function saveHighlight(reset) {
       body: JSON.stringify({ part, phrase })
     });
 
-    if (!response.ok) throw new Error('Failed to save highlight');
+    const result = await response.json();
+
+    if (!response.ok) throw new Error(result.error || 'Failed to save highlight');
 
     const saved = indexHighlights.get(screen.card) ?? new Map();
 
@@ -367,9 +369,10 @@ async function saveHighlight(reset) {
     selectedText = null;
     setHighlightEditor(false);
     editHighlight.disabled = false;
+    editHighlight.textContent = result.githubSynced ? 'Edit highlight' : 'Saved on site only · Edit highlight';
     editHighlight.focus({ preventScroll: true });
-  } catch {
-    if (currentReading === screen) highlightError.textContent = 'The highlight could not be saved. Try again.';
+  } catch (error) {
+    if (currentReading === screen) highlightError.textContent = error.message || 'The highlight could not be saved. Try again.';
   } finally {
     for (const button of buttons) button.disabled = false;
 

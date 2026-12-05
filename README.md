@@ -13,3 +13,5 @@ npm run lint
 English is the default reading language. Korean translations are kept alongside the source excerpts in the card Markdown. The archive displays English or Korean passages. When a source is in another language, its original-language edition remains accessible through the source link.
 
 Highlight edits are scoped to a signed-in Sites account and saved in the server's R2 bucket. The deployed Worker needs an R2 binding named `BUCKET` and Sites-provided authentication. GitHub contains the editorial defaults in Markdown. The personal overrides are stored by the Site.
+
+To enable public highlight commits, set the private Sites runtime secret `GITHUB_HIGHLIGHTS_TOKEN` to a credential with Contents read/write access to `jinwook-chang/zettelkasten` only. Restart or redeploy if Sites requires it for changes to take effect. GitHub edits affect only the selected Markdown passage and use the current file's SHA, so concurrent content changes are preserved. Without the secret the site explicitly reports a site-only save.

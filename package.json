@@ -2,7 +2,7 @@
   "name": "zettelkasten",
   "private": true,
   "scripts": {
-    "lint": "oxlint dist/archive.js scripts/build-cards.mjs scripts/build-worker.mjs worker/index.js",
+    "lint": "oxlint dist/archive.js scripts/build-cards.mjs scripts/build-worker.mjs worker/",
     "build": "node scripts/build-cards.mjs && node scripts/build-worker.mjs"
   },
   "devDependencies": {

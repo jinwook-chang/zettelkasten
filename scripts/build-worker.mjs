@@ -49,8 +49,9 @@ const assets = [...paths, ...frontend.map(versioned)].map(path => {
   return ['/' + path, [type, source.toString('base64')]];
 });
 
-const worker = readFileSync(new URL('../worker/index.js', import.meta.url), 'utf8');
+const github = readFileSync(new URL('../worker/github-highlights.js', import.meta.url), 'utf8').replace('export async function syncGithubHighlight', 'async function syncGithubHighlight');
+const worker = readFileSync(new URL('../worker/index.js', import.meta.url), 'utf8').replace(/^import .*\n/, '');
 
 mkdirSync(new URL('server/', directory), { recursive: true });
 
-writeFileSync(new URL('server/index.js', directory), 'const assets = new Map(' + JSON.stringify(assets) + ');\n' + worker);
+writeFileSync(new URL('server/index.js', directory), 'const assets = new Map(' + JSON.stringify(assets) + ');\n' + github + '\n' + worker);
