@@ -2,28 +2,63 @@ function highlightResponse(body, status = 200) {
   return Response.json(body, { status, headers: { 'Cache-Control': 'private, no-store' } });
 }
 
+async function readHighlights(bucket, prefix, pattern) {
+  const entries = [];
+  let cursor;
+
+  do {
+    const page = await bucket.list({ prefix, cursor });
+
+    const objects = await Promise.all(page.objects.map(async ({ key }) => {
+      const part = key.slice(prefix.length);
+
+      if (pattern && !pattern.test(part)) return null;
+
+      const object = await bucket.get(key);
+
+      return object ? [part, await object.text()] : null;
+    }));
+
+    for (const object of objects) {
+      if (object) entries.push(object);
+    }
+
+    cursor = page.truncated ? page.cursor : undefined;
+  } while (cursor);
+
+  return entries;
+}
+
 async function handleHighlights(request, env, url) {
   const user = request.headers.get('oai-authenticated-user-id');
   const card = url.searchParams.get('card');
 
   if (!user) return highlightResponse({ error: 'Sign-in required' }, 401);
 
-  if (!card || !/^[a-z0-9-]{1,80}$/.test(card)) return highlightResponse({ error: 'Invalid card' }, 400);
-
   if (!env.BUCKET) return highlightResponse({ error: 'Highlight storage is unavailable' }, 503);
 
-  const prefix = 'highlights/v1/' + encodeURIComponent(user) + '/' + card + '/';
+  const userPrefix = 'highlights/v1/' + encodeURIComponent(user) + '/';
+
+  if (request.method === 'GET' && card === null) {
+    const entries = await readHighlights(env.BUCKET, userPrefix, /^[a-z0-9-]{1,80}\/english-[01]$/);
+    const cards = new Map();
+
+    for (const [key, phrase] of entries) {
+      const [id, part] = key.split('/');
+      const saved = cards.get(id) ?? {};
+      saved[part] = phrase;
+      cards.set(id, saved);
+    }
+
+    return highlightResponse(Object.fromEntries(cards));
+  }
+
+  if (!card || !/^[a-z0-9-]{1,80}$/.test(card)) return highlightResponse({ error: 'Invalid card' }, 400);
+
+  const prefix = userPrefix + card + '/';
 
   if (request.method === 'GET') {
-    const { objects } = await env.BUCKET.list({ prefix });
-
-    const data = await Promise.all(objects.map(async item => {
-      const object = await env.BUCKET.get(item.key);
-
-      return object ? [item.key.slice(prefix.length), await object.text()] : null;
-    }));
-
-    return highlightResponse(Object.fromEntries(data.flatMap(item => item ? [item] : [])));
+    return highlightResponse(Object.fromEntries(await readHighlights(env.BUCKET, prefix)));
   }
 
   if (request.method !== 'PUT' && request.method !== 'DELETE') {

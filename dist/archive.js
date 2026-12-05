@@ -21,6 +21,8 @@ let currentReading = null;
 let selectedText = null;
 let highlights = new Map();
 const readingParts = new Map();
+const indexHighlights = new Map();
+const visibleQuotes = new Map();
 const grid = document.querySelector('#grid');
 const filters = document.querySelector('#filters');
 const search = document.querySelector('#search');
@@ -252,10 +254,36 @@ function highlightRequest(card) {
   return '/api/highlights?card=' + encodeURIComponent(card);
 }
 
+function updateIndexQuotes(card) {
+  const saved = indexHighlights.get(card);
+
+  for (const [index, { element, item }] of (visibleQuotes.get(card) || []).entries()) {
+    const phrase = saved?.get('english-' + index);
+    element.textContent = phrase === '' ? plainText(item.excerpt || item.text) : phrase ?? item.text;
+  }
+}
+
+async function loadIndexHighlights() {
+  try {
+    const response = await fetch('/api/highlights', { cache: 'no-store' });
+
+    if (!response.ok) return;
+
+    for (const [card, saved] of Object.entries(await response.json())) {
+      if (indexHighlights.has(card)) continue;
+
+      indexHighlights.set(card, new Map(Object.entries(saved)));
+      updateIndexQuotes(card);
+    }
+  } catch {
+    // The editorial excerpts are available even if saved highlights cannot load.
+  }
+}
+
 async function show(entry) {
   const screen = { entry, card: articleId(entry) };
   currentReading = screen;
-  highlights.clear();
+  highlights = new Map(indexHighlights.get(screen.card));
   selectedText = null;
   setHighlightEditor(false);
   editHighlight.hidden = !screen.card;
@@ -277,8 +305,9 @@ async function show(entry) {
     if (currentReading !== screen || !detail.open) return;
 
     highlights = new Map(Object.entries(saved));
-
-    if (highlights.size) renderDetail(entry);
+    indexHighlights.set(screen.card, highlights);
+    updateIndexQuotes(screen.card);
+    renderDetail(entry);
 
     editHighlight.disabled = false;
   } catch {
@@ -317,13 +346,20 @@ async function saveHighlight(reset) {
 
     if (!response.ok) throw new Error('Failed to save highlight');
 
-    if (currentReading !== screen || !detail.open) return;
+    const saved = indexHighlights.get(screen.card) ?? new Map();
 
     if (reset) {
-      highlights.delete(part);
+      saved.delete(part);
     } else {
-      highlights.set(part, phrase);
+      saved.set(part, phrase);
     }
+
+    indexHighlights.set(screen.card, saved);
+    updateIndexQuotes(screen.card);
+
+    if (currentReading !== screen || !detail.open) return;
+
+    highlights = saved;
 
     const scroll = detail.scrollTop;
     const openSections = [...details.querySelectorAll('details')].map(section => section.open);
@@ -406,6 +442,7 @@ function render() {
 
   count.textContent = entries.length + (entries.length === 1 ? ' source' : ' sources');
   grid.replaceChildren();
+  visibleQuotes.clear();
 
   if (!entries.length) grid.append(node('p', 'empty', 'No matching quotations.'));
 
@@ -415,7 +452,15 @@ function render() {
     const caption = kinds[entry.kind] + (entry.quotes.length > 1 ? ' / ' + entry.quotes.length + ' passages' : '');
     card.append(artwork(entry), node('span', 'caption', caption));
 
-    for (const item of entry.quotes.slice(0, 2)) card.append(node('span', 'quote', item.text));
+    const previews = entry.quotes.slice(0, 2).map(item => ({ element: node('span', 'quote', item.text), item }));
+    const id = articleId(entry);
+
+    if (id) {
+      visibleQuotes.set(id, previews);
+      updateIndexQuotes(id);
+    }
+
+    card.append(...previews.map(preview => preview.element));
     card.append(node('span', 'source', entryLine(entry)));
     card.addEventListener('click', () => show(entry));
     article.append(card);
@@ -524,3 +569,5 @@ form.addEventListener('submit', async event => {
 });
 
 render();
+
+loadIndexHighlights();
