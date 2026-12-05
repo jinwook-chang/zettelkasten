@@ -10,6 +10,6 @@ npm run lint
 
 빌드가 갱신한 `dist/generated-cards.js`도 함께 커밋합니다. Sites의 배포 폴더는 `dist/`입니다. 브라우저에서 추가한 문장은 해당 브라우저에 저장됩니다.
 
-English is the default reading language. Korean translations are kept alongside the source excerpts in the card Markdown. Where the source is in another language, the English reading and the original are stored separately. The reading view links to the quoted passage through its source credit.
+English is the default reading language. Korean translations are kept alongside the source excerpts in the card Markdown. The archive displays English or Korean passages. When a source is in another language, its original-language edition remains accessible through the source link.
 
 Highlight edits are scoped to a signed-in Sites account and saved in the server's R2 bucket. The deployed Worker needs an R2 binding named `BUCKET` and Sites-provided authentication. GitHub contains the editorial defaults in Markdown. The personal overrides are stored by the Site.

@@ -4,21 +4,17 @@ author: "프리드리히 니체"
 source: "즐거운 과학 · 〈광인〉"
 cover: "Die fröhliche Wissenschaft"
 image: "img/mad.webp"
-meta: "제3권 §125 · Der tolle Mensch"
+meta: "제3권 §125 · 광인"
 url: "https://www.textlog.de/nietzsche/schriften/froehliche-wissenschaft/der-tolle-mensch"
 titleEn: "The Gay Science · The Madman"
 authorEn: "Friedrich Nietzsche"
-metaEn: "Book III · §125 · Der tolle Mensch"
+metaEn: "Book III · §125"
 order: 6
 ---
 
 # 즐거운 과학 · 〈광인〉
 
 ## 인용문
-
-> Riechen wir noch Nichts von der göttlichen Verwesung? — auch Götter verwesen! **Gott ist todt!** Gott bleibt todt! Und wir haben ihn getötet! Wie trösten wir uns, die Mörder aller Mörder?
-
-### 영어 번역
 
 > Can you not yet smell the decay of God? Even gods decay!
 >
@@ -43,15 +39,3 @@ order: 6
 마침내 그는 등불을 땅에 내던졌다. 등불은 산산이 부서져 꺼졌다. “나는 너무 일찍 왔다.” 그가 말했다. “아직 내 때가 아니다. 이 엄청난 사건은 아직도 오는 중이다. 아직 사람들의 귀에 이르지 않았다. 번개와 천둥에는 시간이 필요하고, 별빛에도 시간이 필요하다. 행위는 이미 이루어진 뒤에도 사람들이 보고 듣기까지 시간이 필요하다. 이 행위는 아직 그들에게 가장 먼 별보다도 멀다. 그런데도 그들이 바로 그 일을 했다!”
 
 그날 광인은 여러 교회에 들어가 신의 영원한 안식을 비는 진혼곡을 불렀다고 한다. 끌려 나와 추궁을 받을 때마다 그는 이렇게만 대답했다고 한다. “이 교회들이 신의 무덤과 묘비가 아니라면, 대체 무엇이란 말인가?”
-
-## 독일어 원문 전문
-
-Der tolle Mensch. — Habt ihr nicht von jenem tollen Menschen gehört, der am hellen Vormittage eine Laterne anzündete, auf den Markt lief und unaufhörlich schrie: „ich suche Gott! Ich suche Gott!“ — Da dort gerade Viele von Denen zusammen standen, welche nicht an Gott glaubten, so erregte er ein großes Gelächter. Ist er denn verloren gegangen? sagte der Eine. Hat er sich verlaufen wie ein Kind? sagte der Andere.
-
-Oder hält er sich versteckt? Fürchtet er sich vor uns? Ist er zu Schiff gegangen? ausgewandert? — so schrieen und lachten sie durcheinander. Der tolle Mensch sprang mitten unter sie und durchbohrte sie mit seinen Blicken.
-
-„Wohin ist Gott? rief er, ich will es euch sagen! Wir haben ihn getötet, — ihr und ich! Wir Alle sind seine Mörder! Aber wie haben wir dies gemacht? Wie vermochten wir das Meer auszutrinken? Wer gab uns den Schwamm, um den ganzen Horizont wegzuwischen? Was taten wir, als wir diese Erde von ihrer Sonne losketteten? Wohin bewegt sie sich nun? Wohin bewegen wir uns? Fort von allen Sonnen? Stürzen wir nicht fortwährend? Und rückwärts, seitwärts, vorwärts, nach allen Seiten? Gibt es noch ein Oben und ein Unten? Irren wir nicht wie durch ein unendliches Nichts? Haucht uns nicht der leere Raum an? Ist es nicht kälter geworden? Kommt nicht immerfort die Nacht und mehr Nacht? Müssen nicht Laternen am Vormittage angezündet werden? Hören wir noch Nichts von dem Lärm der Todengräber, welche Gott begraben? Riechen wir noch Nichts von der göttlichen Verwesung? — auch Götter verwesen! **Gott ist todt!** Gott bleibt todt! Und wir haben ihn getötet! Wie trösten wir uns, die Mörder aller Mörder? Das Heiligste und Mächtigste, was die Welt bisher besaß, es ist unter unseren Messern verblutet, — wer wischt dies Blut von uns ab? Mit welchem Wasser könnten wir uns reinigen? Welche Sühnfeiern, welche heiligen Spiele werden wir erfinden müssen? Ist nicht die Größe dieser Tat zu groß für uns? Müssen wir nicht selber zu Göttern werden, um nur ihrer würdig zu erscheinen? Es gab nie eine größere Tat, — und wer nur immer nach uns geboren wird, gehört um dieser Tat willen in eine höhere Geschichte, als alle Geschichte bisher war!“ — Hier schwieg der tolle Mensch und sah wieder seine Zuhörer an: auch sie schwiegen und blickten befremdet auf ihn.
-
-Endlich warf er seine Laterne auf den Boden, dass sie in Stücke sprang und erlosch. „Ich komme zu früh, sagte er dann, ich bin noch nicht an der Zeit. Dies ungeheure Ereignis ist noch unterwegs und wandert, — es ist noch nicht bis zu den Ohren der Menschen gedrungen. Blitz und Donner brauchen Zeit, das Licht der Gestirne braucht Zeit, Taten brauchen Zeit, auch nachdem sie getan sind, um gesehen und gehört zu werden.
-
-Diese Tat ist ihnen immer noch ferner, als die fernsten Gestirne, — und doch haben sie dieselbe getan!“ — Man erzählt noch, dass der tolle Mensch des selbigen Tages in verschiedene Kirchen eingedrungen sei und darin sein Requiem aeternam deo angestimmt habe. Hinausgeführt und zur Rede gesetzt, habe er immer nur dies entgegnet: „Was sind denn diese Kirchen noch, wenn sie nicht die Grüfte und Grabmäler Gottes sind?“ —

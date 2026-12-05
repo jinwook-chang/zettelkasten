@@ -71,18 +71,18 @@ export const initial = [
     "source": "On Some Functions of Literature",
     "cover": "On Literature",
     "image": "img/eco.webp",
-    "meta": "On Literature · 영어 번역 Martin McLaughlin",
+    "meta": "On Literature · 이탈리아어에서 번역",
     "url": "https://yalereview.org/article/umberto-eco-functions-of-literature",
     "titleEn": "On Some Functions of Literature",
     "authorEn": "Umberto Eco",
-    "metaEn": "On Literature · Translated by Martin McLaughlin",
+    "metaEn": "On Literature · Archive translation from Italian",
     "order": 3,
     "markdown": "cards/umberto-eco-on-literature.md",
     "quotes": [
       {
         "text": "things go the way they do, and often in spite of what we want.",
-        "excerpt": "[…] Hugo resides in the notion that **things go the way they do, and often in spite of what we want.** The beauty of […]",
-        "reference": "https://yalereview.org/article/umberto-eco-functions-of-literature#:~:text=With%20a%20hypertextual%20structure,however%20sorry%20it%20makes%20us.",
+        "excerpt": "In a hypertext, we could rewrite Waterloo so that Grouchy’s French troops reached the battlefield in place of Blücher’s Germans. Wargames already let players do just that, with a great deal of enjoyment. Yet what gives Hugo’s account its tragic grandeur is that **things go the way they do, and often in spite of what we want.** What makes War and Peace beautiful is that Prince Andrei’s agony ends in death, much as we might wish otherwise.\n\nThe great tragedians fill us with a painful sense of wonder each time we return to them. Their heroes might have escaped a terrible fate, but through weakness or blindness they cannot see what awaits them. They fall into an abyss of their own making. Hugo makes this point after showing what other chances Napoleon might have seized at Waterloo. Could Napoleon have won the battle? No, Hugo answers. On whose account? Wellington’s? Blücher’s? Neither. God’s.",
+        "reference": "https://www.rivistaorigine.it/critica-letteraria/funzioni-letteratura-umberto-eco/#:~:text=Con%20una%20struttura%20ipertestuale,A%20causa%20di%20Dio.",
         "translation": [
           "하이퍼텍스트 구조라면 워털루 전투를 다시 써서 블뤼허의 독일군 대신 그루시의 프랑스군이 도착하게 할 수도 있다. 그런 일을 할 수 있는 전쟁 게임이 있고, 분명 아주 재미있을 것이다. 하지만 위고가 쓴 그 대목의 비극적 장엄함은 **일이 흘러가는 대로 흘러가며, 흔히 우리의 바람과는 상관없이 그렇게 된다**는 생각에 있다. 《전쟁과 평화》의 아름다움은 우리가 아무리 안타까워해도 안드레이 공작의 고뇌가 그의 죽음으로 끝난다는 데 있다. 위대한 비극을 읽을 때마다 느끼는 고통스러운 경이는, 주인공들이 끔찍한 운명을 피할 수도 있었는데도 나약함이나 맹목 때문에 자신이 어디로 향하는지 깨닫지 못하고, 흔히 자기 손으로 파 놓은 심연에 뛰어든다는 데서 온다. 어쨌든 위고는 워털루에서 나폴레옹이 잡을 수 있었던 다른 기회들을 보여 준 뒤 이렇게 써서 그 뜻을 전한다. “나폴레옹이 그 전투에서 이길 수 있었는가? 우리의 대답은 아니다. 왜인가? 웰링턴 때문인가? 블뤼허 때문인가? 아니다. 신 때문이다.”"
         ]
@@ -143,18 +143,17 @@ export const initial = [
     "source": "즐거운 과학 · 〈광인〉",
     "cover": "Die fröhliche Wissenschaft",
     "image": "img/mad.webp",
-    "meta": "제3권 §125 · Der tolle Mensch",
+    "meta": "제3권 §125 · 광인",
     "url": "https://www.textlog.de/nietzsche/schriften/froehliche-wissenschaft/der-tolle-mensch",
     "titleEn": "The Gay Science · The Madman",
     "authorEn": "Friedrich Nietzsche",
-    "metaEn": "Book III · §125 · Der tolle Mensch",
+    "metaEn": "Book III · §125",
     "order": 6,
     "markdown": "cards/nietzsche-madman.md",
     "quotes": [
       {
         "text": "God is dead!",
         "excerpt": "Can you not yet smell the decay of God? Even gods decay!\n\n**God is dead!** God remains dead! And we have killed him! How shall we console ourselves, the murderers of all murderers?",
-        "original": "Riechen wir noch Nichts von der göttlichen Verwesung? — auch Götter verwesen! **Gott ist todt!** Gott bleibt todt! Und wir haben ihn getötet! Wie trösten wir uns, die Mörder aller Mörder?",
         "reference": "https://www.textlog.de/nietzsche/schriften/froehliche-wissenschaft/der-tolle-mensch#:~:text=auch%20G%C3%B6tter%20verwesen,die%20M%C3%B6rder%20aller%20M%C3%B6rder",
         "translation": [
           "신의 썩는 냄새가 아직도 나지 않는가? 신들도 썩는다!”",
@@ -169,13 +168,6 @@ export const initial = [
         "“**신은 죽었다!** 신은 죽은 채로 있다! 그리고 우리가 그를 죽였다! 살인자 중의 살인자인 우리는 어떻게 스스로를 위로할 것인가? 세상이 이제껏 가졌던 가장 거룩하고 강력한 것이 우리 칼날 아래 피를 다 쏟았다. 누가 우리에게서 이 피를 닦아 줄 것인가? 무슨 물로 우리를 씻을 수 있는가? 우리는 어떤 속죄 의식과 어떤 신성한 놀이를 고안해야 할 것인가? 이 행위의 위대함은 우리에게 너무 벅찬 것이 아닌가? 이 행위에 걸맞아 보이기라도 하려면 우리 스스로 신이 되어야 하지 않는가? 이보다 더 위대한 행위는 없었다. 그리고 우리 뒤에 태어나는 사람은 누구든 이 행위 때문에 지금까지의 모든 역사보다 더 높은 역사에 속할 것이다!” 여기서 광인은 말을 멈추고 청중을 다시 바라보았다. 그들도 침묵하며 어리둥절한 눈으로 그를 쳐다보았다.",
         "마침내 그는 등불을 땅에 내던졌다. 등불은 산산이 부서져 꺼졌다. “나는 너무 일찍 왔다.” 그가 말했다. “아직 내 때가 아니다. 이 엄청난 사건은 아직도 오는 중이다. 아직 사람들의 귀에 이르지 않았다. 번개와 천둥에는 시간이 필요하고, 별빛에도 시간이 필요하다. 행위는 이미 이루어진 뒤에도 사람들이 보고 듣기까지 시간이 필요하다. 이 행위는 아직 그들에게 가장 먼 별보다도 멀다. 그런데도 그들이 바로 그 일을 했다!”",
         "그날 광인은 여러 교회에 들어가 신의 영원한 안식을 비는 진혼곡을 불렀다고 한다. 끌려 나와 추궁을 받을 때마다 그는 이렇게만 대답했다고 한다. “이 교회들이 신의 무덤과 묘비가 아니라면, 대체 무엇이란 말인가?”"
-      ],
-      "독일어 원문 전문": [
-        "Der tolle Mensch. — Habt ihr nicht von jenem tollen Menschen gehört, der am hellen Vormittage eine Laterne anzündete, auf den Markt lief und unaufhörlich schrie: „ich suche Gott! Ich suche Gott!“ — Da dort gerade Viele von Denen zusammen standen, welche nicht an Gott glaubten, so erregte er ein großes Gelächter. Ist er denn verloren gegangen? sagte der Eine. Hat er sich verlaufen wie ein Kind? sagte der Andere.",
-        "Oder hält er sich versteckt? Fürchtet er sich vor uns? Ist er zu Schiff gegangen? ausgewandert? — so schrieen und lachten sie durcheinander. Der tolle Mensch sprang mitten unter sie und durchbohrte sie mit seinen Blicken.",
-        "„Wohin ist Gott? rief er, ich will es euch sagen! Wir haben ihn getötet, — ihr und ich! Wir Alle sind seine Mörder! Aber wie haben wir dies gemacht? Wie vermochten wir das Meer auszutrinken? Wer gab uns den Schwamm, um den ganzen Horizont wegzuwischen? Was taten wir, als wir diese Erde von ihrer Sonne losketteten? Wohin bewegt sie sich nun? Wohin bewegen wir uns? Fort von allen Sonnen? Stürzen wir nicht fortwährend? Und rückwärts, seitwärts, vorwärts, nach allen Seiten? Gibt es noch ein Oben und ein Unten? Irren wir nicht wie durch ein unendliches Nichts? Haucht uns nicht der leere Raum an? Ist es nicht kälter geworden? Kommt nicht immerfort die Nacht und mehr Nacht? Müssen nicht Laternen am Vormittage angezündet werden? Hören wir noch Nichts von dem Lärm der Todengräber, welche Gott begraben? Riechen wir noch Nichts von der göttlichen Verwesung? — auch Götter verwesen! **Gott ist todt!** Gott bleibt todt! Und wir haben ihn getötet! Wie trösten wir uns, die Mörder aller Mörder? Das Heiligste und Mächtigste, was die Welt bisher besaß, es ist unter unseren Messern verblutet, — wer wischt dies Blut von uns ab? Mit welchem Wasser könnten wir uns reinigen? Welche Sühnfeiern, welche heiligen Spiele werden wir erfinden müssen? Ist nicht die Größe dieser Tat zu groß für uns? Müssen wir nicht selber zu Göttern werden, um nur ihrer würdig zu erscheinen? Es gab nie eine größere Tat, — und wer nur immer nach uns geboren wird, gehört um dieser Tat willen in eine höhere Geschichte, als alle Geschichte bisher war!“ — Hier schwieg der tolle Mensch und sah wieder seine Zuhörer an: auch sie schwiegen und blickten befremdet auf ihn.",
-        "Endlich warf er seine Laterne auf den Boden, dass sie in Stücke sprang und erlosch. „Ich komme zu früh, sagte er dann, ich bin noch nicht an der Zeit. Dies ungeheure Ereignis ist noch unterwegs und wandert, — es ist noch nicht bis zu den Ohren der Menschen gedrungen. Blitz und Donner brauchen Zeit, das Licht der Gestirne braucht Zeit, Taten brauchen Zeit, auch nachdem sie getan sind, um gesehen und gehört zu werden.",
-        "Diese Tat ist ihnen immer noch ferner, als die fernsten Gestirne, — und doch haben sie dieselbe getan!“ — Man erzählt noch, dass der tolle Mensch des selbigen Tages in verschiedene Kirchen eingedrungen sei und darin sein Requiem aeternam deo angestimmt habe. Hinausgeführt und zur Rede gesetzt, habe er immer nur dies entgegnet: „Was sind denn diese Kirchen noch, wenn sie nicht die Grüfte und Grabmäler Gottes sind?“ —"
       ]
     }
   },
@@ -185,18 +177,17 @@ export const initial = [
     "source": "차라투스트라는 이렇게 말했다 · 〈타란툴라에 대하여〉",
     "cover": "Also sprach Zarathustra",
     "image": "img/spider.webp",
-    "meta": "제2부 · Von den Taranteln",
+    "meta": "제2부 · 타란툴라에 대하여",
     "url": "https://projekt-gutenberg.org/authors/friedrich-wilhelm-nietzsche/books/also-sprach-zarathustra-ein-buch-fuer-alle-und-keinen/chapter/31/",
     "titleEn": "Thus Spoke Zarathustra · On the Tarantulas",
     "authorEn": "Friedrich Nietzsche",
-    "metaEn": "Part II · Von den Taranteln",
+    "metaEn": "Part II",
     "order": 7,
     "markdown": "cards/nietzsche-tarantulas.md",
     "quotes": [
       {
         "text": "Look, here is the tarantula’s cave!",
         "excerpt": "**Look, here is the tarantula’s cave!** Do you want to see her for yourself? Here hangs her web: touch it so that it trembles.\n\nHere she comes willingly. Welcome, tarantula! Black upon your back sits your triangle, your distinguishing mark; and I know what sits in your soul as well.",
-        "original": "**Siehe, das ist der Tarantel Höhle!** Willst du sie selber sehn? Hier hängt ihr Netz: rühre daran, dass es erzittert.\n\nDa kommt sie willig: willkommen, Tarantel! Schwarz sitzt auf deinem Rücken dein Dreieck und Wahrzeichen; und ich weiss auch, was in deiner Seele sitzt.",
         "reference": "https://projekt-gutenberg.org/authors/friedrich-wilhelm-nietzsche/books/also-sprach-zarathustra-ein-buch-fuer-alle-und-keinen/chapter/31/",
         "translation": [
           "**보라, 여기가 타란툴라의 굴이다!** 그놈을 직접 보고 싶은가? 여기 그물이 걸려 있다. 건드려서 떨리게 해 보라.",
@@ -236,38 +227,6 @@ export const initial = [
         "벗들이여, 내가 빙빙 돌지 않도록 이 기둥에 나를 단단히 묶어다오! 복수에 굶주려 소용돌이치느니 차라리 기둥 위의 성자가 되겠다!",
         "진실로 차라투스트라는 회오리바람이 아니다. 그가 춤추는 자라 해도 타란툴라의 춤만은 결코 추지 않는다!",
         "차라투스트라는 이렇게 말했다."
-      ],
-      "독일어 원문 전문": [
-        "**Siehe, das ist der Tarantel Höhle!** Willst du sie selber sehn? Hier hängt ihr Netz: rühre daran, dass es erzittert.",
-        "Da kommt sie willig: willkommen, Tarantel! Schwarz sitzt auf deinem Rücken dein Dreieck und Wahrzeichen; und ich weiss auch, was in deiner Seele sitzt.",
-        "Rache sitzt in deiner Seele: wohin du beissest, da wächst schwarzer Schorf; mit Rache macht dein Gift die Seele drehend! Also rede ich zu euch im Gleichniss, die ihr die Seelen drehend macht, ihr Prediger der Gleichheit! Taranteln seid ihr mir und versteckte Rachsüchtige!",
-        "Aber ich will eure Verstecke schon an's Licht bringen: darum lache ich euch in's Antlitz mein Gelächter der Höhe.",
-        "Darum reisse ich an eurem Netze, dass eure Wuth euch aus eurer Lügen-Höhle locke, und eure Rache hervorspringe hinter eurem Wort »Gerechtigkeit.« Denn dass der Mensch erlöst werde von der Rache: das ist mir die Brücke zur höchsten Hoffnung und ein Regenbogen nach langen Unwettern.",
-        "Aber anders wollen es freilich die Taranteln. »Das gerade heisse uns Gerechtigkeit, dass die Welt voll werde von den Unwettern unsrer Rache« – also reden sie mit einander.",
-        "»Rache wollen wir üben und Beschimpfung an Allen, die uns nicht gleich sind« – so geloben sich die Tarantel-Herzen. Und »Wille zur Gleichheit« – das selber soll fürderhin der Name für Tugend werden; und gegen Alles, was Macht hat, wollen wir unser Geschrei erheben!«",
-        "Ihr Prediger der Gleichheit, der Tyrannen-Wahnsinn der Ohnmacht schreit also aus euch nach »Gleichheit«: eure heimlichsten Tyrannen-Gelüste vermummen sich also in Tugend-Worte!",
-        "Vergrämter Dünkel, verhaltener Neid, vielleicht eurer Väter Dünkel und Neid: aus euch bricht's als Flamme heraus und Wahnsinn der Rache. Was der Vater schwieg, das kommt im Sohne zum Reden; und oft fand ich den Sohn als des Vaters entblösstes Geheimniss.",
-        "Den Begeisterten gleichen sie: aber nicht das Herz ist es, was sie begeistert, – sondern die Rache. Und wenn sie fein und kalt werden, ist's nicht der Geist, sondern der Neid, der sie fein und kalt macht. Ihre Eifersucht führt sie auch auf der Denker Pfade; und diess ist das Merkmal ihrer Eifersucht – immer gehn sie zu weit: dass ihre Müdigkeit sich zuletzt noch auf Schnee schlafen legen muss.",
-        "Aus jeder ihrer Klagen tönt Rache, in jedem ihrer Lobsprüche ist ein Wehethun; und Richter-sein scheint ihnen Seligkeit.",
-        "Also aber rathe ich euch, meine Freunde: misstraut Allen, in welchen der Trieb, zu strafen, mächtig ist! Das ist Volk schlechter Art und Abkunft; aus ihren Gesichtern blickt der Henker und der Spürhund.",
-        "Misstraut allen Denen, die viel von ihrer Gerechtigkeit reden! Wahrlich, ihren Seelen fehlt es nicht nur an Honig.",
-        "Und wenn sie sich selber »die Guten und Gerechten« nennen, so vergesst nicht, dass ihnen zum Pharisäer Nichts fehlt als – Macht!",
-        "Meine Freunde, ich will nicht vermischt und verwechselt werden. Es giebt Solche, die predigen meine Lehre vom Leben: und zugleich sind sie Prediger der Gleichheit und Taranteln.",
-        "Dass sie dem Leben zu Willen reden, ob sie gleich in ihrer Höhle sitzen, diese Gift-Spinnen, und abgekehrt vom Leben: das macht, sie wollen damit wehethun.",
-        "Solchen wollen sie damit wehethun, die jetzt die Macht haben: denn bei diesen ist noch die Predigt vom Tode am besten zu Hause. Wäre es anders, so würden die Taranteln anders lehren: und gerade sie waren ehemals die besten Welt-Verleumder und Ketzer-Brenner.",
-        "Mit diesen Predigern der Gleichheit will ich nicht vermischt und verwechselt sein. Denn so redet mir die Gerechtigkeit: »die Menschen sind nicht gleich.«",
-        "Und sie sollen es auch nicht werden! Was wäre denn meine Liebe zum Übermenschen, wenn ich anders spräche? Auf tausend Brücken und Stegen sollen sie sich drängen zur Zukunft, und immer mehr Krieg und Ungleichheit soll zwischen sie gesetzt sein: so lässt mich meine grosse Liebe reden!",
-        "Erfinder von Bildern und Gespenstern sollen sie werden in ihren Feindschaften, und mit ihren Bildern und Gespenstern sollen sie noch gegeneinander den höchsten Kampf kämpfen! Gut und Böse, und Reich und Arm, und Hoch und Gering, und alle Namen der Werthe: Waffen sollen es sein und klirrende Merkmale davon, dass das Leben sich immer wieder selber überwinden muss!",
-        "In die Höhe will es sich bauen mit Pfeilern und Stufen, das Leben selber: in weite Fernen will es blicken und hinaus nach seligen Schönheiten, – darum braucht es Höhe!",
-        "Und weil es Höhe braucht, braucht es Stufen und Widerspruch der Stufen und Steigenden! Steigen will das Leben und steigend sich überwinden. Und seht mir doch, meine Freunde! Hier, wo der Tarantel Höhle ist, heben sich eines alten Tempels Trümmer aufwärts, – seht mir doch mit erleuchteten Augen hin!",
-        "Wahrlich, wer hier einst seine Gedanken in Stein nach Oben thürmte, um das Geheimniss alles Lebens wusste er gleich dem Weisesten!",
-        "Dass Kampf und Ungleiches auch noch in der Schönheit sei und Krieg um Macht und Übermacht: das lehrt er uns hier im deutlichsten Gleichniss. Wie sich göttlich hier Gewölbe und Bogen brechen, im Ringkampfe: wie mit Licht und Schatten sie wider einander streben, die göttlich-Strebenden –",
-        "Also sicher und schön lasst uns auch Feinde sein, meine Freunde! Göttlich wollen wir wider einander streben! –",
-        "Wehe! Da biss mich selber die Tarantel, meine alte Feindin! Göttlich sicher und schön biss sie mich in den Finger!",
-        "»Strafe muss sein und Gerechtigkeit – so denkt sie: nicht umsonst soll er hier der Feindschaft zu Ehren Lieder singen!« Ja, sie hat sich gerächt! Und wehe! nun wird sie mit Rache auch noch meine Seele drehend machen!",
-        "Dass ich mich aber nicht drehe, meine Freunde, bindet mich fest hier an diese Säule! Lieber noch Säulen-Heiliger will ich sein, als Wirbel der Rachsucht!",
-        "Wahrlich, kein Dreh- und Wirbelwind ist Zarathustra; und wenn er ein Tänzer ist, nimmermehr doch ein Tarantel-Tänzer! –",
-        "Also sprach Zarathustra."
       ]
     }
   },
@@ -307,14 +266,12 @@ export const initial = [
     "titleEn": "Anti-Oedipus",
     "authorEn": "Gilles Deleuze · Félix Guattari",
     "metaEn": "Chapter 3 · The Civilized Capitalist Machine · Les Éditions de Minuit, p. 285",
-    "originalLang": "fr",
     "order": 9,
     "markdown": "cards/deleuze-guattari-anti-oedipus.md",
     "quotes": [
       {
         "text": "accelerate the process",
         "excerpt": "But which is the revolutionary path? Is there one? To withdraw from the world market, as Samir Amin advises Third World countries, in a curious revival of the fascist ‘economic solution’? Or to go in the opposite direction? That is, to go still further in the movement of the market, of decoding and deterritorialization? For perhaps the flows have not yet been sufficiently deterritorialized or decoded, from the standpoint of a theory and practice of flows with a high schizophrenic charge. Not to withdraw from the process but to go further, to **accelerate the process**, as Nietzsche put it. In truth, in this matter, we have seen nothing yet.",
-        "original": "[…] pas assez décodés, […] Non pas se retirer du procès, mais aller plus loin, « **accélérer le procès** », comme disait Nietzsche : en vérité, […]",
         "reference": "https://arsmagica.fr/sites/default/files/Textes/Deleuze_Guattari_LAnti-Oedipe_1972.pdf#page=285",
         "translation": [
           "그렇다면 어떤 것이 혁명적 길인가? 그런 길이 있기는 한가? 사미르 아민이 제3세계 국가들에 권하듯 세계시장에서 물러나는 것인가? 파시즘의 ‘경제적 해법’을 기묘하게 되살리는 방식으로? 아니면 반대 방향으로 가는 것인가? 다시 말해 시장과 탈코드화, 탈영토화의 운동 속으로 한층 더 멀리 들어가는 것인가? 분열증적 성격이 강한 흐름을 다루는 이론과 실천의 관점에서 보면, 흐름은 아직 충분히 탈영토화되지도, 탈코드화되지도 않았을지 모르기 때문이다. 그 과정에서 물러서지 말고 더 멀리 나아가, 니체가 말했듯 ‘**과정을 가속하는**’ 것이다. 사실 이 문제에서 우리는 아직 아무것도 보지 못했다."

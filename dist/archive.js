@@ -191,12 +191,6 @@ function renderDetail(entry) {
       passage.append(sourceLink('Source page' + suffix, item.reference));
     }
 
-    if (item.original) {
-      const original = disclosure('Original excerpt', entry.originalLang || 'de');
-      readingBlocks(original, 'original-' + index, 'Original excerpt' + suffix, item.original.split('\n\n'));
-      passage.append(original);
-    }
-
     if (item.translation && !entry.full) {
       const korean = disclosure('Korean translation of this passage', 'ko');
       readingBlocks(korean, 'korean-' + index, 'Korean translation' + suffix, item.translation);
@@ -209,11 +203,10 @@ function renderDetail(entry) {
   if (entry.full) {
     const full = node('div', 'full');
 
-    for (const [index, [label, paragraphs]] of Object.entries(entry.full).entries()) {
-      const korean = label.startsWith('한국어');
-      const englishLabel = korean ? 'Full Korean translation' : 'Full German original';
-      const section = disclosure(englishLabel, korean ? 'ko' : 'de');
-      readingBlocks(section, 'full-' + index, englishLabel, paragraphs);
+    for (const [index, paragraphs] of Object.values(entry.full).entries()) {
+      const label = 'Full Korean translation';
+      const section = disclosure(label, 'ko');
+      readingBlocks(section, 'full-' + index, label, paragraphs);
       full.append(section);
     }
 
@@ -435,7 +428,7 @@ function render() {
 
     return !query || normalize([
       entryLine(entry), entry.author, entry.source, entry.meta, entry.metaEn, entry.cover,
-      ...entry.quotes.flatMap(quote => [quote.text, quote.excerpt, quote.original, ...(quote.translation || []), quote.related?.text]),
+      ...entry.quotes.flatMap(quote => [quote.text, quote.excerpt, ...(quote.translation || []), quote.related?.text]),
       ...Object.values(entry.full || {}).flat()
     ].join(' ').replaceAll('**', '')).includes(query);
   });

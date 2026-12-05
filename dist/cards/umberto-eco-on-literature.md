@@ -4,11 +4,11 @@ author: "움베르트 에코"
 source: "On Some Functions of Literature"
 cover: "On Literature"
 image: "img/eco.webp"
-meta: "On Literature · 영어 번역 Martin McLaughlin"
+meta: "On Literature · 이탈리아어에서 번역"
 url: "https://yalereview.org/article/umberto-eco-functions-of-literature"
 titleEn: "On Some Functions of Literature"
 authorEn: "Umberto Eco"
-metaEn: "On Literature · Translated by Martin McLaughlin"
+metaEn: "On Literature · Archive translation from Italian"
 order: 3
 ---
 
@@ -16,9 +16,13 @@ order: 3
 
 ## 인용문
 
-> […] Hugo resides in the notion that **things go the way they do, and often in spite of what we want.** The beauty of […]
+> In a hypertext, we could rewrite Waterloo so that Grouchy’s French troops reached the battlefield in place of Blücher’s Germans. Wargames already let players do just that, with a great deal of enjoyment. Yet what gives Hugo’s account its tragic grandeur is that **things go the way they do, and often in spite of what we want.** What makes War and Peace beautiful is that Prince Andrei’s agony ends in death, much as we might wish otherwise.
+>
+> The great tragedians fill us with a painful sense of wonder each time we return to them. Their heroes might have escaped a terrible fate, but through weakness or blindness they cannot see what awaits them. They fall into an abyss of their own making. Hugo makes this point after showing what other chances Napoleon might have seized at Waterloo. Could Napoleon have won the battle? No, Hugo answers. On whose account? Wellington’s? Blücher’s? Neither. God’s.
 
-[이 대목 원문](https://yalereview.org/article/umberto-eco-functions-of-literature#:~:text=With%20a%20hypertextual%20structure,however%20sorry%20it%20makes%20us.)
+[이 대목 원문](https://www.rivistaorigine.it/critica-letteraria/funzioni-letteratura-umberto-eco/#:~:text=Con%20una%20struttura%20ipertestuale,A%20causa%20di%20Dio.)
+
+[Martin McLaughlin’s published English translation](https://yalereview.org/article/umberto-eco-functions-of-literature#:~:text=With%20a%20hypertextual%20structure,however%20sorry%20it%20makes%20us.)
 
 ### 한국어 번역
 

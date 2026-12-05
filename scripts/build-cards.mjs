@@ -37,8 +37,7 @@ for (const file of readdirSync(directory).sort()) {
 
     if (!excerpt) throw new Error(file + ' has an empty quotation');
 
-    const english = primary.match(/^### 영어 번역\n\n(>[^\n]*(?:\n>[^\n]*)*)/m);
-    const passage = (english?.[1] || excerpt[0]).replace(/^> ?/gm, '');
+    const passage = excerpt[0].replace(/^> ?/gm, '');
     const highlight = passage.match(/\*\*(.+?)\*\*/s);
     const reference = primary.match(/^\[이 대목 원문\]\((https:\/\/[^\s)]+)\)$/m);
     const translation = primary.match(/^### 한국어 번역\n\n([\s\S]*)/m);
@@ -47,7 +46,6 @@ for (const file of readdirSync(directory).sort()) {
     const quote = {
       text: highlight ? highlight[1] : passage,
       excerpt: highlight ? passage : undefined,
-      original: english ? excerpt[0].replace(/^> ?/gm, '') : undefined,
       reference: reference?.[1],
       translation: translation?.[1].trim().split(/\n\n+/),
       related: related ? { text: related[1], url: related[3] } : undefined,
