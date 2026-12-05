@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="en">
+<html lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="A personal archive of quotations and their sources.">
+<meta name="description" content="인용문과 그 출처를 모으는 개인 아카이브.">
 <meta name="theme-color" content="#000000">
-<title>Zettelkasten · Quotation archive</title>
+<title>Zettelkasten · 인용문 아카이브</title>
 <link rel="stylesheet" href="style.css">
 <script type="module" src="archive.js"></script>
 </head>
@@ -14,46 +14,52 @@
 <div class="mast-inner">
 <div>
 <h1><a href="./" class="brand">Zettelkasten</a></h1>
-<p class="intro">A personal archive of quotations and their sources.</p>
+<p class="intro" data-copy="intro">인용문과 그 출처를 모으는 개인 아카이브.</p>
 </div>
-<nav class="social-links" aria-label="Social profiles">
+<div class="mast-links">
+<nav class="social-links" aria-label="소셜 프로필" data-copy-aria="socialProfiles">
 <a href="https://www.instagram.com/zzang_jinuk/" target="_blank" rel="noopener noreferrer">Instagram</a>
 <a href="https://x.com/tranquilmorning" target="_blank" rel="noopener noreferrer">X</a>
 </nav>
+<div class="languages" role="group" aria-label="언어" data-copy-aria="language">
+<button type="button" data-language="ko" aria-pressed="true">KOR</button>
+<button type="button" data-language="en" aria-pressed="false">ENG</button>
+</div>
+</div>
 </div>
 </header>
 <main class="catalog">
-<aside class="toolbar" aria-label="Browse sources">
-<div class="index-label"><h2 id="index-title">Index</h2><p id="count" class="count" aria-live="polite"></p></div>
-<div id="filters" role="group" aria-label="Source type"></div>
-<label class="search"><span>Search the archive</span><input id="search" type="search" placeholder="Quotes or sources"></label>
-<button class="primary" id="add" type="button">+ Add a quotation</button>
+<aside class="toolbar" aria-label="출처 탐색" data-copy-aria="browse">
+<div class="index-label"><h2 id="index-title" data-copy="index">색인</h2><p id="count" class="count" aria-live="polite"></p></div>
+<div id="filters" role="group" aria-label="출처 유형" data-copy-aria="kind"></div>
+<label class="search"><span data-copy="search">아카이브 검색</span><input id="search" type="search" placeholder="인용문 또는 출처" data-copy-placeholder="searchPlaceholder"></label>
+<button class="primary" id="add" type="button" data-copy="add">+ 인용문 추가</button>
 </aside>
 <section class="index" aria-labelledby="index-title">
 <div id="grid" class="grid"></div>
 </section>
 </main>
-<footer class="footer"><a href="#top" id="top-link">Back to top</a></footer>
+<footer class="footer"><a href="#top" id="top-link" data-copy="top">맨 위로</a></footer>
 <dialog id="detail" aria-labelledby="detail-title">
-<div class="modal-top"><span class="eyebrow">Source</span><div class="detail-tools"><button id="edit-highlight" type="button" aria-expanded="false" aria-controls="highlight-form">Edit highlight</button><button class="close" aria-label="Close">×</button></div></div>
+<div class="modal-top"><span class="eyebrow" data-copy="source">출처</span><div class="detail-tools"><button id="edit-highlight" type="button" aria-expanded="false" aria-controls="highlight-form">하이라이트 수정</button><button class="close" aria-label="닫기" data-copy-aria="close">×</button></div></div>
 <form id="highlight-form" hidden>
-<label>Passage <select name="part"></select></label>
-<label>Text to highlight <input name="phrase" type="text" maxlength="3000"></label>
-<p class="form-note">Select text in the passage or enter it here. Leave it blank to remove the highlight.</p>
+<label><span data-copy="passage">대목</span> <select name="part"></select></label>
+<label><span data-copy="highlightText">하이라이트할 문구</span> <input name="phrase" type="text" maxlength="3000"></label>
+<p class="form-note" data-copy="highlightHelp">본문에서 문구를 선택하거나 여기에 입력하세요. 빈칸으로 저장하면 하이라이트가 사라집니다.</p>
 <p id="highlight-error" class="error" role="alert"></p>
-<div class="highlight-controls"><button type="submit" class="primary">Save</button><button id="reset-highlight" type="button">Reset</button></div>
+<div class="highlight-controls"><button type="submit" class="primary" data-copy="save">저장</button><button id="reset-highlight" type="button" data-copy="reset">초기화</button></div>
 </form>
 <div id="detail-body"></div>
 </dialog>
-<dialog id="editor" aria-labelledby="editor-title"><div class="modal-top"><h2 id="editor-title">Add a quotation</h2><button class="close" aria-label="Close">×</button></div>
+<dialog id="editor" aria-labelledby="editor-title"><div class="modal-top"><h2 id="editor-title" data-copy="editorTitle">인용문 추가</h2><button class="close" aria-label="닫기" data-copy-aria="close">×</button></div>
 <form id="entry-form">
-<label>Quotation<textarea name="quote" required maxlength="1500" rows="3"></textarea></label>
-<div class="pair"><label>Author or speaker<input name="author" maxlength="100"></label><label>Source type<select name="kind"></select></label></div>
-<label>Work or source<input name="source" required maxlength="140"></label>
-<label>Source URL<input name="url" type="url" placeholder="https://"></label>
-<label>Source image<input name="image" type="file" accept="image/*"></label>
-<p class="form-note">New quotations are stored in this browser.</p><p class="error" id="form-error" role="alert"></p>
-<div class="actions"><button type="submit" class="primary">Save</button></div>
+<label><span data-copy="quotation">인용문</span><textarea name="quote" required maxlength="1500" rows="3"></textarea></label>
+<div class="pair"><label><span data-copy="author">저자 또는 화자</span><input name="author" maxlength="100"></label><label><span data-copy="kind">출처 유형</span><select name="kind"></select></label></div>
+<label><span data-copy="work">작품 또는 출처</span><input name="source" required maxlength="140"></label>
+<label><span data-copy="sourceUrl">출처 링크</span><input name="url" type="url" placeholder="https://"></label>
+<label><span data-copy="sourceImage">출처 이미지</span><input name="image" type="file" accept="image/*"></label>
+<p class="form-note" data-copy="storageNote">새 인용문은 이 브라우저에 저장됩니다.</p><p class="error" id="form-error" role="alert"></p>
+<div class="actions"><button type="submit" class="primary" data-copy="save">저장</button></div>
 </form>
 </dialog>
 </body>
