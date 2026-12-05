@@ -4,33 +4,36 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="A personal archive of quotations and their sources.">
-<meta name="theme-color" content="#f1efe8">
+<meta name="theme-color" content="#000000">
 <title>Zettelkasten · Quotation archive</title>
 <link rel="stylesheet" href="style.css">
 <script type="module" src="archive.js"></script>
 </head>
 <body>
 <header class="mast">
-<div class="wrap mast-inner">
-<a href="./" class="brand">Zettelkasten</a>
+<div class="mast-inner">
+<div>
+<h1><a href="./" class="brand">Zettelkasten</a></h1>
+<p class="intro">A personal archive of quotations and their sources.</p>
+</div>
 <nav class="social-links" aria-label="Social profiles">
 <a href="https://www.instagram.com/zzang_jinuk/" target="_blank" rel="noopener noreferrer">Instagram</a>
 <a href="https://x.com/tranquilmorning" target="_blank" rel="noopener noreferrer">X</a>
 </nav>
-<button class="primary" id="add">+ Add a quotation</button>
 </div>
 </header>
-<main class="wrap">
-<section class="hero" aria-labelledby="title">
-<h1 id="title">Zettelkasten</h1>
-<p class="intro">A personal archive of quotations and their sources.</p>
-</section>
-<section aria-label="Quotations">
-<div class="toolbar"><div class="index-label"><h2>Index</h2><p id="count" class="count" aria-live="polite"></p></div><div id="filters" aria-label="Source type"></div><label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg><input id="search" type="search" placeholder="Search quotes or sources" aria-label="Search quotes or sources"></label></div>
+<main class="catalog">
+<aside class="toolbar" aria-label="Browse sources">
+<label class="search"><span>Search the archive</span><input id="search" type="search" placeholder="Quotes or sources"></label>
+<div id="filters" role="group" aria-label="Source type"></div>
+<div class="add-panel"><button class="primary" id="add" type="button">+ Add a quotation</button></div>
+</aside>
+<section class="index" aria-labelledby="index-title">
+<div class="index-label"><h2 id="index-title">Index</h2><p id="count" class="count" aria-live="polite"></p></div>
 <div id="grid" class="grid"></div>
 </section>
-<footer class="footer"><span>Zettelkasten</span><a href="#top" id="top-link">Back to top</a></footer>
 </main>
+<footer class="footer"><a href="#top" id="top-link">Back to top</a></footer>
 <dialog id="detail" aria-labelledby="detail-title">
 <div class="modal-top"><span class="eyebrow">Source</span><div class="detail-tools"><button id="edit-highlight" type="button" aria-expanded="false" aria-controls="highlight-form">Edit highlight</button><button class="close" aria-label="Close">×</button></div></div>
 <form id="highlight-form" hidden>
