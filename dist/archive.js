@@ -183,8 +183,9 @@ function renderDetail(entry) {
       passage.append(related);
     }
 
-    const quote = node('blockquote', 'detail-quote');
-    readingBlocks(quote, 'english-' + index, 'English passage' + suffix, (item.excerpt || item.text).split('\n\n'));
+    const quote = node('blockquote', entry.full ? 'detail-quote full-reading' : 'detail-quote');
+    const label = entry.full ? 'Full English translation' : 'English passage' + suffix;
+    readingBlocks(quote, 'english-' + index, label, (item.excerpt || item.text).split('\n\n'));
     passage.append(quote);
 
     if (item.reference && index > 0) {
@@ -210,7 +211,7 @@ function renderDetail(entry) {
       full.append(section);
     }
 
-    details.append(full);
+    details.querySelector('.passage').before(full);
   }
 }
 

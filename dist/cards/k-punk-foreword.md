@@ -8,7 +8,7 @@ meta: "Mark Fisher, K-Punk · Repeater Books, 2018"
 url: "https://stealthiswiki.com/library/mark-fisher-k-punk-the-collected-and-unpublished-writings#toc4:~:text=Mark%20wrote%20rivetingly%20about%20high%20culture"
 titleEn: "K-Punk · Foreword"
 authorEn: "Simon Reynolds"
-metaEn: "Mark Fisher, K-Punk · Repeater Books, 2018"
+metaEn: "Mark Fisher, K-Punk · Repeater Books, 2018 · English contextual rendering"
 order: 5
 ---
 
@@ -16,7 +16,7 @@ order: 5
 
 ## 인용문
 
-> […] visual arts, photography, literature, highbrow cinema. […] politics, philosophy, mental health, the Internet and social media (the phenomenology of digital life — its peculiar affects of **connected loneliness and distracted boredom**). Often, and most crucially, Mark wrote about many — sometimes all — of these things at the same time.
+> Mark wrote vividly about high culture too, taking in visual art, photography, literature and art cinema. He was equally perceptive about politics, philosophy, mental health, the internet and social media, including the texture of life online and its distinctive feelings of **connected loneliness and distracted boredom**. Above all, he would bring many of these subjects, and sometimes every one of them, together in the same piece.
 
 [이 대목 원문](https://stealthiswiki.com/library/mark-fisher-k-punk-the-collected-and-unpublished-writings#toc4:~:text=Mark%20wrote%20rivetingly%20about%20high%20culture,of%20these%20things%20at%20the%20same%20time.)
 

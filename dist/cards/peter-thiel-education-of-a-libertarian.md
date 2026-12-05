@@ -8,7 +8,7 @@ meta: "Cato Unbound · 2009년 4월 13일"
 url: "https://www.cato-unbound.org/2009/04/13/peter-thiel/education-libertarian/"
 titleEn: "The Education of a Libertarian"
 authorEn: "Peter Thiel"
-metaEn: "Cato Unbound · April 13, 2009"
+metaEn: "Cato Unbound · April 13, 2009 · English contextual rendering"
 order: 8
 ---
 
@@ -16,7 +16,9 @@ order: 8
 
 ## 인용문
 
-> […] question of how to achieve these goals. Most importantly, **I no longer believe that freedom and democracy are compatible.** By tracing out the development […]
+> I still hold to the conviction I formed as a teenager: genuine human liberty is necessary for the highest good. I oppose taxes that amount to confiscation, totalitarian collectives and the doctrine that every individual must inevitably die. Those commitments are why I still describe myself as a libertarian.
+>
+> But I have to admit that, in the past twenty years, my thinking about the means of reaching those goals has changed at the root. Above all, **I no longer believe that freedom and democracy are compatible.** By retracing how my thinking developed, I hope to set out some of the difficulties that classical liberals face today.
 
 [이 대목 원문](https://www.cato-unbound.org/2009/04/13/peter-thiel/education-libertarian/#:~:text=But%20I%20must%20confess,all%20classical%20liberals%20today.)
 

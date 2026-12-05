@@ -1,4 +1,5 @@
 import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 
 const directory = new URL('../dist/', import.meta.url);
 const paths = ['index.html', 'style.css', 'archive.js', 'generated-cards.js'];
@@ -17,9 +18,31 @@ const contentTypes = {
   webp: 'image/webp'
 };
 
-const assets = paths.map(path => {
+const frontend = ['archive.js', 'generated-cards.js', 'style.css'];
+const hash = createHash('sha256');
+const sources = new Map(frontend.map(path => [path, readFileSync(new URL(path, directory), 'utf8')]));
+
+for (const source of sources.values()) hash.update(source);
+
+const version = hash.digest('hex').slice(0, 16);
+const versioned = path => path.replace(/\.(js|css)$/, '.' + version + '.$1');
+let html = readFileSync(new URL('index.html', directory), 'utf8');
+
+for (const path of frontend) {
+  html = html.replaceAll('"' + path + '"', '"' + versioned(path) + '"');
+}
+
+sources.set('index.html', html);
+
+sources.set(versioned('archive.js'), sources.get('archive.js').replace('./generated-cards.js', './' + versioned('generated-cards.js')));
+
+sources.set(versioned('generated-cards.js'), sources.get('generated-cards.js'));
+
+sources.set(versioned('style.css'), sources.get('style.css'));
+
+const assets = [...paths, ...frontend.map(versioned)].map(path => {
   const type = contentTypes[path.split('.').at(-1)];
-  const source = readFileSync(new URL(path, directory));
+  const source = sources.has(path) ? Buffer.from(sources.get(path)) : readFileSync(new URL(path, directory));
 
   if (!type) throw new Error('Unrecognized asset type: ' + path);
 

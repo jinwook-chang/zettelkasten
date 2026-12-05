@@ -158,3 +158,6 @@ mark {
 .detail-quote p:last-child { margin-bottom: 0; }
 .related-quote { margin: 12px 0; color: var(--muted); font: 1rem/1.5 var(--serif); }
 .related-quote footer { margin-top: 4px; font: .8rem/1.5 var(--sans); }
+
+.full-reading { font-size: 1.125rem; line-height: 1.65; }
+.full-reading p { margin-bottom: 1em; }

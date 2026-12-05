@@ -19,6 +19,7 @@ export const initial = [
         "excerpt": "I don't think I'd heard the word \"**hyperstitioning**\" before, but it's a good one.",
         "reference": "https://x.com/sama/status/2125639418849714280",
         "translation": [
+          "윌 디퓨(@vitrupo가 인용): “당신이 일어나리라고 믿는 일을 말 그대로 당신이 일어나게 만드는 겁니다.”",
           "‘**hyperstitioning**’이라는 단어는 전에 들어본 적 없는 것 같은데, 좋은 표현이다."
         ],
         "related": {
@@ -38,13 +39,13 @@ export const initial = [
     "url": "https://s3.amazonaws.com/arena-attachments/87229/a95227aede6185bf28f96d51c409a55f.pdf#page=455",
     "titleEn": "Meltdown",
     "authorEn": "Nick Land",
-    "metaEn": "Fanged Noumena · Urbanomic / Sequence Press · pp. 442–443",
+    "metaEn": "Fanged Noumena · Urbanomic / Sequence Press · pp. 442–443 · English contextual rendering",
     "order": 2,
     "markdown": "cards/nick-land-meltdown.md",
     "quotes": [
       {
         "text": "Neo-China arrives from the future.",
-        "excerpt": "[…] bacterial sex. **Neo-China arrives from the future.** Hypersynthetic drugs click into digital voodoo.",
+        "excerpt": "By the time software engineering has slipped out of its box and into yours, human security is already staggering toward a crisis. Cloning, the sideways movement of genetic data, transversal replication and cybernetic technologies come flooding in amid a return to bacterial forms of sex.\n\n**Neo-China arrives from the future.**\n\nHyper-synthetic drugs lock into a digital voodoo. Retro-disease. A nanotechnological spasm.\n\nBeyond God’s judgment: meltdown. A China syndrome at planetary scale, the biosphere melting into the technosphere, a speculative bubble in its final crisis, ultravirus, and a revolution from which Christian-socialist ideas of the end times have been stripped, leaving only the scorched core of collapsed security.",
         "reference": "https://stuartjmurray.com/wp-content/uploads/2025/06/Land-Fanged-Noumena-selection.pdf#page=33",
         "translation": [
           "소프트엔지니어링이 자기 상자에서 빠져나와 당신의 상자로 미끄러져 들어올 즈음, 인간 안보는 위기로 휘청거리고 있다. 복제, 유전자 데이터의 수평 이동, 횡단적 복제, 사이버 기술이 세균식 성으로의 회귀 한복판에 밀려든다.",
@@ -55,7 +56,7 @@ export const initial = [
       },
       {
         "text": "Nothing human makes it out of the near-future.",
-        "excerpt": "[…] 2011 … **Nothing human makes it out of the near-future.** […] The Greek complex […]",
+        "excerpt": "As it converges on the terrestrial singularity of meltdown, a culture in the process of disappearing speeds up across a landscape of adaptation heated by digital technology. It crosses thresholds of compression arranged along a steep logistic curve: 1500, 1756, 1884, 1948, 1980, 1996, 2004, 2008, 2010, 2011 …\n\n**Nothing human makes it out of the near-future.**\n\nThe Greek complex of rationalized paternal descent, a supposedly universal settled identity, and slavery established by institutions programs politics to police against the cyberian. This policing serves a paranoid ideal of self-reliance and is organized around the Human Security System.",
         "reference": "https://stuartjmurray.com/wp-content/uploads/2025/06/Land-Fanged-Noumena-selection.pdf#page=34",
         "translation": [
           "지구의 멜트다운 특이점을 향해 수렴하면서, 퇴장해 가는 문화는 디지털 기술이 달군 적응 지형을 가로질러 가속한다. 그 과정에서 가파른 로지스틱 곡선에 맞춰 배열된 압축의 문턱을 지난다. 1500, 1756, 1884, 1948, 1980, 1996, 2004, 2008, 2010, 2011 …",
@@ -123,13 +124,13 @@ export const initial = [
     "url": "https://stealthiswiki.com/library/mark-fisher-k-punk-the-collected-and-unpublished-writings#toc4:~:text=Mark%20wrote%20rivetingly%20about%20high%20culture",
     "titleEn": "K-Punk · Foreword",
     "authorEn": "Simon Reynolds",
-    "metaEn": "Mark Fisher, K-Punk · Repeater Books, 2018",
+    "metaEn": "Mark Fisher, K-Punk · Repeater Books, 2018 · English contextual rendering",
     "order": 5,
     "markdown": "cards/k-punk-foreword.md",
     "quotes": [
       {
         "text": "connected loneliness and distracted boredom",
-        "excerpt": "[…] visual arts, photography, literature, highbrow cinema. […] politics, philosophy, mental health, the Internet and social media (the phenomenology of digital life — its peculiar affects of **connected loneliness and distracted boredom**). Often, and most crucially, Mark wrote about many — sometimes all — of these things at the same time.",
+        "excerpt": "Mark wrote vividly about high culture too, taking in visual art, photography, literature and art cinema. He was equally perceptive about politics, philosophy, mental health, the internet and social media, including the texture of life online and its distinctive feelings of **connected loneliness and distracted boredom**. Above all, he would bring many of these subjects, and sometimes every one of them, together in the same piece.",
         "reference": "https://stealthiswiki.com/library/mark-fisher-k-punk-the-collected-and-unpublished-writings#toc4:~:text=Mark%20wrote%20rivetingly%20about%20high%20culture,of%20these%20things%20at%20the%20same%20time.",
         "translation": [
           "마크는 고급문화에 대해서도 강렬하게 썼다. 시각예술, 사진, 문학, 예술영화가 그 대상이었다. 그리고 정치, 철학, 정신 건강, 인터넷과 소셜 미디어를 예리하게 다뤘다. 이를테면 디지털 삶의 현상학에서 나타나는 독특한 정동인 **연결된 고독과 산만한 권태** 말이다. 그리고 무엇보다 중요한 것은, 마크가 이 가운데 많은 주제를, 때로는 그 전부를, 한꺼번에 다루곤 했다는 것이다."
@@ -147,18 +148,14 @@ export const initial = [
     "url": "https://www.textlog.de/nietzsche/schriften/froehliche-wissenschaft/der-tolle-mensch",
     "titleEn": "The Gay Science · The Madman",
     "authorEn": "Friedrich Nietzsche",
-    "metaEn": "Book III · §125",
+    "metaEn": "Book III · §125 · English translation by Thomas Common",
     "order": 6,
     "markdown": "cards/nietzsche-madman.md",
     "quotes": [
       {
         "text": "God is dead!",
-        "excerpt": "Can you not yet smell the decay of God? Even gods decay!\n\n**God is dead!** God remains dead! And we have killed him! How shall we console ourselves, the murderers of all murderers?",
-        "reference": "https://www.textlog.de/nietzsche/schriften/froehliche-wissenschaft/der-tolle-mensch#:~:text=auch%20G%C3%B6tter%20verwesen,die%20M%C3%B6rder%20aller%20M%C3%B6rder",
-        "translation": [
-          "신의 썩는 냄새가 아직도 나지 않는가? 신들도 썩는다!”",
-          "“**신은 죽었다!** 신은 죽은 채로 있다! 그리고 우리가 그를 죽였다! 살인자 중의 살인자인 우리는 어떻게 스스로를 위로할 것인가?"
-        ]
+        "excerpt": "Have you ever heard of the madman who on a bright morning lighted a lantern and ran to the market-place calling out unceasingly: \"I seek God! I seek God!\"--As there were many people standing about who did not believe in God, he caused a great deal of amusement. Why! is he lost? said one. Has he strayed away like a child? said another. Or does he keep himself hidden? Is he afraid of us? Has he taken a sea-voyage? Has he emigrated?--the people cried out laughingly, all in a hubbub. The insane man jumped into their midst and transfixed them with his glances.\n\n\"Where is God gone?\" he called out. \"I mean to tell you! We have killed him,--you and I! We are all his murderers! But how have we done it? How were we able to drink up the sea? Who gave us the sponge to wipe away the whole horizon? What did we do when we loosened this earth from its sun? Whither does it now move? Whither do we move? Away from all suns? Do we not dash on unceasingly? Back-wards, sideways, forewards, in all directions? Is there still an above and below? Do we not stray, as through infinite nothingness? Does not empty space breathe upon us? Has it not become colder? Does not night come on continually, darker and darker? Shall we not have to light lanterns in the morning? Do we not hear the noise of the grave-diggers who are burying God? Do we not smell the divine putrefaction?--for even Gods putrefy!\n\n**God is dead!** God remains dead! And we have killed him! How shall we console ourselves, the most murderous of all murderers? The holiest and the mightiest that the world has hitherto possessed, has bled to death under our knife,--who will wipe the blood from us? With what water could we cleanse ourselves? What lustrums, what sacred games shall we have to devise? Is not the magnitude of this deed too great for us? Shall we not ourselves have to become Gods, merely to seem worthy of it? There never was a greater event,--and on account of it, all who are born after us belong to a higher history than any history hitherto!\"--Here the madman was silent and looked again at his hearers; they also were silent and looked at him in surprise.\n\nAt last he threw his lantern on the ground, so that it broke in pieces and was extinguished. \"I come too early,\" he then said, \"I am not yet at the right time. This prodigious event is still on its way, and is travelling,--it has not yet reached men's ears. Lightning and thunder need time, the light of the stars needs time, deeds need time, even after they are done, to be seen and heard. This deed is as yet further from them than the furthest star,--and yet they have done it!\"\n\nIt is further stated that the madman made his way into different churches on the same day, and there intoned his Requiem æternam deo. When led out and called to account, he always gave the reply: \"What are these churches now, if they are not the tombs and monuments of God?\"--",
+        "reference": "https://www.textlog.de/nietzsche/schriften/froehliche-wissenschaft/der-tolle-mensch#:~:text=auch%20G%C3%B6tter%20verwesen,die%20M%C3%B6rder%20aller%20M%C3%B6rder"
       }
     ],
     "full": {
@@ -181,18 +178,14 @@ export const initial = [
     "url": "https://projekt-gutenberg.org/authors/friedrich-wilhelm-nietzsche/books/also-sprach-zarathustra-ein-buch-fuer-alle-und-keinen/chapter/31/",
     "titleEn": "Thus Spoke Zarathustra · On the Tarantulas",
     "authorEn": "Friedrich Nietzsche",
-    "metaEn": "Part II",
+    "metaEn": "Part II · English translation by Thomas Common",
     "order": 7,
     "markdown": "cards/nietzsche-tarantulas.md",
     "quotes": [
       {
-        "text": "Look, here is the tarantula’s cave!",
-        "excerpt": "**Look, here is the tarantula’s cave!** Do you want to see her for yourself? Here hangs her web: touch it so that it trembles.\n\nHere she comes willingly. Welcome, tarantula! Black upon your back sits your triangle, your distinguishing mark; and I know what sits in your soul as well.",
-        "reference": "https://projekt-gutenberg.org/authors/friedrich-wilhelm-nietzsche/books/also-sprach-zarathustra-ein-buch-fuer-alle-und-keinen/chapter/31/",
-        "translation": [
-          "**보라, 여기가 타란툴라의 굴이다!** 그놈을 직접 보고 싶은가? 여기 그물이 걸려 있다. 건드려서 떨리게 해 보라.",
-          "기꺼이 나오는군. 잘 왔다, 타란툴라야! 네 등에는 검은 삼각형, 너의 표지가 새겨져 있다. 네 영혼에 무엇이 들어 있는지도 나는 안다."
-        ]
+        "text": "Lo, this is the tarantula’s den!",
+        "excerpt": "**Lo, this is the tarantula’s den!** Wouldst thou see the tarantula itself? Here hangeth its web: touch this, so that it may tremble.\n\nThere cometh the tarantula willingly: Welcome, tarantula! Black on thy back is thy triangle and symbol; and I know also what is in thy soul.\n\nRevenge is in thy soul: wherever thou bitest, there ariseth black scab; with revenge, thy poison maketh the soul giddy!\n\nThus do I speak unto you in parable, ye who make the soul giddy, ye preachers of EQUALITY! Tarantulas are ye unto me, and secretly revengeful ones!\n\nBut I will soon bring your hiding-places to the light: therefore do I laugh in your face my laughter of the height.\n\nTherefore do I tear at your web, that your rage may lure you out of your den of lies, and that your revenge may leap forth from behind your word “justice.”\n\nBecause, FOR MAN TO BE REDEEMED FROM REVENGE—that is for me the bridge to the highest hope, and a rainbow after long storms.\n\nOtherwise, however, would the tarantulas have it. “Let it be very justice for the world to become full of the storms of our vengeance”—thus do they talk to one another.\n\n“Vengeance will we use, and insult, against all who are not like us”—thus do the tarantula-hearts pledge themselves.\n\n“And ‘Will to Equality’—that itself shall henceforth be the name of virtue; and against all that hath power will we raise an outcry!”\n\nYe preachers of equality, the tyrant-frenzy of impotence crieth thus in you for “equality”: your most secret tyrant-longings disguise themselves thus in virtue-words!\n\nFretted conceit and suppressed envy—perhaps your fathers’ conceit and envy: in you break they forth as flame and frenzy of vengeance.\n\nWhat the father hath hid cometh out in the son; and oft have I found in the son the father’s revealed secret.\n\nInspired ones they resemble: but it is not the heart that inspireth them—but vengeance. And when they become subtle and cold, it is not spirit, but envy, that maketh them so.\n\nTheir jealousy leadeth them also into thinkers’ paths; and this is the sign of their jealousy—they always go too far: so that their fatigue hath at last to go to sleep on the snow.\n\nIn all their lamentations soundeth vengeance, in all their eulogies is maleficence; and being judge seemeth to them bliss.\n\nBut thus do I counsel you, my friends: distrust all in whom the impulse to punish is powerful!\n\nThey are people of bad race and lineage; out of their countenances peer the hangman and the sleuth-hound.\n\nDistrust all those who talk much of their justice! Verily, in their souls not only honey is lacking.\n\nAnd when they call themselves “the good and just,” forget not, that for them to be Pharisees, nothing is lacking but—power!\n\nMy friends, I will not be mixed up and confounded with others.\n\nThere are those who preach my doctrine of life, and are at the same time preachers of equality, and tarantulas.\n\nThat they speak in favour of life, though they sit in their den, these poison-spiders, and withdrawn from life—is because they would thereby do injury.\n\nTo those would they thereby do injury who have power at present: for with those the preaching of death is still most at home.\n\nWere it otherwise, then would the tarantulas teach otherwise: and they themselves were formerly the best world-maligners and heretic-burners.\n\nWith these preachers of equality will I not be mixed up and confounded. For thus speaketh justice UNTO ME: “Men are not equal.”\n\nAnd neither shall they become so! What would be my love to the Superman, if I spake otherwise?\n\nOn a thousand bridges and piers shall they throng to the future, and always shall there be more war and inequality among them: thus doth my great love make me speak!\n\nInventors of figures and phantoms shall they be in their hostilities; and with those figures and phantoms shall they yet fight with each other the supreme fight!\n\nGood and evil, and rich and poor, and high and low, and all names of values: weapons shall they be, and sounding signs, that life must again and again surpass itself!\n\nAloft will it build itself with columns and stairs—life itself: into remote distances would it gaze, and out towards blissful beauties— THEREFORE doth it require elevation!\n\nAnd because it requireth elevation, therefore doth it require steps, and variance of steps and climbers! To rise striveth life, and in rising to surpass itself.\n\nAnd just behold, my friends! Here where the tarantula’s den is, riseth aloft an ancient temple’s ruins—just behold it with enlightened eyes!\n\nVerily, he who here towered aloft his thoughts in stone, knew as well as the wisest ones about the secret of life!\n\nThat there is struggle and inequality even in beauty, and war for power and supremacy: that doth he here teach us in the plainest parable.\n\nHow divinely do vault and arch here contrast in the struggle: how with light and shade they strive against each other, the divinely striving ones.—\n\nThus, steadfast and beautiful, let us also be enemies, my friends! Divinely will we strive AGAINST one another!—\n\nAlas! There hath the tarantula bit me myself, mine old enemy! Divinely steadfast and beautiful, it hath bit me on the finger!\n\n“Punishment must there be, and justice”—so thinketh it: “not gratuitously shall he here sing songs in honour of enmity!”\n\nYea, it hath revenged itself! And alas! now will it make my soul also dizzy with revenge!\n\nThat I may NOT turn dizzy, however, bind me fast, my friends, to this pillar! Rather will I be a pillar-saint than a whirl of vengeance!\n\nVerily, no cyclone or whirlwind is Zarathustra: and if he be a dancer, he is not at all a tarantula-dancer!—\n\nThus spake Zarathustra.",
+        "reference": "https://projekt-gutenberg.org/authors/friedrich-wilhelm-nietzsche/books/also-sprach-zarathustra-ein-buch-fuer-alle-und-keinen/chapter/31/"
       }
     ],
     "full": {
@@ -240,13 +233,13 @@ export const initial = [
     "url": "https://www.cato-unbound.org/2009/04/13/peter-thiel/education-libertarian/",
     "titleEn": "The Education of a Libertarian",
     "authorEn": "Peter Thiel",
-    "metaEn": "Cato Unbound · April 13, 2009",
+    "metaEn": "Cato Unbound · April 13, 2009 · English contextual rendering",
     "order": 8,
     "markdown": "cards/peter-thiel-education-of-a-libertarian.md",
     "quotes": [
       {
         "text": "I no longer believe that freedom and democracy are compatible.",
-        "excerpt": "[…] question of how to achieve these goals. Most importantly, **I no longer believe that freedom and democracy are compatible.** By tracing out the development […]",
+        "excerpt": "I still hold to the conviction I formed as a teenager: genuine human liberty is necessary for the highest good. I oppose taxes that amount to confiscation, totalitarian collectives and the doctrine that every individual must inevitably die. Those commitments are why I still describe myself as a libertarian.\n\nBut I have to admit that, in the past twenty years, my thinking about the means of reaching those goals has changed at the root. Above all, **I no longer believe that freedom and democracy are compatible.** By retracing how my thinking developed, I hope to set out some of the difficulties that classical liberals face today.",
         "reference": "https://www.cato-unbound.org/2009/04/13/peter-thiel/education-libertarian/#:~:text=But%20I%20must%20confess,all%20classical%20liberals%20today.",
         "translation": [
           "나는 십 대 때 품었던 믿음을 여전히 지킨다. 진정한 인간의 자유가 최고의 선을 위한 전제 조건이라는 믿음이다. 나는 몰수에 가까운 세금과 전체주의적 집단, 그리고 모든 개인의 죽음이 불가피하다는 이데올로기에 반대한다. 이 모든 이유에서 나는 여전히 자신을 ‘자유지상주의자’라고 부른다.",

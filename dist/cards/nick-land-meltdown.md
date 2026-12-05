@@ -8,7 +8,7 @@ meta: "Fanged Noumena · Urbanomic / Sequence Press · pp. 442–443"
 url: "https://s3.amazonaws.com/arena-attachments/87229/a95227aede6185bf28f96d51c409a55f.pdf#page=455"
 titleEn: "Meltdown"
 authorEn: "Nick Land"
-metaEn: "Fanged Noumena · Urbanomic / Sequence Press · pp. 442–443"
+metaEn: "Fanged Noumena · Urbanomic / Sequence Press · pp. 442–443 · English contextual rendering"
 order: 2
 ---
 
@@ -16,7 +16,13 @@ order: 2
 
 ## 인용문
 
-> […] bacterial sex. **Neo-China arrives from the future.** Hypersynthetic drugs click into digital voodoo.
+> By the time software engineering has slipped out of its box and into yours, human security is already staggering toward a crisis. Cloning, the sideways movement of genetic data, transversal replication and cybernetic technologies come flooding in amid a return to bacterial forms of sex.
+>
+> **Neo-China arrives from the future.**
+>
+> Hyper-synthetic drugs lock into a digital voodoo. Retro-disease. A nanotechnological spasm.
+>
+> Beyond God’s judgment: meltdown. A China syndrome at planetary scale, the biosphere melting into the technosphere, a speculative bubble in its final crisis, ultravirus, and a revolution from which Christian-socialist ideas of the end times have been stripped, leaving only the scorched core of collapsed security.
 
 [이 대목 원문](https://stuartjmurray.com/wp-content/uploads/2025/06/Land-Fanged-Noumena-selection.pdf#page=33)
 
@@ -32,7 +38,11 @@ order: 2
 
 ## 인용문
 
-> […] 2011 … **Nothing human makes it out of the near-future.** […] The Greek complex […]
+> As it converges on the terrestrial singularity of meltdown, a culture in the process of disappearing speeds up across a landscape of adaptation heated by digital technology. It crosses thresholds of compression arranged along a steep logistic curve: 1500, 1756, 1884, 1948, 1980, 1996, 2004, 2008, 2010, 2011 …
+>
+> **Nothing human makes it out of the near-future.**
+>
+> The Greek complex of rationalized paternal descent, a supposedly universal settled identity, and slavery established by institutions programs politics to police against the cyberian. This policing serves a paranoid ideal of self-reliance and is organized around the Human Security System.
 
 [이 대목 원문](https://stuartjmurray.com/wp-content/uploads/2025/06/Land-Fanged-Noumena-selection.pdf#page=34)
 

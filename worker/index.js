@@ -117,7 +117,8 @@ export default {
     if (!file) return new Response('Not found', { status: 404 });
 
     const [type, encoded] = file;
-    const headers = { 'Content-Type': type, 'Cache-Control': 'private, no-cache' };
+    const cache = type.startsWith('text/html') ? 'private, no-store' : 'private, no-cache';
+    const headers = { 'Content-Type': type, 'Cache-Control': cache };
     const body = request.method === 'HEAD' ? null : Uint8Array.from(atob(encoded), byte => byte.charCodeAt(0));
 
     return new Response(body, { headers });
