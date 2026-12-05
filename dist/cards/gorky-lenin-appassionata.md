@@ -20,7 +20,7 @@ order: 14
 
 > Gorky recalls an evening at Yekaterina Peshkova’s home in Moscow, where Isai Dobrowein played Beethoven. Lenin said he could listen to the Appassionata every day. It made him proud, he said, that people could bring such astonishing music into the world.
 >
-> Then, according to Gorky, he smiled rather sadly and added that he could not listen to music often: it affected his nerves. It made him want to say affectionate, foolish things and **pat the heads of people who, living in a filthy hell, can create such beauty**.
+> Then, according to Gorky, **he smiled rather sadly and added that he could not listen to music often: it affected his nerves.** It made him want to say affectionate, foolish things and pat the heads of people who, living in a filthy hell, can create such beauty.
 >
 > The recollection ends with a reversal. Lenin says that people would bite the hand that tried to pat them and turns to the harshness he thought politics demanded, even though violence against people went against the ideal he professed. Gorky’s account sets that conviction alongside the tenderness the music stirred in him.
 
