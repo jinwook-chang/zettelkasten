@@ -18,7 +18,7 @@ order: 11
 
 ## 인용문
 
-> Athenaeus preserves two versions of the trial of Phryne of Thespiae. In the account attributed to Hermippus, the orator Hypereides defended her. When his speech seemed unlikely to prevent a conviction, he brought her before the jurors, tore open her clothing and **made the sight of her part of his plea**. The jurors, moved by pity and religious awe, let her go.
+> Athenaeus preserves two versions of the trial of Phryne of Thespiae. In the account attributed to Hermippus, the orator Hypereides defended her. When his speech seemed unlikely to prevent a conviction, **he brought her before the jurors, tore open her clothing and made the sight of her part of his plea. The jurors, moved by pity and religious awe, let her go.**
 >
 > Athenaeus also quotes a different account from the comic poet Posidippus. There, Phryne is the one who acts: on trial for her life, she goes from juror to juror and takes their hands in tears. She barely escapes with her life. The two accounts give very different answers to who won the acquittal and how.
 
