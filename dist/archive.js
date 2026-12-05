@@ -211,7 +211,7 @@ function renderDetail(entry) {
       full.append(section);
     }
 
-    details.querySelector('.passage').before(full);
+    details.append(full);
   }
 }
 
