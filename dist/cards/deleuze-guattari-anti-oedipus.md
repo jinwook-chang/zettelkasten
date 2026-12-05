@@ -18,7 +18,7 @@ order: 9
 
 ## 인용문
 
-> But which is the revolutionary path? Is there one? To withdraw from the world market, as Samir Amin advises Third World countries, in a curious revival of the fascist ‘economic solution’? Or to go in the opposite direction? That is, to go still further in the movement of the market, of decoding and deterritorialization? For perhaps the flows have not yet been sufficiently deterritorialized or decoded, from the standpoint of a theory and practice of flows with a high schizophrenic charge. Not to withdraw from the process but to go further, to **accelerate the process**, as Nietzsche put it. In truth, in this matter, we have seen nothing yet.
+> But which is the revolutionary path? Is there one? To withdraw from the world market, as Samir Amin advises Third World countries, in a curious revival of the fascist ‘economic solution’? Or to go in the opposite direction? That is, to go still further in the movement of the market, of decoding and deterritorialization? For perhaps the flows have not yet been sufficiently deterritorialized or decoded, from the standpoint of a theory and practice of flows with a high schizophrenic charge. **Not to withdraw from the process but to go further, to accelerate the process, as Nietzsche put it.** In truth, in this matter, we have seen nothing yet.
 
 [이 대목 원문](https://arsmagica.fr/sites/default/files/Textes/Deleuze_Guattari_LAnti-Oedipe_1972.pdf#page=285)
 
