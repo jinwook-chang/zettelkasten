@@ -88,6 +88,16 @@ function entryLine(entry) {
   return [entry.author, entry.source].filter(Boolean).join(' · ');
 }
 
+function markedText(element, value) {
+  const parts = value.split(/\*\*(.+?)\*\*/gs);
+
+  for (const [index, part] of parts.entries()) {
+    element.append(index % 2 ? node('mark', '', part) : part);
+  }
+
+  return element;
+}
+
 function show(entry) {
   details.replaceChildren(artwork(entry), node('h2', 'detail-heading', entry.source));
   details.querySelector('h2').id = 'detail-title';
@@ -95,18 +105,10 @@ function show(entry) {
 
   for (const item of entry.quotes) {
     const passage = node('section', 'passage');
-
-    if (item.before) {
-      passage.append(node('h3', 'context-label', '앞 맥락'), node('p', 'context', item.before));
-    }
-
-    passage.append(node('blockquote', 'detail-quote', item.excerpt || item.text));
+    const quote = node('blockquote', 'detail-quote', item.excerpt ? '' : item.text);
+    passage.append(item.excerpt ? markedText(quote, item.excerpt) : quote);
 
     if (item.note) passage.append(node('p', 'detail-note', item.note));
-
-    if (item.after) {
-      passage.append(node('h3', 'context-label', '뒤 맥락'), node('p', 'context', item.after));
-    }
 
     details.append(passage);
   }
@@ -116,7 +118,7 @@ function show(entry) {
 
     for (const [label, paragraphs] of Object.entries(entry.full)) {
       const section = node('details', 'full-section');
-      section.append(node('summary', '', label), ...paragraphs.map(text => node('p', '', text)));
+      section.append(node('summary', '', label), ...paragraphs.map(text => markedText(node('p'), text)));
       full.append(section);
     }
 
@@ -156,9 +158,9 @@ function render() {
 
     return !query || normalize([
       entryLine(entry), entry.meta, entry.cover,
-      ...entry.quotes.flatMap(quote => [quote.text, quote.excerpt, quote.note, quote.before, quote.after]),
+      ...entry.quotes.flatMap(quote => [quote.text, quote.excerpt, quote.note]),
       ...Object.values(entry.full || {}).flat()
-    ].join(' ')).includes(query);
+    ].join(' ').replaceAll('**', '')).includes(query);
   });
 
   count.textContent = '출처 ' + entries.length + '개';

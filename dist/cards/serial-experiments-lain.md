@@ -15,8 +15,4 @@ order: 4
 
 ## 인용문
 
-> Present day, present time.
-
-### 뒤 맥락
-
-짧은 내레이션 뒤에 웃음소리가 들리고, 이어 bôa의 〈Duvet〉가 흐르는 오프닝 시퀀스가 시작된다.
+> **Present day, present time.**

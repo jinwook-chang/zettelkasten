@@ -19,7 +19,7 @@ order: 7
 
 ## 한국어 번역 전문 (아카이브 번역)
 
-보라, 여기가 타란툴라의 굴이다! 그놈을 직접 보고 싶은가? 여기 그물이 걸려 있다. 건드려서 떨리게 해 보라.
+**보라, 여기가 타란툴라의 굴이다!** 그놈을 직접 보고 싶은가? 여기 그물이 걸려 있다. 건드려서 떨리게 해 보라.
 
 기꺼이 나오는군. 잘 왔다, 타란툴라야! 네 등에는 검은 삼각형, 너의 표지가 새겨져 있다. 네 영혼에 무엇이 들어 있는지도 나는 안다.
 
@@ -81,7 +81,7 @@ order: 7
 
 ## 독일어 원문 전문
 
-Siehe, das ist der Tarantel Höhle! Willst du sie selber sehn? Hier hängt ihr Netz: rühre daran, dass es erzittert.
+**Siehe, das ist der Tarantel Höhle!** Willst du sie selber sehn? Hier hängt ihr Netz: rühre daran, dass es erzittert.
 
 Da kommt sie willig: willkommen, Tarantel! Schwarz sitzt auf deinem Rücken dein Dreieck und Wahrzeichen; und ich weiss auch, was in deiner Seele sitzt.
 

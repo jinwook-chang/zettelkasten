@@ -15,16 +15,8 @@ order: 9
 
 ## 인용문
 
-### 앞 맥락
-
-두 저자는 어느 길이 혁명적 경로인지 묻는다. 사미르 아민이 제3세계에 제안한 세계시장 철수와, 반대로 시장의 탈코드화와 탈영토화 운동을 더 밀고 나가는 길을 대비한다. 흐름이 아직 충분히 탈코드화되거나 탈영토화되지 않았을 가능성을 제기한다.
-
-> Non pas se retirer du procès, mais aller plus loin, « accélérer le procès », comme disait Nietzsche
+> Non pas se retirer du procès, mais aller plus loin, « **accélérer le procès** », comme disait Nietzsche : en vérité, dans cette matière, nous n’avons encore rien vu.
 
 ### 번역 · 주석
 
 “과정에서 물러서지 말고 더 멀리 나아가, 니체가 말했듯 ‘과정을 가속하는’ 것.” (아카이브 번역)
-
-### 뒤 맥락
-
-이어 저자들은 이 문제에서 우리가 아직 아무것도 보지 못했다고 덧붙인다. 구분선 뒤의 다음 단락은 자본주의와 글쓰기의 관계로 넘어간다.

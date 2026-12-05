@@ -134,5 +134,9 @@ dialog::backdrop { background: #201c16ad; }
 }
 
 .passage + .passage { margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--line); }
-.context-label { margin: 13px 0 3px; font-size: .82rem; color: var(--accent); }
-.context { max-width: 68ch; margin: 0 0 8px; font-size: .95rem; }
+mark {
+  background: #ead6a1;
+  color: inherit;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}

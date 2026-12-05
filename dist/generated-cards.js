@@ -12,8 +12,8 @@ export const initial = [
     "markdown": "cards/sama-hyperstitioning.md",
     "quotes": [
       {
-        "text": "I don't think I'd heard the word \"hyperstitioning\" before, but it's a good one.",
-        "before": "인용된 게시물은 전 OpenAI 연구원 윌 디퓨의 발언을 소개한다. 그는 앤스로픽의 일부 인사들이 AI의 위험을 크게 보면서도 다른 곳에서 개발 중이라는 이유로 자신들도 개발을 멈출 수 없다고 여기는 상황을 설명한다. 그런 믿음에 따라 행동하는 것이 정작 피할 수 없다고 여긴 결과를 현실로 만들 수 있다는 이야기다.",
+        "text": "hyperstitioning",
+        "excerpt": "I don't think I'd heard the word \"**hyperstitioning**\" before, but it's a good one.",
         "note": "“‘hyperstitioning’이라는 단어는 전에 들어본 적 없는 것 같은데, 좋은 표현이다.” (아카이브 번역)"
       }
     ]
@@ -31,15 +31,13 @@ export const initial = [
     "quotes": [
       {
         "text": "Neo-China arrives from the future.",
-        "before": "복제, 유전자 정보의 이동, 사이버네틱 기술이 밀려들면서 랜드가 말하는 ‘인간 안보’가 위기에 처한다.",
-        "note": "네오차이나가 미래에서 도착한다. · p. 442",
-        "after": "합성 약물, 질병, 나노 기술의 발작을 짧게 나열한 뒤, 생물권이 기술권으로 녹아들고 투기 거품이 위기에 이르는 상황을 ‘멜트다운’이라 부른다."
+        "excerpt": "[…] lurching into crisis. […] **Neo-China arrives from the future.** Hypersynthetic drugs […]",
+        "note": "네오차이나가 미래에서 도착한다. · p. 442"
       },
       {
         "text": "Nothing human makes it out of the near-future.",
-        "before": "디지털 기술의 열 속에서 문화가 멜트다운을 향해 가속한다고 쓰며, 연도 사이의 간격이 급격히 좁아지는 목록을 제시한다.",
-        "note": "인간적인 것은 아무것도 가까운 미래를 살아남지 못한다. · p. 443",
-        "after": "이어지는 단락은 인간을 중심으로 한 안보 질서를 묘사하고, 그 질서가 인공지능을 재산으로 가두려 한다는 장면으로 넘어간다."
+        "excerpt": "[…] 2010, 2011 … **Nothing human makes it out of the near-future.** […] The Greek complex […]",
+        "note": "인간적인 것은 아무것도 가까운 미래를 살아남지 못한다. · p. 443"
       }
     ]
   },
@@ -56,9 +54,8 @@ export const initial = [
     "quotes": [
       {
         "text": "things go the way they do, and often in spite of what we want.",
-        "before": "에코는 하이퍼텍스트나 전쟁 게임이라면 워털루 전투에서 블뤼허의 독일군 대신 그루시의 프랑스군이 도착하도록 이야기를 바꿀 수 있다고 말한다. 반면 빅토르 위고가 그린 워털루의 비극적 장엄함은 결과를 바꿀 수 없다는 데서 나온다.",
-        "note": "“일은 흘러가는 대로 흘러가며, 흔히 우리의 바람과는 상관없이 그렇게 된다.” (아카이브 번역)",
-        "after": "《전쟁과 평화》에서 안드레이가 죽는 결말과, 파국을 피할 수도 있었지만 자신의 약점이나 맹목 때문에 그 길로 빠져드는 비극의 주인공들이 이어지는 예다."
+        "excerpt": "[…] Hugo resides in the notion that **things go the way they do, and often in spite of what we want.** The beauty of […]",
+        "note": "“일은 흘러가는 대로 흘러가며, 흔히 우리의 바람과는 상관없이 그렇게 된다.” (아카이브 번역)"
       }
     ]
   },
@@ -75,7 +72,7 @@ export const initial = [
     "quotes": [
       {
         "text": "Present day, present time.",
-        "after": "짧은 내레이션 뒤에 웃음소리가 들리고, 이어 bôa의 〈Duvet〉가 흐르는 오프닝 시퀀스가 시작된다."
+        "excerpt": "**Present day, present time.**"
       }
     ]
   },
@@ -86,16 +83,14 @@ export const initial = [
     "cover": "K-Punk",
     "image": "img/fisher.webp",
     "meta": "Mark Fisher, K-Punk · Repeater Books, 2018",
-    "url": "https://stealthiswiki.com/library/mark-fisher-k-punk-the-collected-and-unpublished-writings#toc4",
+    "url": "https://stealthiswiki.com/library/mark-fisher-k-punk-the-collected-and-unpublished-writings#toc4:~:text=Mark%20wrote%20rivetingly%20about%20high%20culture",
     "order": 5,
     "markdown": "cards/k-punk-foreword.md",
     "quotes": [
       {
         "text": "connected loneliness and distracted boredom",
-        "excerpt": "politics, philosophy, mental health, the Internet and social media (the phenomenology of digital life — its peculiar affects of connected loneliness and distracted boredom).",
-        "before": "레이놀즈는 피셔를 자기 세대의 가장 뛰어난 음악 저술가로 평가한 뒤, 그가 텔레비전·SF·대중영화부터 시각예술·사진·문학·예술영화까지 폭넓게 다뤘다고 말한다. 이어 피셔가 예리하게 탐구했던 다른 주제들을 열거한다.",
-        "note": "정치, 철학, 정신 건강, 인터넷과 소셜 미디어. 레이놀즈는 그중 디지털 삶의 독특한 정동을 ‘연결된 고독과 산만한 권태’라고 부른다.",
-        "after": "레이놀즈가 특히 중요하게 본 점은 피셔가 이 주제들을 한 글에서 함께 다뤘다는 것이다. 그는 《사파이어와 스틸》에서 형이상학을, 조이 디비전의 노래에서 정신분석의 통찰을, 베리얼이나 큐브릭의 작품에서 정치적 울림을 읽어내는 것을 예로 든다."
+        "excerpt": "[…] visual arts, photography, literature, highbrow cinema. […] politics, philosophy, mental health, the Internet and social media (the phenomenology of digital life — its peculiar affects of **connected loneliness and distracted boredom**). Often, and most crucially, Mark wrote about many — sometimes all — of these things at the same time.",
+        "note": "연결된 고독과 산만한 권태"
       }
     ]
   },
@@ -118,14 +113,14 @@ export const initial = [
       "한국어 번역 전문 (아카이브 번역)": [
         "대낮처럼 밝은 오전에 등불을 켜고 시장으로 달려가 쉬지 않고 “나는 신을 찾는다! 나는 신을 찾는다!”라고 외친 그 광인 이야기를 들어보지 못했는가? 마침 거기에는 신을 믿지 않는 사람들이 많이 모여 있었으므로, 그는 큰 웃음거리가 되었다. 신이 어디로 사라지기라도 했나? 한 사람이 말했다. 어린아이처럼 길을 잃었나? 다른 사람이 말했다. 아니면 숨어 있나? 우리가 무섭나? 배를 타고 떠났나? 이민이라도 갔나? 그들은 뒤섞여 소리치고 웃었다. 광인은 그들 한가운데로 뛰어들어 눈빛으로 그들을 꿰뚫었다.",
         "“신은 어디로 갔는가?” 그가 외쳤다. “내가 말해 주겠다! 우리가 그를 죽였다. 너희와 내가! 우리 모두가 그의 살인자다! 그러나 우리는 어떻게 이런 일을 했는가? 어떻게 바다를 다 마셔 버릴 수 있었는가? 누가 우리에게 지평선 전체를 지워 버릴 해면을 주었는가? 이 지구를 태양에 묶은 사슬을 풀었을 때, 우리는 무슨 일을 한 것인가? 이제 지구는 어디로 움직이는가? 우리는 어디로 움직이는가? 모든 태양에서 멀어지는가? 우리는 끊임없이 추락하고 있지 않은가? 뒤로, 옆으로, 앞으로, 사방으로? 이제도 위와 아래가 있는가? 우리는 무한한 무(無) 속을 헤매는 듯하지 않은가? 텅 빈 공간이 우리에게 숨을 내뿜지 않는가? 더 추워지지 않았는가? 밤이, 더 깊은 밤이 끊임없이 오지 않는가? 아침부터 등불을 켜야 하지 않는가? 신을 묻는 무덤 파는 이들의 소음이 아직도 들리지 않는가? 신의 썩는 냄새가 아직도 나지 않는가? 신들도 썩는다!”",
-        "“신은 죽었다! 신은 죽은 채로 있다! 그리고 우리가 그를 죽였다! 살인자 중의 살인자인 우리는 어떻게 스스로를 위로할 것인가? 세상이 이제껏 가졌던 가장 거룩하고 강력한 것이 우리 칼날 아래 피를 다 쏟았다. 누가 우리에게서 이 피를 닦아 줄 것인가? 무슨 물로 우리를 씻을 수 있는가? 우리는 어떤 속죄 의식과 어떤 신성한 놀이를 고안해야 할 것인가? 이 행위의 위대함은 우리에게 너무 벅찬 것이 아닌가? 이 행위에 걸맞아 보이기라도 하려면 우리 스스로 신이 되어야 하지 않는가? 이보다 더 위대한 행위는 없었다. 그리고 우리 뒤에 태어나는 사람은 누구든 이 행위 때문에 지금까지의 모든 역사보다 더 높은 역사에 속할 것이다!” 여기서 광인은 말을 멈추고 청중을 다시 바라보았다. 그들도 침묵하며 어리둥절한 눈으로 그를 쳐다보았다.",
+        "“**신은 죽었다!** 신은 죽은 채로 있다! 그리고 우리가 그를 죽였다! 살인자 중의 살인자인 우리는 어떻게 스스로를 위로할 것인가? 세상이 이제껏 가졌던 가장 거룩하고 강력한 것이 우리 칼날 아래 피를 다 쏟았다. 누가 우리에게서 이 피를 닦아 줄 것인가? 무슨 물로 우리를 씻을 수 있는가? 우리는 어떤 속죄 의식과 어떤 신성한 놀이를 고안해야 할 것인가? 이 행위의 위대함은 우리에게 너무 벅찬 것이 아닌가? 이 행위에 걸맞아 보이기라도 하려면 우리 스스로 신이 되어야 하지 않는가? 이보다 더 위대한 행위는 없었다. 그리고 우리 뒤에 태어나는 사람은 누구든 이 행위 때문에 지금까지의 모든 역사보다 더 높은 역사에 속할 것이다!” 여기서 광인은 말을 멈추고 청중을 다시 바라보았다. 그들도 침묵하며 어리둥절한 눈으로 그를 쳐다보았다.",
         "마침내 그는 등불을 땅에 내던졌다. 등불은 산산이 부서져 꺼졌다. “나는 너무 일찍 왔다.” 그가 말했다. “아직 내 때가 아니다. 이 엄청난 사건은 아직도 오는 중이다. 아직 사람들의 귀에 이르지 않았다. 번개와 천둥에는 시간이 필요하고, 별빛에도 시간이 필요하다. 행위는 이미 이루어진 뒤에도 사람들이 보고 듣기까지 시간이 필요하다. 이 행위는 아직 그들에게 가장 먼 별보다도 멀다. 그런데도 그들이 바로 그 일을 했다!”",
         "그날 광인은 여러 교회에 들어가 신의 영원한 안식을 비는 진혼곡을 불렀다고 한다. 끌려 나와 추궁을 받을 때마다 그는 이렇게만 대답했다고 한다. “이 교회들이 신의 무덤과 묘비가 아니라면, 대체 무엇이란 말인가?”"
       ],
       "독일어 원문 전문": [
         "Der tolle Mensch. — Habt ihr nicht von jenem tollen Menschen gehört, der am hellen Vormittage eine Laterne anzündete, auf den Markt lief und unaufhörlich schrie: „ich suche Gott! Ich suche Gott!“ — Da dort gerade Viele von Denen zusammen standen, welche nicht an Gott glaubten, so erregte er ein großes Gelächter. Ist er denn verloren gegangen? sagte der Eine. Hat er sich verlaufen wie ein Kind? sagte der Andere.",
         "Oder hält er sich versteckt? Fürchtet er sich vor uns? Ist er zu Schiff gegangen? ausgewandert? — so schrieen und lachten sie durcheinander. Der tolle Mensch sprang mitten unter sie und durchbohrte sie mit seinen Blicken.",
-        "„Wohin ist Gott? rief er, ich will es euch sagen! Wir haben ihn getötet, — ihr und ich! Wir Alle sind seine Mörder! Aber wie haben wir dies gemacht? Wie vermochten wir das Meer auszutrinken? Wer gab uns den Schwamm, um den ganzen Horizont wegzuwischen? Was taten wir, als wir diese Erde von ihrer Sonne losketteten? Wohin bewegt sie sich nun? Wohin bewegen wir uns? Fort von allen Sonnen? Stürzen wir nicht fortwährend? Und rückwärts, seitwärts, vorwärts, nach allen Seiten? Gibt es noch ein Oben und ein Unten? Irren wir nicht wie durch ein unendliches Nichts? Haucht uns nicht der leere Raum an? Ist es nicht kälter geworden? Kommt nicht immerfort die Nacht und mehr Nacht? Müssen nicht Laternen am Vormittage angezündet werden? Hören wir noch Nichts von dem Lärm der Todengräber, welche Gott begraben? Riechen wir noch Nichts von der göttlichen Verwesung? — auch Götter verwesen! Gott ist todt! Gott bleibt todt! Und wir haben ihn getötet! Wie trösten wir uns, die Mörder aller Mörder? Das Heiligste und Mächtigste, was die Welt bisher besaß, es ist unter unseren Messern verblutet, — wer wischt dies Blut von uns ab? Mit welchem Wasser könnten wir uns reinigen? Welche Sühnfeiern, welche heiligen Spiele werden wir erfinden müssen? Ist nicht die Größe dieser Tat zu groß für uns? Müssen wir nicht selber zu Göttern werden, um nur ihrer würdig zu erscheinen? Es gab nie eine größere Tat, — und wer nur immer nach uns geboren wird, gehört um dieser Tat willen in eine höhere Geschichte, als alle Geschichte bisher war!“ — Hier schwieg der tolle Mensch und sah wieder seine Zuhörer an: auch sie schwiegen und blickten befremdet auf ihn.",
+        "„Wohin ist Gott? rief er, ich will es euch sagen! Wir haben ihn getötet, — ihr und ich! Wir Alle sind seine Mörder! Aber wie haben wir dies gemacht? Wie vermochten wir das Meer auszutrinken? Wer gab uns den Schwamm, um den ganzen Horizont wegzuwischen? Was taten wir, als wir diese Erde von ihrer Sonne losketteten? Wohin bewegt sie sich nun? Wohin bewegen wir uns? Fort von allen Sonnen? Stürzen wir nicht fortwährend? Und rückwärts, seitwärts, vorwärts, nach allen Seiten? Gibt es noch ein Oben und ein Unten? Irren wir nicht wie durch ein unendliches Nichts? Haucht uns nicht der leere Raum an? Ist es nicht kälter geworden? Kommt nicht immerfort die Nacht und mehr Nacht? Müssen nicht Laternen am Vormittage angezündet werden? Hören wir noch Nichts von dem Lärm der Todengräber, welche Gott begraben? Riechen wir noch Nichts von der göttlichen Verwesung? — auch Götter verwesen! **Gott ist todt!** Gott bleibt todt! Und wir haben ihn getötet! Wie trösten wir uns, die Mörder aller Mörder? Das Heiligste und Mächtigste, was die Welt bisher besaß, es ist unter unseren Messern verblutet, — wer wischt dies Blut von uns ab? Mit welchem Wasser könnten wir uns reinigen? Welche Sühnfeiern, welche heiligen Spiele werden wir erfinden müssen? Ist nicht die Größe dieser Tat zu groß für uns? Müssen wir nicht selber zu Göttern werden, um nur ihrer würdig zu erscheinen? Es gab nie eine größere Tat, — und wer nur immer nach uns geboren wird, gehört um dieser Tat willen in eine höhere Geschichte, als alle Geschichte bisher war!“ — Hier schwieg der tolle Mensch und sah wieder seine Zuhörer an: auch sie schwiegen und blickten befremdet auf ihn.",
         "Endlich warf er seine Laterne auf den Boden, dass sie in Stücke sprang und erlosch. „Ich komme zu früh, sagte er dann, ich bin noch nicht an der Zeit. Dies ungeheure Ereignis ist noch unterwegs und wandert, — es ist noch nicht bis zu den Ohren der Menschen gedrungen. Blitz und Donner brauchen Zeit, das Licht der Gestirne braucht Zeit, Taten brauchen Zeit, auch nachdem sie getan sind, um gesehen und gehört zu werden.",
         "Diese Tat ist ihnen immer noch ferner, als die fernsten Gestirne, — und doch haben sie dieselbe getan!“ — Man erzählt noch, dass der tolle Mensch des selbigen Tages in verschiedene Kirchen eingedrungen sei und darin sein Requiem aeternam deo angestimmt habe. Hinausgeführt und zur Rede gesetzt, habe er immer nur dies entgegnet: „Was sind denn diese Kirchen noch, wenn sie nicht die Grüfte und Grabmäler Gottes sind?“ —"
       ]
@@ -148,7 +143,7 @@ export const initial = [
     ],
     "full": {
       "한국어 번역 전문 (아카이브 번역)": [
-        "보라, 여기가 타란툴라의 굴이다! 그놈을 직접 보고 싶은가? 여기 그물이 걸려 있다. 건드려서 떨리게 해 보라.",
+        "**보라, 여기가 타란툴라의 굴이다!** 그놈을 직접 보고 싶은가? 여기 그물이 걸려 있다. 건드려서 떨리게 해 보라.",
         "기꺼이 나오는군. 잘 왔다, 타란툴라야! 네 등에는 검은 삼각형, 너의 표지가 새겨져 있다. 네 영혼에 무엇이 들어 있는지도 나는 안다.",
         "네 영혼에는 복수가 들어 있다. 네가 무는 곳마다 검은 딱지가 돋아난다. 네 독은 복수심으로 영혼을 빙빙 돌게 한다! 영혼을 빙빙 돌게 하는 자들아, 평등을 설교하는 자들아, 나는 이렇게 비유로 너희에게 말한다. 내게 너희는 타란툴라다. 숨어서 복수에 굶주린 자들이다!",
         "나는 너희의 은신처를 빛 속으로 끌어내겠다. 그래서 너희 면전에 높은 곳의 웃음을 터뜨린다.",
@@ -180,7 +175,7 @@ export const initial = [
         "차라투스트라는 이렇게 말했다."
       ],
       "독일어 원문 전문": [
-        "Siehe, das ist der Tarantel Höhle! Willst du sie selber sehn? Hier hängt ihr Netz: rühre daran, dass es erzittert.",
+        "**Siehe, das ist der Tarantel Höhle!** Willst du sie selber sehn? Hier hängt ihr Netz: rühre daran, dass es erzittert.",
         "Da kommt sie willig: willkommen, Tarantel! Schwarz sitzt auf deinem Rücken dein Dreieck und Wahrzeichen; und ich weiss auch, was in deiner Seele sitzt.",
         "Rache sitzt in deiner Seele: wohin du beissest, da wächst schwarzer Schorf; mit Rache macht dein Gift die Seele drehend! Also rede ich zu euch im Gleichniss, die ihr die Seelen drehend macht, ihr Prediger der Gleichheit! Taranteln seid ihr mir und versteckte Rachsüchtige!",
         "Aber ich will eure Verstecke schon an's Licht bringen: darum lache ich euch in's Antlitz mein Gelächter der Höhe.",
@@ -226,9 +221,8 @@ export const initial = [
     "quotes": [
       {
         "text": "I no longer believe that freedom and democracy are compatible.",
-        "before": "틸은 청소년기부터 인간의 자유를 가장 높은 선의 전제 조건으로 보았고, 여전히 자신을 자유지상주의자라고 부른다고 쓴다. 다만 그 목표를 달성하는 방법에 대한 생각은 지난 20년간 크게 달라졌다고 말한다.",
-        "note": "“나는 더 이상 자유와 민주주의가 양립할 수 있다고 믿지 않는다.” (아카이브 번역)",
-        "after": "그는 자신의 생각이 어떻게 바뀌었는지 돌아보겠다고 한 뒤, 스탠퍼드에서 학생신문을 창간하고 학내 표현 규정에 맞섰던 경험부터 서술한다. 글 후반에는 기존 정치 바깥에서 자유를 모색할 공간으로 사이버공간·우주·해상 정착지를 거론한다."
+        "excerpt": "[…] question of how to achieve these goals. Most importantly, **I no longer believe that freedom and democracy are compatible.** By tracing out the development […]",
+        "note": "“나는 더 이상 자유와 민주주의가 양립할 수 있다고 믿지 않는다.” (아카이브 번역)"
       }
     ]
   },
@@ -244,10 +238,9 @@ export const initial = [
     "markdown": "cards/deleuze-guattari-anti-oedipus.md",
     "quotes": [
       {
-        "text": "Non pas se retirer du procès, mais aller plus loin, « accélérer le procès », comme disait Nietzsche",
-        "before": "두 저자는 어느 길이 혁명적 경로인지 묻는다. 사미르 아민이 제3세계에 제안한 세계시장 철수와, 반대로 시장의 탈코드화와 탈영토화 운동을 더 밀고 나가는 길을 대비한다. 흐름이 아직 충분히 탈코드화되거나 탈영토화되지 않았을 가능성을 제기한다.",
-        "note": "“과정에서 물러서지 말고 더 멀리 나아가, 니체가 말했듯 ‘과정을 가속하는’ 것.” (아카이브 번역)",
-        "after": "이어 저자들은 이 문제에서 우리가 아직 아무것도 보지 못했다고 덧붙인다. 구분선 뒤의 다음 단락은 자본주의와 글쓰기의 관계로 넘어간다."
+        "text": "accélérer le procès",
+        "excerpt": "Non pas se retirer du procès, mais aller plus loin, « **accélérer le procès** », comme disait Nietzsche : en vérité, dans cette matière, nous n’avons encore rien vu.",
+        "note": "“과정에서 물러서지 말고 더 멀리 나아가, 니체가 말했듯 ‘과정을 가속하는’ 것.” (아카이브 번역)"
       }
     ]
   }

@@ -35,19 +35,14 @@ for (const file of readdirSync(directory).sort()) {
 
     if (!excerpt) throw new Error(file + ' has an empty quotation');
 
-    const text = excerpt[0].replace(/^> /gm, '');
-
-    const notes = Object.fromEntries([...body.matchAll(/^### (.+)\n\n([\s\S]*?)(?=\n\n(?:### |>)|(?![\s\S]))/gm)]
-      .map(match => [match[1], match[2].trim()]));
-
-    const preview = notes['목록에 표시할 구절'];
+    const passage = excerpt[0].replace(/^> /gm, '');
+    const highlight = passage.match(/\*\*(.+?)\*\*/s);
+    const note = body.match(/^### 번역 · 주석\n\n([\s\S]*)/m);
 
     const quote = {
-      text: preview || text,
-      excerpt: preview ? text : undefined,
-      before: notes['앞 맥락'],
-      note: notes['번역 · 주석'],
-      after: notes['뒤 맥락']
+      text: highlight ? highlight[1] : passage,
+      excerpt: highlight ? passage : undefined,
+      note: note?.[1].trim()
     };
 
     quotes.push(quote);
