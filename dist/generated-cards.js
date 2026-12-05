@@ -271,5 +271,133 @@ export const initial = [
         ]
       }
     ]
+  },
+  {
+    "kind": "book",
+    "author": "플라톤",
+    "source": "파이드로스 · 문자와 기억",
+    "cover": "Phaedrus · Writing and memory",
+    "image": "img/plato-phaedrus-writing.webp",
+    "meta": "274c–276a · The story of Theuth and Thamus · Archive rendering",
+    "url": "https://www.gutenberg.org/files/1636/1636-h/1636-h.htm#:~:text=The%20specific%20which%20you%20have%20discovered",
+    "titleEn": "Phaedrus · Writing and memory",
+    "authorEn": "Plato",
+    "metaEn": "274c–276a · The story of Theuth and Thamus · Archive rendering",
+    "order": 10,
+    "markdown": "cards/plato-phaedrus-writing.md",
+    "quotes": [
+      {
+        "text": "an aid not to memory, but to reminiscence",
+        "excerpt": "In Plato’s dialogue, Socrates tells Phaedrus an Egyptian story. Theuth, the inventor of writing, presents his discovery to King Thamus as a remedy that will make the Egyptians wiser and improve their memory. Thamus replies that the inventor of an art and the person assessing its effects have different tasks.\n\nPeople who rely on written signs, Thamus says, will exercise their own memory less. What Theuth has discovered is **an aid not to memory, but to reminiscence**. It can remind people of what they already know, but reading a great deal can also give them the appearance of wisdom without understanding.\n\nSocrates then compares writing to painting. Its figures look alive, yet they remain silent if you question them. A written argument likewise gives the same answer every time. Socrates contrasts it with a living exchange, where an argument can answer questions and be understood by the person learning it.",
+        "reference": "https://www.gutenberg.org/files/1636/1636-h/1636-h.htm#:~:text=The%20specific%20which%20you%20have%20discovered",
+        "translation": [
+          "플라톤의 대화편에서 소크라테스는 파이드로스에게 이집트 이야기를 들려준다. 문자를 발명한 테우트가 타무스 왕에게 자기 발명품을 소개한다. 이집트 사람들을 더 지혜롭게 만들고 기억력도 높여 줄 약이라는 것이다. 타무스는 기술을 발명하는 일과 그 기술이 끼칠 영향을 판단하는 일은 서로 다르다고 답한다.",
+          "타무스에 따르면, 글자에 의지하는 사람은 스스로 기억을 단련하는 일이 줄어든다. 테우트가 발견한 것은 **기억 자체를 돕는 약이 아니라, 기억을 떠올리게 하는 약**이다. 아는 것을 다시 생각나게 할 수 있지만, 많이 읽고도 이해하지 못한 채 지혜로운 듯 보이게 할 수도 있다.",
+          "소크라테스는 이어 글을 그림에 비유한다. 그림 속 인물은 살아 있는 것 같아도 물으면 침묵한다. 글로 적힌 논증도 언제나 같은 답만 돌려준다. 소크라테스는 이를 질문에 답할 수 있고 배우는 사람이 뜻을 이해할 수 있는 살아 있는 대화와 대비한다."
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "book",
+    "author": "아테나이오스",
+    "source": "프리네의 재판",
+    "cover": "The Trial of Phryne",
+    "image": "img/athenaeus-trial-of-phryne.webp",
+    "meta": "The Learned Banqueters, Book XIII · 590d–e and 591e–f · Two ancient accounts",
+    "url": "https://greatlibraryproject.com/book/deipnosophistae/590e/",
+    "titleEn": "The Trial of Phryne",
+    "authorEn": "Athenaeus",
+    "metaEn": "The Learned Banqueters, Book XIII · 590d–e and 591e–f · Two ancient accounts",
+    "order": 11,
+    "markdown": "cards/athenaeus-trial-of-phryne.md",
+    "quotes": [
+      {
+        "text": "made the sight of her part of his plea",
+        "excerpt": "Athenaeus preserves two versions of the trial of Phryne of Thespiae. In the account attributed to Hermippus, the orator Hypereides defended her. When his speech seemed unlikely to prevent a conviction, he brought her before the jurors, tore open her clothing and **made the sight of her part of his plea**. The jurors, moved by pity and religious awe, let her go.\n\nAthenaeus also quotes a different account from the comic poet Posidippus. There, Phryne is the one who acts: on trial for her life, she goes from juror to juror and takes their hands in tears. She barely escapes with her life. The two accounts give very different answers to who won the acquittal and how.",
+        "reference": "https://greatlibraryproject.com/book/deipnosophistae/590e/",
+        "translation": [
+          "아테나이오스는 테스피아이 출신 프리네의 재판에 관한 두 이야기를 전한다. 헤르미포스의 전승에서 그녀를 변호한 사람은 연설가 히페레이데스였다. 말로는 유죄를 막기 어려워 보이자, 그는 프리네를 배심원 앞에 세워 옷을 찢고 **그녀의 모습을 보여 주는 것으로 호소를 마무리했다.** 배심원들은 연민과 종교적 두려움에 사로잡혀 그녀를 풀어 주었다.",
+          "아테나이오스는 희극 시인 포시디포스의 다른 이야기도 인용한다. 여기서는 프리네가 직접 행동한다. 목숨이 걸린 재판에서 그녀는 눈물을 흘리며 배심원들을 한 명씩 찾아가 손을 잡는다. 그녀는 간신히 목숨을 건진다. 두 이야기에서 누가 어떻게 무죄를 이끌어냈는지는 크게 다르다."
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "book",
+    "author": "페테르 베셀 자프페",
+    "source": "최후의 메시아",
+    "cover": "The Last Messiah · The burden of consciousness",
+    "image": "img/zapffe-the-last-messiah.webp",
+    "meta": "Janus, 1933 · §§ I–III · Archive paraphrase",
+    "url": "https://philosophynow.org/issues/45/The_Last_Messiah",
+    "titleEn": "The Last Messiah · The burden of consciousness",
+    "authorEn": "Peter Wessel Zapffe",
+    "metaEn": "Janus, 1933 · §§ I–III · Archive paraphrase",
+    "order": 12,
+    "markdown": "cards/zapffe-the-last-messiah.md",
+    "quotes": [
+      {
+        "text": "human consciousness had developed beyond what survival required",
+        "excerpt": "Zapffe opens with a hunter who goes out for prey. At the watering hole, where habit tells him he will find animals, he is overwhelmed by the suffering he shares with them. He never returns with prey. When the others find him at the next new moon, he is dead.\n\nZapffe thought **human consciousness had developed beyond what survival required**. Human beings are aware of their present pain, their own deaths, the suffering of others, and the fact that this suffering keeps recurring across generations. The weight of knowing all this can overwhelm the activities that sustain life.\n\nHe goes on to describe four ways people keep this awareness within bearable limits: isolation, anchoring, distraction, and sublimation. One can shut out disturbing thoughts, stabilize life around commitments, occupy attention elsewhere, or turn suffering into a subject for creative work.",
+        "reference": "https://philosophynow.org/issues/45/The_Last_Messiah",
+        "translation": [
+          "자프페는 먹잇감을 찾아 나선 사냥꾼 이야기로 글을 시작한다. 평소 짐승을 찾던 물웅덩이에 도착한 그는 짐승들과 자신이 고통을 함께 겪는 존재라는 생각에 압도된다. 그는 사냥감을 가지고 돌아오지 못한다. 다음 초승달이 뜰 무렵 사람들이 그를 찾았을 때, 그는 이미 죽어 있었다.",
+          "자프페는 **인간의 의식이 생존에 필요한 범위를 넘어 발달했다고 보았다.** 인간은 현재의 고통뿐 아니라 자신의 죽음, 다른 존재들의 고통, 그것이 세대를 거쳐 반복된다는 사실까지 의식한다. 그는 이러한 인식의 부담이 삶을 유지하는 활동을 압도할 수 있다고 보았다.",
+          "이어 자프페는 이 의식을 견딜 만한 범위에 두는 네 가지 방식으로 고립, 정박, 주의 분산, 승화를 든다. 불안한 생각을 차단하거나, 믿고 의지하는 것에 삶을 고정하거나, 다른 일에 주의를 돌리거나, 고통을 창작의 소재로 삼는 것이다."
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "book",
+    "author": "프리드리히 하이에크",
+    "source": "감각적 질서 · 설명의 한계",
+    "cover": "The Sensory Order · The limits of explanation",
+    "image": "img/hayek-the-sensory-order.webp",
+    "meta": "University of Chicago Press, 1952 · Chapter VIII, §§ 8.66–8.69 · Archive paraphrase",
+    "url": "https://press.uchicago.edu/ucp/books/book/chicago/S/bo8930377.html",
+    "titleEn": "The Sensory Order · The limits of explanation",
+    "authorEn": "F. A. Hayek",
+    "metaEn": "University of Chicago Press, 1952 · Chapter VIII, §§ 8.66–8.69 · Archive paraphrase",
+    "order": 13,
+    "markdown": "cards/hayek-the-sensory-order.md",
+    "quotes": [
+      {
+        "text": "the human mind cannot give a complete explanation of its own detailed operations",
+        "excerpt": "Hayek treats explanation as a kind of classification. To explain a system in detail, an explaining apparatus has to distinguish the possible states and relations that matter to the system’s operation. His argument is that a classifier capable of doing that must have a structure more complex than the object it classifies.\n\nApplied to the mind, the argument gives a limit: **the human mind cannot give a complete explanation of its own detailed operations**. An apparatus with the necessary complexity would have to exceed the complexity of the mind being explained. Hayek still leaves room for explaining the principle by which the mind works, even where a complete account of particular operations is out of reach.",
+        "reference": "https://press.uchicago.edu/ucp/books/book/chicago/S/bo8930377.html",
+        "translation": [
+          "하이에크는 설명을 일종의 분류로 본다. 어떤 체계를 세부까지 설명하려면, 설명하는 장치가 그 체계의 작동에 관련된 상태와 관계를 구별할 수 있어야 한다. 하이에크는 그렇게 분류할 수 있는 장치의 구조가 분류 대상보다 더 복잡해야 한다고 논증한다.",
+          "이를 정신에 적용하면 한계가 드러난다. **인간 정신은 자신의 세부 작동을 완전히 설명할 수 없다.** 그렇게 설명할 장치는 설명 대상인 정신보다 더 복잡해야 하기 때문이다. 하이에크는 개별 작동을 빠짐없이 설명할 수 없는 경우에도 정신이 작동하는 원리를 설명할 여지는 있다고 본다."
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "book",
+    "author": "막심 고리키",
+    "source": "레닌과 베토벤의 열정",
+    "cover": "Lenin and Beethoven’s Appassionata",
+    "image": "img/gorky-lenin-appassionata.webp",
+    "meta": "V. I. Lenin · Gorky’s recollection, first published in 1924 · Archive rendering",
+    "url": "https://www.marxists.org/archive/gorky-maxim/1924/01/x01.htm#:~:text=Listening%20to%20Beethoven",
+    "titleEn": "Lenin and Beethoven’s Appassionata",
+    "authorEn": "Maxim Gorky",
+    "metaEn": "V. I. Lenin · Gorky’s recollection, first published in 1924 · Archive rendering",
+    "order": 14,
+    "markdown": "cards/gorky-lenin-appassionata.md",
+    "quotes": [
+      {
+        "text": "pat the heads of people who, living in a filthy hell, can create such beauty",
+        "excerpt": "Gorky recalls an evening at Yekaterina Peshkova’s home in Moscow, where Isai Dobrowein played Beethoven. Lenin said he could listen to the Appassionata every day. It made him proud, he said, that people could bring such astonishing music into the world.\n\nThen, according to Gorky, he smiled rather sadly and added that he could not listen to music often: it affected his nerves. It made him want to say affectionate, foolish things and **pat the heads of people who, living in a filthy hell, can create such beauty**.\n\nThe recollection ends with a reversal. Lenin says that people would bite the hand that tried to pat them and turns to the harshness he thought politics demanded, even though violence against people went against the ideal he professed. Gorky’s account sets that conviction alongside the tenderness the music stirred in him.",
+        "reference": "https://www.marxists.org/archive/gorky-maxim/1924/01/x01.htm#:~:text=Listening%20to%20Beethoven",
+        "translation": [
+          "고리키는 모스크바의 예카테리나 페시코바 집에서 이사이 도브로베인이 베토벤을 연주하던 저녁을 회상한다. 레닌은 〈열정〉을 매일이라도 들을 수 있다고 말했다. 인간이 이렇게 놀라운 음악을 세상에 내놓을 수 있다는 사실이 자랑스럽다는 것이다.",
+          "고리키에 따르면 레닌은 이내 조금 슬프게 미소 지으며, 음악이 신경을 건드리기 때문에 자주 들을 수 없다고 덧붙였다. 듣고 나면 다정하고 어리석은 말을 건네고, **더러운 지옥에서 살면서도 이런 아름다움을 만들어내는 사람들의 머리를 쓰다듬고 싶어진다**는 것이다.",
+          "회상의 끝에서 말은 반대로 돌아선다. 레닌은 머리를 쓰다듬으려 하면 사람들이 그 손을 물어뜯을 것이라고 말한다. 그러고는 사람에게 폭력을 가하는 일이 자신이 내세운 이상에 어긋남에도, 정치가 요구한다고 생각한 가혹함을 이야기한다. 고리키의 기록은 그 확신을 음악이 불러일으킨 다정함과 나란히 놓는다."
+        ]
+      }
+    ]
   }
 ];
