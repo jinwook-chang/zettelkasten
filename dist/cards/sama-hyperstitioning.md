@@ -7,7 +7,7 @@ image: "img/sama.webp"
 meta: "인용 게시물 · 2026년 11월 26일 02:15 (한국 시간)"
 url: "https://x.com/sama/status/2125639418849714280"
 titleEn: "X · @sama"
-previewKo: "하이퍼스티셔닝"
+defaultPreviewLanguage: "ko"
 authorEn: "Sam Altman"
 metaEn: "Quote post · November 26, 2026, 02:15 KST"
 order: 1
@@ -33,4 +33,4 @@ order: 1
 
 윌 디퓨(@vitrupo가 인용): “당신이 일어나리라고 믿는 일을 말 그대로 당신이 일어나게 만드는 겁니다.”
 
-‘**hyperstitioning**’이라는 단어는 전에 들어본 적 없는 것 같은데, 좋은 표현이다.
+‘**하이퍼스티셔닝**(hyperstitioning)’이라는 단어는 전에 들어본 적 없는 것 같은데, 좋은 표현이다.

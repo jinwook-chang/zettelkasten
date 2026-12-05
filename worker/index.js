@@ -42,7 +42,7 @@ async function handleHighlights(request, env, url) {
   const userPrefix = 'highlights/v1/' + encodeURIComponent(user) + '/';
 
   if (request.method === 'GET' && card === null) {
-    const entries = await readHighlights(env.BUCKET, userPrefix, /^[a-z0-9-]{1,80}\/(?:english|korean)-[01]$/);
+    const entries = await readHighlights(env.BUCKET, userPrefix, /^[a-z0-9-]{1,80}\/(?:english|korean|full)-[01]$/);
     const cards = new Map();
 
     for (const [key, phrase] of entries) {
