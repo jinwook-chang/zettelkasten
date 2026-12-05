@@ -18,7 +18,7 @@ order: 7
 
 ## 인용문
 
-> **Look, here is the tarantula’s cave!** Do you want to see her for yourself? Here hangs her web: touch it so that it trembles.
+> Look, here is the tarantula’s cave! Do you want to see her for yourself? Here hangs her web: touch it so that it trembles.
 >
 > Here she comes willingly. Welcome, tarantula! Black upon your back sits your triangle, your distinguishing mark; and I know what sits in your soul as well.
 >
@@ -32,7 +32,7 @@ order: 7
 >
 > “We will take our revenge and heap abuse on everyone who is unlike us.” That is what the hearts of the tarantulas promise each other. “‘The will to equality’ shall henceforth be the name of virtue, and we will raise our cries against everything that has power!”
 >
-> You preachers of equality, the tyrant’s madness that dwells in your impotence cries out for “equality.” Your most secret lust for tyranny disguises itself in the language of virtue!
+> **You preachers of equality, the tyrant’s madness that dwells in your impotence cries out for “equality.” Your most secret lust for tyranny disguises itself in the language of virtue!**
 >
 > Embittered vanity and stifled envy, perhaps the vanity and envy of your fathers, break out in you as flame and a madness for revenge. What the father kept silent begins to speak in the son. Often I have found the son to be the father’s secret laid bare.
 >
