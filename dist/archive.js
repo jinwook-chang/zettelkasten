@@ -86,14 +86,7 @@ function artwork(entry) {
     image.src = entry.image;
     image.alt = '';
     image.decoding = 'async';
-
-    if (entry.kind === 'book' && entry.coverEdition) {
-      const book = node('span', 'book-object');
-      book.append(image);
-      art.append(book);
-    } else {
-      art.append(image);
-    }
+    art.append(image);
   } else {
     art.append(node('strong', '', entry.cover || entry.source));
   }
@@ -462,9 +455,8 @@ function render() {
     const article = node('article', 'entry');
     article.dataset.kind = entry.kind;
     const card = node('button', 'card');
-    const copy = node('span', 'card-copy');
     const caption = kinds[entry.kind] + (entry.quotes.length > 1 ? ' / ' + entry.quotes.length + ' passages' : '');
-    copy.append(node('span', 'caption', caption));
+    card.append(artwork(entry), node('span', 'caption', caption));
 
     const previews = entry.quotes.slice(0, 2).map(item => ({ element: node('span', 'quote', item.text), item }));
     const id = articleId(entry);
@@ -474,13 +466,7 @@ function render() {
       updateIndexQuotes(id);
     }
 
-    copy.append(...previews.map(preview => preview.element));
-
-    if (entry.authorEn || entry.author) copy.append(node('span', 'source', entry.authorEn || entry.author));
-
-    const body = node('span', 'card-body');
-    body.append(copy, artwork(entry));
-    card.append(node('span', 'card-title', sourceTitle(entry)), body);
+    card.append(...previews.map(preview => preview.element), node('span', 'source', entryLine(entry)));
     card.addEventListener('click', () => show(entry));
     article.append(card);
     grid.append(article);
