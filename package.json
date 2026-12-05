@@ -1,0 +1,13 @@
+{
+  "name": "zettelkasten",
+  "private": true,
+  "scripts": {
+    "lint": "oxlint dist/archive.js scripts/build-cards.mjs",
+    "build": "node scripts/build-cards.mjs"
+  },
+  "devDependencies": {
+    "@oxlint/plugins": "1.96.0",
+    "oxlint": "1.96.0"
+  },
+  "type": "module"
+}

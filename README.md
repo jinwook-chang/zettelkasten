@@ -1,0 +1,11 @@
+# Zettelkasten
+
+문장과 출처를 모으는 개인 아카이브. 편집 원본은 [dist/cards](dist/cards)의 Markdown 파일입니다. 같은 출처에서 가져온 인용문은 해당 파일에 `## 인용문` 단락을 더해 기록합니다. `### 앞 맥락`과 `### 뒤 맥락`은 인용문을 이해하는 데 필요한 앞뒤 내용의 요약입니다. `order`는 색인의 표시 순서를 결정합니다.
+
+```sh
+npm ci
+npm run build
+npm run lint
+```
+
+빌드가 갱신한 `dist/generated-cards.js`도 함께 커밋합니다. Sites의 배포 폴더는 `dist/`입니다. 브라우저에서 추가한 문장은 해당 브라우저에 저장됩니다.
