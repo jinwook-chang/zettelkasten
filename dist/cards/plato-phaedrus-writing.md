@@ -20,7 +20,7 @@ order: 10
 
 > In Plato’s dialogue, Socrates tells Phaedrus an Egyptian story. Theuth, the inventor of writing, presents his discovery to King Thamus as a remedy that will make the Egyptians wiser and improve their memory. Thamus replies that the inventor of an art and the person assessing its effects have different tasks.
 >
-> People who rely on written signs, Thamus says, will exercise their own memory less. What Theuth has discovered is **an aid not to memory, but to reminiscence**. It can remind people of what they already know, but reading a great deal can also give them the appearance of wisdom without understanding.
+> **People who rely on written signs, Thamus says, will exercise their own memory less. What Theuth has discovered is an aid not to memory, but to reminiscence.** It can remind people of what they already know, but reading a great deal can also give them the appearance of wisdom without understanding.
 >
 > Socrates then compares writing to painting. Its figures look alive, yet they remain silent if you question them. A written argument likewise gives the same answer every time. Socrates contrasts it with a living exchange, where an argument can answer questions and be understood by the person learning it.
 
