@@ -16,7 +16,7 @@ order: 2
 
 ## 인용문
 
-> By the time software engineering has slipped out of its box and into yours, human security is already staggering toward a crisis. Cloning, the sideways movement of genetic data, transversal replication and cybernetic technologies come flooding in amid a return to bacterial forms of sex.
+> By the time soft engineering has slipped out of its box and into yours, human security is already staggering toward a crisis. Cloning, the sideways movement of genetic data, transversal replication and cybernetic technologies come flooding in amid a return to bacterial forms of sex.
 >
 > **Neo-China arrives from the future.**
 >
