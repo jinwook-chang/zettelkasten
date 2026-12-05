@@ -20,6 +20,9 @@ button { cursor: pointer; }
 .mast { border-bottom: 1px solid var(--line); }
 .mast-inner { min-height: 60px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .brand { font: bold 1.16rem var(--serif); text-decoration: none; }
+.social-links { display: flex; flex-wrap: wrap; gap: 8px 15px; margin-left: auto; }
+.social-links a { font-size: .875rem; color: var(--muted); text-decoration: none; }
+.social-links a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: .2em; }
 .primary {
   display: inline-flex; align-items: center; justify-content: center;
   border: 1px solid var(--ink); border-radius: 0; padding: 7px 12px; font-size: .875rem;
@@ -122,6 +125,7 @@ dialog::backdrop { background: #201c16ad; }
   .search input { width: 100%; padding: 9px 0; font-size: 1rem; }
 }
 @media (max-width: 480px) {
+  .mast-inner { flex-wrap: wrap; gap: 8px 12px; padding-block: 8px; }
   .grid { grid-template-columns: 1fr; }
   .entry:nth-child(n) { padding: 15px 0; border-right: 0; }
   dialog { padding-inline: 15px; }
