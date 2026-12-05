@@ -1,122 +1,21 @@
 import { initial } from "./generated-cards.js";
 
-const categories = ['book', 'social', 'screen', 'other'];
-
-const labels = {
-  ko: {
-    title: 'Zettelkasten · 인용문 아카이브',
-    intro: '인용문과 그 출처를 모으는 개인 아카이브.',
-    socialProfiles: '소셜 프로필',
-    language: '언어',
-    browse: '출처 탐색',
-    index: '색인',
-    all: '전체',
-    book: '책 · 에세이',
-    social: '게시물',
-    screen: '영화 · 애니메이션',
-    other: '기타',
-    search: '아카이브 검색',
-    searchPlaceholder: '인용문 또는 출처',
-    add: '+ 인용문 추가',
-    top: '맨 위로',
-    source: '출처',
-    close: '닫기',
-    passage: '대목',
-    highlightText: '하이라이트할 문구',
-    highlightHelp: '본문에서 문구를 선택하거나 여기에 입력하세요. 빈칸으로 저장하면 하이라이트가 사라집니다.',
-    save: '저장',
-    reset: '초기화',
-    editorTitle: '인용문 추가',
-    quotation: '인용문',
-    author: '저자 또는 화자',
-    kind: '출처 유형',
-    work: '작품 또는 출처',
-    sourceUrl: '출처 링크',
-    sourceImage: '출처 이미지',
-    storageNote: '새 인용문은 이 브라우저에 저장됩니다.',
-    sources: count => '출처 ' + count + '개',
-    passages: count => '인용문 ' + count + '개',
-    empty: '검색 결과가 없습니다.',
-    englishReading: '영어 본문',
-    koreanReading: '한국어 번역',
-    sourcePage: '이 대목의 출처',
-    relatedSource: '윌 디퓨 발언을 인용한 게시물',
-    relatedByline: '윌 디퓨 · @vitrupo가 인용',
-    editHighlight: '하이라이트 수정',
-    retryHighlight: '하이라이트 다시 불러오기',
-    siteOnly: '사이트에 저장됨 · 하이라이트 수정',
-    selectText: '이 대목에 있는 문구를 선택해 주세요.',
-    saveFailed: '하이라이트를 저장하지 못했습니다. 다시 시도해 주세요.',
-    missingQuote: '인용문과 출처를 입력해 주세요.',
-    invalidUrl: 'https:// 또는 http://로 시작하는 링크를 입력해 주세요.',
-    storageFull: '브라우저 저장 공간이 가득 찼습니다. 더 작은 이미지를 사용해 주세요.',
-    entryFailed: '인용문 또는 이미지를 저장하지 못했습니다.'
-  },
-  en: {
-    title: 'Zettelkasten · Quotation archive',
-    intro: 'A personal archive of quotations and their sources.',
-    socialProfiles: 'Social profiles',
-    language: 'Language',
-    browse: 'Browse sources',
-    index: 'Index',
-    all: 'All',
-    book: 'Books & essays',
-    social: 'Posts',
-    screen: 'Film & anime',
-    other: 'Other',
-    search: 'Search the archive',
-    searchPlaceholder: 'Quotes or sources',
-    add: '+ Add a quotation',
-    top: 'Back to top',
-    source: 'Source',
-    close: 'Close',
-    passage: 'Passage',
-    highlightText: 'Text to highlight',
-    highlightHelp: 'Select text in the passage or enter it here. Leave it blank to remove the highlight.',
-    save: 'Save',
-    reset: 'Reset',
-    editorTitle: 'Add a quotation',
-    quotation: 'Quotation',
-    author: 'Author or speaker',
-    kind: 'Source type',
-    work: 'Work or source',
-    sourceUrl: 'Source URL',
-    sourceImage: 'Source image',
-    storageNote: 'New quotations are stored in this browser.',
-    sources: count => count + (count === 1 ? ' source' : ' sources'),
-    passages: count => count + ' passages',
-    empty: 'No matching quotations.',
-    englishReading: 'English text',
-    koreanReading: 'Korean translation',
-    sourcePage: 'Source page',
-    relatedSource: 'Post quoting Will Depue',
-    relatedByline: 'Will Depue, quoted by @vitrupo',
-    editHighlight: 'Edit highlight',
-    retryHighlight: 'Retry highlight loading',
-    siteOnly: 'Saved on site only · Edit highlight',
-    selectText: 'Choose text from this passage.',
-    saveFailed: 'The highlight could not be saved. Try again.',
-    missingQuote: 'Enter a quotation and its source.',
-    invalidUrl: 'Use a link that starts with https:// or http://.',
-    storageFull: 'Browser storage is full. Use a smaller image.',
-    entryFailed: 'The quotation or image could not be saved.'
-  }
+const kinds = {
+  book: 'Books & essays',
+  social: 'Posts',
+  screen: 'Film & anime',
+  other: 'Other'
 };
 
 const key = 'yeobaek.entries.v1';
-const languageKey = 'zettelkasten.language';
-let language = 'ko';
-
-try {
-  if (localStorage.getItem(languageKey) === 'en') language = 'en';
-} catch {
-  // The reader still works when browser preferences cannot be accessed.
-}
-
+const previewLanguageKey = 'zettelkasten.previewLanguage';
 let localEntries = [];
+let previewLanguage = 'ko';
 
 try {
   localEntries = JSON.parse(localStorage.getItem(key) || '[]');
+
+  if (localStorage.getItem(previewLanguageKey) === 'en') previewLanguage = 'en';
 } catch {
   localEntries = [];
 }
@@ -143,11 +42,6 @@ const highlightForm = document.querySelector('#highlight-form');
 const highlightPart = highlightForm.elements.part;
 const highlightPhrase = highlightForm.elements.phrase;
 const highlightError = document.querySelector('#highlight-error');
-const languageButtons = [...document.querySelectorAll('[data-language]')];
-
-function message(key) {
-  return labels[language][key];
-}
 
 function node(tag, className, value) {
   const el = document.createElement(tag);
@@ -198,22 +92,18 @@ function artwork(entry) {
     image.decoding = 'async';
     art.append(image);
   } else {
-    art.append(node('strong', '', sourceTitle(entry)));
+    art.append(node('strong', '', entry.cover || entry.source));
   }
 
   return art;
 }
 
 function sourceTitle(entry) {
-  return (language === 'ko' ? entry.titleKo : entry.titleEn) || entry.source;
+  return entry.titleEn || entry.source;
 }
 
 function entryLine(entry) {
-  return [sourceAuthor(entry), sourceTitle(entry)].filter(Boolean).join(' · ');
-}
-
-function sourceAuthor(entry) {
-  return language === 'ko' ? entry.author : entry.authorEn ?? entry.author;
+  return [entry.authorEn ?? entry.author, sourceTitle(entry)].filter(Boolean).join(' · ');
 }
 
 function sourceLink(text, url) {
@@ -263,53 +153,14 @@ function readingBlocks(container, id, label, paragraphs) {
   }
 }
 
-function disclosure(label) {
+function disclosure(label, lang) {
   const section = node('details', 'full-section');
-  section.append(node('summary', '', label));
+  section.lang = lang;
+  const summary = node('summary', '', label);
+  summary.lang = 'en';
+  section.append(summary);
 
   return section;
-}
-
-function readingVersion(entry, item, index, lang) {
-  const full = Object.values(entry.full || {})[index];
-
-  if (lang === 'ko') {
-    const paragraphs = full || item.translation;
-
-    if (paragraphs) return { id: (full ? 'full-' : 'korean-') + index, lang, paragraphs, full: Boolean(full) };
-  }
-
-  return {
-    id: 'english-' + index,
-    lang: entry.markdown ? 'en' : undefined,
-    paragraphs: (item.excerpt || item.text).split('\n\n'),
-    full: Boolean(full)
-  };
-}
-
-function readingLabel(version) {
-  return message(version.lang === 'ko' ? 'koreanReading' : 'englishReading');
-}
-
-function renderReading(container, item, version, suffix) {
-  if (version.lang === 'en' && item.related) {
-    const related = node('blockquote', 'related-quote', item.related.text);
-    related.lang = 'en';
-    const attribution = node('footer');
-    attribution.lang = language;
-    attribution.append(sourceLink(message('relatedByline'), item.related.url));
-    related.append(attribution);
-    container.append(related);
-  }
-
-  const quote = node('blockquote', version.full ? 'detail-quote full-reading' : 'detail-quote');
-
-  if (version.lang) quote.lang = version.lang;
-
-  readingBlocks(quote, version.id, readingLabel(version) + suffix, version.paragraphs);
-  container.append(quote);
-
-  if (version.lang === 'ko' && item.related) container.append(sourceLink(message('relatedSource'), item.related.url));
 }
 
 function renderDetail(entry) {
@@ -318,8 +169,7 @@ function renderDetail(entry) {
   heading.id = 'detail-title';
   details.replaceChildren(artwork(entry), heading);
 
-  const editionMeta = language === 'ko' ? entry.meta : entry.metaEn ?? entry.meta;
-  const metadata = [sourceAuthor(entry), editionMeta].filter(Boolean).join(' · ');
+  const metadata = [entry.authorEn ?? entry.author, entry.metaEn ?? entry.meta].filter(Boolean).join(' · ');
   const credit = node('p', 'detail-meta');
   const reference = entry.quotes[0]?.reference || entry.url;
   credit.append(reference ? sourceLink(metadata || sourceTitle(entry), reference) : metadata);
@@ -336,22 +186,44 @@ function renderDetail(entry) {
   for (const [index, item] of entry.quotes.entries()) {
     const passage = node('section', 'passage');
     const suffix = entry.quotes.length > 1 ? ' ' + (index + 1) : '';
-    const primary = readingVersion(entry, item, index, language);
-    const alternate = readingVersion(entry, item, index, language === 'ko' ? 'en' : 'ko');
 
-    renderReading(passage, item, primary, suffix);
-
-    if (item.reference && index > 0) {
-      passage.append(sourceLink(message('sourcePage') + suffix, item.reference));
+    if (item.related) {
+      const related = node('blockquote', 'related-quote', item.related.text);
+      const attribution = node('footer');
+      attribution.append(sourceLink('Will Depue, quoted by @vitrupo', item.related.url));
+      related.append(attribution);
+      passage.append(related);
     }
 
-    if (alternate.id !== primary.id) {
-      const otherReading = disclosure(readingLabel(alternate));
-      renderReading(otherReading, item, alternate, suffix);
-      passage.append(otherReading);
+    const quote = node('blockquote', entry.full ? 'detail-quote full-reading' : 'detail-quote');
+    const label = entry.full ? 'Full English translation' : 'English passage' + suffix;
+    readingBlocks(quote, 'english-' + index, label, (item.excerpt || item.text).split('\n\n'));
+    passage.append(quote);
+
+    if (item.reference && index > 0) {
+      passage.append(sourceLink('Source page' + suffix, item.reference));
+    }
+
+    if (item.translation && !entry.full) {
+      const korean = disclosure('Korean translation of this passage', 'ko');
+      readingBlocks(korean, 'korean-' + index, 'Korean translation' + suffix, item.translation);
+      passage.append(korean);
     }
 
     details.append(passage);
+  }
+
+  if (entry.full) {
+    const full = node('div', 'full');
+
+    for (const [index, paragraphs] of Object.values(entry.full).entries()) {
+      const label = 'Full Korean translation';
+      const section = disclosure(label, 'ko');
+      readingBlocks(section, 'full-' + index, label, paragraphs);
+      full.append(section);
+    }
+
+    details.append(full);
   }
 }
 
@@ -388,21 +260,44 @@ function highlightRequest(card) {
   return '/api/highlights?card=' + encodeURIComponent(card);
 }
 
-function previewText(version, saved) {
-  const passage = version.paragraphs.join('\n\n');
-  const phrase = saved?.get(version.id);
-
-  if (phrase !== undefined) return phrase || plainText(passage);
-
-  return passage.match(/\*\*(.+?)\*\*/s)?.[1] ?? plainText(passage);
-}
-
 function updateIndexQuotes(card) {
   const saved = indexHighlights.get(card);
 
-  for (const { element, version } of visibleQuotes.get(card) || []) {
-    element.textContent = previewText(version, saved);
+  for (const [index, { element, item, previewKo }] of (visibleQuotes.get(card) || []).entries()) {
+    const korean = previewKo && previewLanguage === 'ko';
+    const phrase = saved?.get((korean ? 'korean-' : 'english-') + index);
+    const passage = korean ? item.translation.join('\n\n') : item.excerpt || item.text;
+    element.textContent = phrase === '' ? plainText(passage) : phrase ?? (korean ? previewKo : item.text);
+
+    if (previewKo) element.lang = korean ? 'ko' : 'en';
   }
+}
+
+function previewLanguageControls(card) {
+  const group = node('div', 'preview-languages');
+  group.setAttribute('role', 'group');
+  group.setAttribute('aria-label', 'Quotation language');
+
+  for (const [language, label] of [['ko', 'KOR'], ['en', 'ENG']]) {
+    const button = node('button', '', label);
+    button.type = 'button';
+    button.setAttribute('aria-pressed', String(previewLanguage === language));
+    button.addEventListener('click', () => {
+      previewLanguage = language;
+
+      try {
+        localStorage.setItem(previewLanguageKey, language);
+      } catch {
+        // The current selection still works without browser storage.
+      }
+
+      for (const sibling of group.children) sibling.setAttribute('aria-pressed', String(sibling === button));
+      updateIndexQuotes(card);
+    });
+    group.append(button);
+  }
+
+  return group;
 }
 
 async function loadIndexHighlights() {
@@ -430,7 +325,7 @@ async function show(entry) {
   setHighlightEditor(false);
   editHighlight.hidden = !screen.card;
   editHighlight.disabled = true;
-  editHighlight.textContent = message('editHighlight');
+  editHighlight.textContent = 'Edit highlight';
   renderDetail(entry);
   detail.showModal();
   detail.scrollTop = 0;
@@ -455,7 +350,7 @@ async function show(entry) {
   } catch {
     if (currentReading !== screen || !detail.open) return;
 
-    editHighlight.textContent = message('retryHighlight');
+    editHighlight.textContent = 'Retry highlight loading';
     editHighlight.disabled = false;
     screen.readFailed = true;
   }
@@ -469,7 +364,7 @@ async function saveHighlight(reset) {
   highlightError.textContent = '';
 
   if (!reset && phrase && !reading.paragraphs.some(text => plainText(text).includes(phrase))) {
-    highlightError.textContent = message('selectText');
+    highlightError.textContent = 'Choose text from this passage.';
 
     return;
   }
@@ -488,7 +383,7 @@ async function saveHighlight(reset) {
 
     const result = await response.json();
 
-    if (!response.ok) throw new Error(result.error || message('saveFailed'));
+    if (!response.ok) throw new Error(result.error || 'Failed to save highlight');
 
     const saved = indexHighlights.get(screen.card) ?? new Map();
 
@@ -517,12 +412,10 @@ async function saveHighlight(reset) {
     selectedText = null;
     setHighlightEditor(false);
     editHighlight.disabled = false;
-    editHighlight.textContent = message(result.githubSynced ? 'editHighlight' : 'siteOnly');
+    editHighlight.textContent = result.githubSynced ? 'Edit highlight' : 'Saved on site only · Edit highlight';
     editHighlight.focus({ preventScroll: true });
   } catch (error) {
-    const detail = language === 'en' ? error.message : '';
-
-    if (currentReading === screen) highlightError.textContent = detail || message('saveFailed');
+    if (currentReading === screen) highlightError.textContent = error.message || 'The highlight could not be saved. Try again.';
   } finally {
     for (const button of buttons) button.disabled = false;
 
@@ -581,49 +474,53 @@ function render() {
     if (active !== 'all' && entry.kind !== active) return false;
 
     return !query || normalize([
-      entryLine(entry), entry.author, entry.authorEn, entry.source, entry.titleKo, entry.titleEn,
-      entry.meta, entry.metaEn, entry.cover, entry.coverEdition,
+      entryLine(entry), entry.author, entry.source, entry.meta, entry.metaEn, entry.cover, entry.coverEdition, entry.previewKo,
       ...entry.quotes.flatMap(quote => [quote.text, quote.excerpt, ...(quote.translation || []), quote.related?.text]),
       ...Object.values(entry.full || {}).flat()
     ].join(' ').replaceAll('**', '')).includes(query);
   });
 
-  count.textContent = message('sources')(entries.length);
+  count.textContent = entries.length + (entries.length === 1 ? ' source' : ' sources');
   grid.replaceChildren();
   visibleQuotes.clear();
 
-  if (!entries.length) grid.append(node('p', 'empty', message('empty')));
+  if (!entries.length) grid.append(node('p', 'empty', 'No matching quotations.'));
 
   for (const entry of entries) {
     const article = node('article', 'entry');
     article.dataset.kind = entry.kind;
     const card = node('button', 'card');
-    const caption = message(entry.kind) + (entry.quotes.length > 1 ? ' / ' + message('passages')(entry.quotes.length) : '');
+    const caption = kinds[entry.kind] + (entry.quotes.length > 1 ? ' / ' + entry.quotes.length + ' passages' : '');
     card.append(artwork(entry), node('span', 'caption', caption));
+
+    const previews = entry.quotes.slice(0, 2).map((item, index) => ({
+      element: node('span', 'quote', item.text),
+      item,
+      previewKo: index === 0 && item.translation ? entry.previewKo : undefined
+    }));
 
     const id = articleId(entry);
 
-    const previews = entry.quotes.slice(0, 2).map((item, index) => {
-      const version = readingVersion(entry, item, index, language);
-      const element = node('span', 'quote', previewText(version, indexHighlights.get(id)));
-
-      if (version.lang) element.lang = version.lang;
-
-      return { element, version };
-    });
-
-    if (id) visibleQuotes.set(id, previews);
+    if (id) {
+      visibleQuotes.set(id, previews);
+      updateIndexQuotes(id);
+    }
 
     card.append(...previews.map(preview => preview.element), node('span', 'source', entryLine(entry)));
     card.addEventListener('click', () => show(entry));
     article.append(card);
+
+    if (id && previews[0]?.previewKo) {
+      article.classList.add('has-preview-language');
+      article.append(previewLanguageControls(id));
+    }
+
     grid.append(article);
   }
 }
 
-for (const id of ['all', ...categories]) {
-  const button = node('button', 'filter', message(id));
-  button.dataset.copy = id;
+for (const [id, label] of [['all', 'All'], ...Object.entries(kinds)]) {
+  const button = node('button', 'filter', label);
   button.setAttribute('aria-pressed', String(id === active));
   button.addEventListener('click', () => {
     active = id;
@@ -633,42 +530,7 @@ for (const id of ['all', ...categories]) {
   });
   filters.append(button);
 
-  if (id !== 'all') {
-    const option = new Option(message(id), id);
-    option.dataset.copy = id;
-    kindInput.add(option);
-  }
-}
-
-function renderLanguage() {
-  document.documentElement.lang = language;
-  document.title = message('title');
-
-  for (const element of document.querySelectorAll('[data-copy]')) element.textContent = message(element.dataset.copy);
-
-  for (const element of document.querySelectorAll('[data-copy-aria]')) {
-    element.setAttribute('aria-label', message(element.dataset.copyAria));
-  }
-
-  search.placeholder = message(search.dataset.copyPlaceholder);
-
-  for (const button of languageButtons) button.setAttribute('aria-pressed', String(button.dataset.language === language));
-
-  render();
-}
-
-for (const button of languageButtons) {
-  button.addEventListener('click', () => {
-    language = button.dataset.language;
-
-    try {
-      localStorage.setItem(languageKey, language);
-    } catch {
-      // A storage restriction does not prevent switching languages.
-    }
-
-    renderLanguage();
-  });
+  if (id !== 'all') kindInput.add(new Option(label, id));
 }
 
 search.addEventListener('input', render);
@@ -721,13 +583,13 @@ form.addEventListener('submit', async event => {
   const url = form.elements.url.value.trim();
 
   if (!quote || !source) {
-    error.textContent = message('missingQuote');
+    error.textContent = 'Enter a quotation and its source.';
 
     return;
   }
 
   if (url && !/^https?:\/\//i.test(url)) {
-    error.textContent = message('invalidUrl');
+    error.textContent = 'Use a link that starts with https:// or http://.';
 
     return;
   }
@@ -750,13 +612,13 @@ form.addEventListener('submit', async event => {
     render();
   } catch (failure) {
     error.textContent = failure.name === 'QuotaExceededError'
-      ? message('storageFull')
-      : message('entryFailed');
+      ? 'Browser storage is full. Use a smaller image.'
+      : 'The quotation or image could not be saved.';
   } finally {
     submit.disabled = false;
   }
 });
 
-renderLanguage();
+render();
 
 loadIndexHighlights();
