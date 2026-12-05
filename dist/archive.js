@@ -86,7 +86,15 @@ function artwork(entry) {
     image.src = entry.image;
     image.alt = '';
     image.decoding = 'async';
-    art.append(image);
+
+    if (entry.kind === 'book' && entry.coverEdition) {
+      art.classList.add('book-art');
+      const book = node('div', 'book-object');
+      book.append(image);
+      art.append(book);
+    } else {
+      art.append(image);
+    }
   } else {
     art.append(node('strong', '', entry.cover || entry.source));
   }
@@ -170,6 +178,14 @@ function renderDetail(entry) {
   const reference = entry.quotes[0]?.reference || entry.url;
   credit.append(reference ? sourceLink(metadata || sourceTitle(entry), reference) : metadata);
   details.append(credit);
+
+  if (entry.coverEdition) {
+    const edition = node('p', 'cover-edition');
+    edition.append(entry.coverEditionUrl
+      ? sourceLink(entry.coverEdition, entry.coverEditionUrl)
+      : entry.coverEdition);
+    heading.before(edition);
+  }
 
   for (const [index, item] of entry.quotes.entries()) {
     const passage = node('section', 'passage');

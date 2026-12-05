@@ -57,6 +57,32 @@ button { cursor: pointer; }
 .card { display: flex; flex-direction: column; width: 100%; height: 100%; border: 0; padding: 0; background: none; text-align: left; }
 .art { width: 100%; aspect-ratio: 1.75; overflow: hidden; background: var(--mat); position: relative; }
 .art img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.book-art::before {
+  content: ""; position: absolute; left: 27%; right: 24%; bottom: 9%; height: 16%;
+  background: radial-gradient(ellipse, #32291c49, transparent 72%); transform: rotate(-12deg);
+}
+.book-object {
+  position: absolute; top: 50%; left: 50%; height: 75%; width: max-content; transform-style: preserve-3d;
+  transform: translate(-50%, -50%) perspective(680px) rotateX(15deg) rotateY(-26deg) rotateZ(-12deg);
+}
+.book-object img {
+  position: relative; width: auto; height: 100%; object-fit: contain; border-radius: 1px;
+  box-shadow: -2px 3px 8px #32291c32;
+}
+.book-object::before, .book-object::after {
+  content: ""; position: absolute;
+}
+.book-object::before {
+  top: 1px; bottom: 1px; left: 100%; width: 18%;
+  background: repeating-linear-gradient(90deg, #e2d6bd 0 1px, #f7edd8 1px 2px);
+  transform-origin: left; transform: rotateY(90deg);
+}
+.book-object::after {
+  top: 100%; left: 1px; right: 1px; height: 12%;
+  background: repeating-linear-gradient(0deg, #b4a486 0 1px, #d9caae 1px 2px);
+  transform-origin: top; transform: rotateX(-90deg);
+}
+.cover-edition { margin: -6px 0 12px; color: var(--muted); font-size: .78rem; }
 .art.generic { display: grid; align-content: center; padding: 18px; }
 .art strong { font: 1.55rem/1.1 var(--serif); overflow-wrap: anywhere; }
 .caption { margin: 13px 0 6px; color: var(--accent); font-size: .76rem; font-weight: 700; }
