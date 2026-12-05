@@ -25,7 +25,7 @@ order: 1
 
 ### 올트먼의 게시물
 
-> I don't think I'd heard the word "**hyperstitioning**" before, but it's a good one.
+> **I don't think I'd heard the word "hyperstitioning" before, but it's a good one.**
 
 [이 대목 원문](https://x.com/sama/status/2125639418849714280)
 
