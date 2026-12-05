@@ -6,16 +6,31 @@ cover: "Die fröhliche Wissenschaft"
 image: "img/mad.webp"
 meta: "제3권 §125 · Der tolle Mensch"
 url: "https://www.textlog.de/nietzsche/schriften/froehliche-wissenschaft/der-tolle-mensch"
+titleEn: "The Gay Science · The Madman"
+authorEn: "Friedrich Nietzsche"
+metaEn: "Book III · §125 · Der tolle Mensch"
 order: 6
 ---
 
 # 즐거운 과학 · 〈광인〉
 
-[원문 · 출처](https://www.textlog.de/nietzsche/schriften/froehliche-wissenschaft/der-tolle-mensch)
-
 ## 인용문
 
-> 신은 죽었다! 신은 죽은 채로 있다! 그리고 우리가 그를 죽였다!
+> Riechen wir noch Nichts von der göttlichen Verwesung? — auch Götter verwesen! **Gott ist todt!** Gott bleibt todt! Und wir haben ihn getötet! Wie trösten wir uns, die Mörder aller Mörder?
+
+### 영어 번역
+
+> Can you not yet smell the decay of God? Even gods decay!
+>
+> **God is dead!** God remains dead! And we have killed him! How shall we console ourselves, the murderers of all murderers?
+
+[이 대목 원문](https://www.textlog.de/nietzsche/schriften/froehliche-wissenschaft/der-tolle-mensch#:~:text=auch%20G%C3%B6tter%20verwesen,die%20M%C3%B6rder%20aller%20M%C3%B6rder)
+
+### 한국어 번역
+
+신의 썩는 냄새가 아직도 나지 않는가? 신들도 썩는다!”
+
+“**신은 죽었다!** 신은 죽은 채로 있다! 그리고 우리가 그를 죽였다! 살인자 중의 살인자인 우리는 어떻게 스스로를 위로할 것인가?
 
 ## 한국어 번역 전문 (아카이브 번역)
 

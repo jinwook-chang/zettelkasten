@@ -20,12 +20,12 @@ button { cursor: pointer; }
 .mast { border-bottom: 1px solid var(--line); }
 .mast-inner { min-height: 60px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .brand { font: bold 1.16rem var(--serif); text-decoration: none; }
-.primary, .secondary {
+.primary {
   display: inline-flex; align-items: center; justify-content: center;
   border: 1px solid var(--ink); border-radius: 0; padding: 7px 12px; font-size: .875rem;
   background: transparent; text-decoration: none;
 }
-.primary:hover, .secondary:hover { color: var(--paper); background: var(--ink); }
+.primary:hover { color: var(--paper); background: var(--ink); }
 .hero { padding: 30px 0 28px; border-bottom: 2px solid var(--ink); }
 .hero h1 {
   margin: 0; color: var(--accent); font: normal clamp(3.2rem, 11.25vw, 9rem)/.99 var(--serif);
@@ -61,7 +61,6 @@ button { cursor: pointer; }
   margin: 0 0 13px; font: 400 clamp(1.15rem, 2.15vw, 1.9rem)/1.22 var(--serif);
   letter-spacing: -.035em; overflow-wrap: anywhere; word-break: keep-all;
 }
-.card .quote + .quote { color: var(--muted); font-size: clamp(1.02rem, 1.65vw, 1.4rem); }
 .source {
   border-top: 1px solid var(--line); color: var(--muted); padding-top: 9px; width: 100%;
   margin-top: auto; font-size: .85rem; overflow-wrap: anywhere;
@@ -140,3 +139,24 @@ mark {
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
 }
+
+.detail-tools { display: flex; align-items: center; gap: 12px; }
+#edit-highlight, #reset-highlight {
+  padding: 3px 0; background: none; border: 0; color: var(--accent);
+  font-size: .875rem; text-decoration: underline; text-underline-offset: .2em;
+}
+#edit-highlight:disabled { color: var(--muted); cursor: wait; }
+#highlight-form:not([hidden]) {
+  display: grid; gap: 9px; padding: 12px 0 16px; margin-bottom: 18px; border-bottom: 1px solid var(--line);
+}
+#highlight-form label { display: grid; gap: 4px; font-size: .875rem; }
+#highlight-form input, #highlight-form select { width: 100%; padding: 6px; border: 1px solid var(--line); background: #faf8f2; }
+.highlight-controls { display: flex; align-items: center; gap: 12px; }
+.source-link { text-decoration-color: var(--line); text-underline-offset: .2em; overflow-wrap: anywhere; }
+.source-link:hover { color: var(--accent); text-decoration-color: currentColor; }
+.passage > .source-link { font-size: .85rem; color: var(--muted); }
+.detail-quote { font-size: clamp(1.12rem, 2.5vw, 1.55rem); line-height: 1.55; }
+.detail-quote p { margin: 0 0 .65em; white-space: pre-line; }
+.detail-quote p:last-child { margin-bottom: 0; }
+.related-quote { margin: 12px 0; color: var(--muted); font: 1rem/1.5 var(--serif); }
+.related-quote footer { margin-top: 4px; font: .8rem/1.5 var(--sans); }

@@ -6,17 +6,28 @@ cover: "X / @sama"
 image: "img/sama.webp"
 meta: "인용 게시물 · 2026년 11월 26일 02:15 (한국 시간)"
 url: "https://x.com/sama/status/2125639418849714280"
+titleEn: "X · @sama"
+authorEn: "Sam Altman"
+metaEn: "Quote post · November 26, 2026, 02:15 KST"
 order: 1
 ---
 
 # X · @sama
 
-[원문 · 출처](https://x.com/sama/status/2125639418849714280)
-
 ## 인용문
+
+### 인용된 게시물
+
+> You're literally causing the thing you believe to happen.
+
+[윌 디퓨 발언을 옮긴 @vitrupo의 게시물](https://x.com/vitrupo/status/2125307759327682581)
+
+### 올트먼의 게시물
 
 > I don't think I'd heard the word "**hyperstitioning**" before, but it's a good one.
 
-### 번역 · 주석
+[이 대목 원문](https://x.com/sama/status/2125639418849714280)
 
-“‘hyperstitioning’이라는 단어는 전에 들어본 적 없는 것 같은데, 좋은 표현이다.” (아카이브 번역)
+### 한국어 번역
+
+‘**hyperstitioning**’이라는 단어는 전에 들어본 적 없는 것 같은데, 좋은 표현이다.

@@ -6,17 +6,25 @@ cover: "L’Anti-Œdipe"
 image: "img/anti.webp"
 meta: "제3장 9절 〈문명화된 자본주의 기계〉 · Les Éditions de Minuit, 프랑스어판 p. 285"
 url: "https://arsmagica.fr/sites/default/files/Textes/Deleuze_Guattari_LAnti-Oedipe_1972.pdf#page=285"
+titleEn: "Anti-Oedipus"
+authorEn: "Gilles Deleuze · Félix Guattari"
+metaEn: "Chapter 3 · The Civilized Capitalist Machine · Les Éditions de Minuit, p. 285"
+originalLang: "fr"
 order: 9
 ---
 
 # 안티 오이디푸스
 
-[원문 · 출처](https://arsmagica.fr/sites/default/files/Textes/Deleuze_Guattari_LAnti-Oedipe_1972.pdf#page=285)
-
 ## 인용문
 
-> Non pas se retirer du procès, mais aller plus loin, « **accélérer le procès** », comme disait Nietzsche : en vérité, dans cette matière, nous n’avons encore rien vu.
+> […] pas assez décodés, […] Non pas se retirer du procès, mais aller plus loin, « **accélérer le procès** », comme disait Nietzsche : en vérité, […]
 
-### 번역 · 주석
+### 영어 번역
 
-“과정에서 물러서지 말고 더 멀리 나아가, 니체가 말했듯 ‘과정을 가속하는’ 것.” (아카이브 번역)
+> But which is the revolutionary path? Is there one? To withdraw from the world market, as Samir Amin advises Third World countries, in a curious revival of the fascist ‘economic solution’? Or to go in the opposite direction? That is, to go still further in the movement of the market, of decoding and deterritorialization? For perhaps the flows have not yet been sufficiently deterritorialized or decoded, from the standpoint of a theory and practice of flows with a high schizophrenic charge. Not to withdraw from the process but to go further, to **accelerate the process**, as Nietzsche put it. In truth, in this matter, we have seen nothing yet.
+
+[이 대목 원문](https://arsmagica.fr/sites/default/files/Textes/Deleuze_Guattari_LAnti-Oedipe_1972.pdf#page=285)
+
+### 한국어 번역
+
+그렇다면 어떤 것이 혁명적 길인가? 그런 길이 있기는 한가? 사미르 아민이 제3세계 국가들에 권하듯 세계시장에서 물러나는 것인가? 파시즘의 ‘경제적 해법’을 기묘하게 되살리는 방식으로? 아니면 반대 방향으로 가는 것인가? 다시 말해 시장과 탈코드화, 탈영토화의 운동 속으로 한층 더 멀리 들어가는 것인가? 분열증적 성격이 강한 흐름을 다루는 이론과 실천의 관점에서 보면, 흐름은 아직 충분히 탈영토화되지도, 탈코드화되지도 않았을지 모르기 때문이다. 그 과정에서 물러서지 말고 더 멀리 나아가, 니체가 말했듯 ‘**과정을 가속하는**’ 것이다. 사실 이 문제에서 우리는 아직 아무것도 보지 못했다.

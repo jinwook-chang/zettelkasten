@@ -1,10 +1,10 @@
 import { initial } from "./generated-cards.js";
 
 const kinds = {
-  book: ['책 · 글', 'PRINT'],
-  social: ['트윗 · 게시물', 'SOCIAL'],
-  screen: ['영화 · 애니', 'SCREEN'],
-  other: ['기타', 'OTHER']
+  book: 'Books & essays',
+  social: 'Posts',
+  screen: 'Film & anime',
+  other: 'Other'
 };
 
 const key = 'yeobaek.entries.v1';
@@ -17,7 +17,10 @@ try {
 }
 
 let active = 'all';
-let current = null;
+let currentReading = null;
+let selectedText = null;
+let highlights = new Map();
+const readingParts = new Map();
 const grid = document.querySelector('#grid');
 const filters = document.querySelector('#filters');
 const search = document.querySelector('#search');
@@ -28,6 +31,11 @@ const editor = document.querySelector('#editor');
 const form = document.querySelector('#entry-form');
 const error = document.querySelector('#form-error');
 const kindInput = form.elements.kind;
+const editHighlight = document.querySelector('#edit-highlight');
+const highlightForm = document.querySelector('#highlight-form');
+const highlightPart = highlightForm.elements.part;
+const highlightPhrase = highlightForm.elements.phrase;
+const highlightError = document.querySelector('#highlight-error');
 
 function node(tag, className, value) {
   const el = document.createElement(tag);
@@ -84,31 +92,114 @@ function artwork(entry) {
   return art;
 }
 
-function entryLine(entry) {
-  return [entry.author, entry.source].filter(Boolean).join(' · ');
+function sourceTitle(entry) {
+  return entry.titleEn || entry.source;
 }
 
-function markedText(element, value) {
-  const parts = value.split(/\*\*(.+?)\*\*/gs);
+function entryLine(entry) {
+  return [entry.authorEn ?? entry.author, sourceTitle(entry)].filter(Boolean).join(' · ');
+}
 
-  for (const [index, part] of parts.entries()) {
-    element.append(index % 2 ? node('mark', '', part) : part);
+function sourceLink(text, url) {
+  const link = node('a', 'source-link', text);
+  link.href = url;
+  link.target = '_blank';
+  link.rel = 'noopener noreferrer';
+
+  return link;
+}
+
+function plainText(value) {
+  return value.replaceAll('**', '');
+}
+
+function markedText(element, value, phrase) {
+  if (phrase === undefined) {
+    const parts = value.split(/\*\*(.+?)\*\*/gs);
+
+    for (const [index, part] of parts.entries()) {
+      element.append(index % 2 ? node('mark', '', part) : part);
+    }
+
+    return element;
+  }
+
+  const text = plainText(value);
+  const start = phrase ? text.indexOf(phrase) : -1;
+
+  if (start === -1) {
+    element.textContent = text;
+  } else {
+    element.append(text.slice(0, start), node('mark', '', phrase), text.slice(start + phrase.length));
   }
 
   return element;
 }
 
-function show(entry) {
-  details.replaceChildren(artwork(entry), node('h2', 'detail-heading', entry.source));
-  details.querySelector('h2').id = 'detail-title';
-  details.append(node('p', 'detail-meta', [entry.author, entry.meta].filter(Boolean).join(' · ')));
+function readingBlocks(container, id, label, paragraphs) {
+  readingParts.set(id, { label, paragraphs });
+  const phrase = highlights.get(id);
 
-  for (const item of entry.quotes) {
+  for (const text of paragraphs) {
+    const paragraph = markedText(node('p'), text, phrase);
+    paragraph.dataset.readingPart = id;
+    container.append(paragraph);
+  }
+}
+
+function disclosure(label, lang) {
+  const section = node('details', 'full-section');
+  section.lang = lang;
+  const summary = node('summary', '', label);
+  summary.lang = 'en';
+  section.append(summary);
+
+  return section;
+}
+
+function renderDetail(entry) {
+  readingParts.clear();
+  const heading = node('h2', 'detail-heading', sourceTitle(entry));
+  heading.id = 'detail-title';
+  details.replaceChildren(artwork(entry), heading);
+
+  const metadata = [entry.authorEn ?? entry.author, entry.metaEn ?? entry.meta].filter(Boolean).join(' · ');
+  const credit = node('p', 'detail-meta');
+  const reference = entry.quotes[0]?.reference || entry.url;
+  credit.append(reference ? sourceLink(metadata || sourceTitle(entry), reference) : metadata);
+  details.append(credit);
+
+  for (const [index, item] of entry.quotes.entries()) {
     const passage = node('section', 'passage');
-    const quote = node('blockquote', 'detail-quote', item.excerpt ? '' : item.text);
-    passage.append(item.excerpt ? markedText(quote, item.excerpt) : quote);
+    const suffix = entry.quotes.length > 1 ? ' ' + (index + 1) : '';
 
-    if (item.note) passage.append(node('p', 'detail-note', item.note));
+    if (item.related) {
+      const related = node('blockquote', 'related-quote', item.related.text);
+      const attribution = node('footer');
+      attribution.append(sourceLink('Will Depue, quoted by @vitrupo', item.related.url));
+      related.append(attribution);
+      passage.append(related);
+    }
+
+    const quote = node('blockquote', 'detail-quote');
+    readingBlocks(quote, 'english-' + index, 'English passage' + suffix, (item.excerpt || item.text).split('\n\n'));
+    passage.append(quote);
+
+    if (item.reference && index > 0) {
+      passage.append(sourceLink('Source page' + suffix, item.reference));
+    }
+
+    if (item.original) {
+      const original = disclosure('Original excerpt', entry.originalLang || 'de');
+      readingBlocks(original, 'original-' + index, 'Original excerpt' + suffix, item.original.split('\n\n'));
+      passage.append(original);
+    }
+
+    if (item.translation && !entry.full) {
+      const korean = disclosure('Korean translation of this passage', 'ko');
+      readingBlocks(korean, 'korean-' + index, 'Korean translation' + suffix, item.translation);
+      passage.append(korean);
+    }
 
     details.append(passage);
   }
@@ -116,39 +207,189 @@ function show(entry) {
   if (entry.full) {
     const full = node('div', 'full');
 
-    for (const [label, paragraphs] of Object.entries(entry.full)) {
-      const section = node('details', 'full-section');
-      section.append(node('summary', '', label), ...paragraphs.map(text => markedText(node('p'), text)));
+    for (const [index, [label, paragraphs]] of Object.entries(entry.full).entries()) {
+      const korean = label.startsWith('한국어');
+      const englishLabel = korean ? 'Full Korean translation' : 'Full German original';
+      const section = disclosure(englishLabel, korean ? 'ko' : 'de');
+      readingBlocks(section, 'full-' + index, englishLabel, paragraphs);
       full.append(section);
     }
 
     details.append(full);
   }
+}
 
-  const actions = node('div', 'actions');
+function highlightValue() {
+  const part = highlightPart.value;
+  const representative = readingParts.get(part);
+  const original = representative.paragraphs.join('\n').match(/\*\*(.+?)\*\*/s);
 
-  if (entry.url) {
-    const link = node('a', 'secondary', '원문 · 출처 보기');
-    link.href = entry.url;
-    link.target = '_blank';
-    link.rel = 'noopener noreferrer';
-    actions.append(link);
+  return highlights.get(part) ?? original?.[1] ?? '';
+}
+
+function setHighlightEditor(open) {
+  highlightForm.hidden = !open;
+  editHighlight.setAttribute('aria-expanded', String(open));
+  highlightError.textContent = '';
+
+  if (open) {
+    highlightPart.replaceChildren();
+
+    for (const [id, reading] of readingParts) highlightPart.add(new Option(reading.label, id));
+
+    if (selectedText) highlightPart.value = selectedText.part;
+
+    highlightPhrase.value = selectedText?.phrase || highlightValue();
+    highlightPhrase.focus();
   }
+}
 
-  if (entry.markdown) {
-    const markdown = node('a', 'secondary', 'Markdown 다운로드');
-    markdown.href = entry.markdown;
-    markdown.download = '';
-    actions.append(markdown);
-  }
+function articleId(entry) {
+  return entry.markdown?.slice('cards/'.length, -'.md'.length);
+}
 
-  const add = node('button', 'secondary', '이 출처에 문장 추가');
-  add.addEventListener('click', () => openEditor(entry));
-  actions.append(add);
-  details.append(actions);
+function highlightRequest(card) {
+  return '/api/highlights?card=' + encodeURIComponent(card);
+}
+
+async function show(entry) {
+  const screen = { entry, card: articleId(entry) };
+  currentReading = screen;
+  highlights.clear();
+  selectedText = null;
+  setHighlightEditor(false);
+  editHighlight.hidden = !screen.card;
+  editHighlight.disabled = true;
+  editHighlight.textContent = 'Edit highlight';
+  renderDetail(entry);
   detail.showModal();
   detail.scrollTop = 0;
+
+  if (!screen.card) return;
+
+  try {
+    const response = await fetch(highlightRequest(screen.card), { cache: 'no-store' });
+
+    if (!response.ok) throw new Error('Failed to read highlights');
+
+    const saved = await response.json();
+
+    if (currentReading !== screen || !detail.open) return;
+
+    highlights = new Map(Object.entries(saved));
+
+    if (highlights.size) renderDetail(entry);
+
+    editHighlight.disabled = false;
+  } catch {
+    if (currentReading !== screen || !detail.open) return;
+
+    editHighlight.textContent = 'Retry highlight loading';
+    editHighlight.disabled = false;
+    screen.readFailed = true;
+  }
 }
+
+async function saveHighlight(reset) {
+  const screen = currentReading;
+  const part = highlightPart.value;
+  const phrase = highlightPhrase.value.trim();
+  const reading = readingParts.get(part);
+  highlightError.textContent = '';
+
+  if (!reset && phrase && !reading.paragraphs.some(text => plainText(text).includes(phrase))) {
+    highlightError.textContent = 'Choose text from this passage.';
+
+    return;
+  }
+
+  const buttons = [...highlightForm.querySelectorAll('button')];
+
+  for (const button of buttons) button.disabled = true;
+  editHighlight.disabled = true;
+
+  try {
+    const response = await fetch(highlightRequest(screen.card), {
+      method: reset ? 'DELETE' : 'PUT',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ part, phrase })
+    });
+
+    if (!response.ok) throw new Error('Failed to save highlight');
+
+    if (currentReading !== screen || !detail.open) return;
+
+    if (reset) {
+      highlights.delete(part);
+    } else {
+      highlights.set(part, phrase);
+    }
+
+    const scroll = detail.scrollTop;
+    const openSections = [...details.querySelectorAll('details')].map(section => section.open);
+    renderDetail(screen.entry);
+
+    for (const [index, section] of details.querySelectorAll('details').entries()) {
+      section.open = openSections[index];
+    }
+
+    detail.scrollTop = scroll;
+    selectedText = null;
+    setHighlightEditor(false);
+    editHighlight.disabled = false;
+    editHighlight.focus({ preventScroll: true });
+  } catch {
+    if (currentReading === screen) highlightError.textContent = 'The highlight could not be saved. Try again.';
+  } finally {
+    for (const button of buttons) button.disabled = false;
+
+    if (currentReading === screen) editHighlight.disabled = false;
+  }
+}
+
+editHighlight.addEventListener('click', () => {
+  if (currentReading.readFailed) {
+    const { entry } = currentReading;
+    detail.close();
+    show(entry);
+
+    return;
+  }
+
+  setHighlightEditor(highlightForm.hidden);
+});
+
+document.addEventListener('selectionchange', () => {
+  if (!detail.open) return;
+
+  const selection = window.getSelection();
+
+  if (!selection || selection.isCollapsed || !selection.rangeCount) return;
+
+  const ancestor = selection.getRangeAt(0).commonAncestorContainer;
+  const reader = ancestor.nodeType === Node.ELEMENT_NODE ? ancestor : ancestor.parentElement;
+  const element = reader?.closest('[data-reading-part]');
+
+  if (!element || !details.contains(element)) return;
+
+  selectedText = { part: element.dataset.readingPart, phrase: selection.toString().trim() };
+
+  if (!highlightForm.hidden) {
+    highlightPart.value = selectedText.part;
+    highlightPhrase.value = selectedText.phrase;
+  }
+});
+
+highlightPart.addEventListener('change', () => {
+  highlightPhrase.value = highlightValue();
+});
+
+highlightForm.addEventListener('submit', event => {
+  event.preventDefault();
+  saveHighlight(false);
+});
+
+document.querySelector('#reset-highlight').addEventListener('click', () => saveHighlight(true));
 
 function render() {
   const query = normalize(search.value);
@@ -157,21 +398,21 @@ function render() {
     if (active !== 'all' && entry.kind !== active) return false;
 
     return !query || normalize([
-      entryLine(entry), entry.meta, entry.cover,
-      ...entry.quotes.flatMap(quote => [quote.text, quote.excerpt, quote.note]),
+      entryLine(entry), entry.author, entry.source, entry.meta, entry.metaEn, entry.cover,
+      ...entry.quotes.flatMap(quote => [quote.text, quote.excerpt, quote.original, ...(quote.translation || []), quote.related?.text]),
       ...Object.values(entry.full || {}).flat()
     ].join(' ').replaceAll('**', '')).includes(query);
   });
 
-  count.textContent = '출처 ' + entries.length + '개';
+  count.textContent = entries.length + (entries.length === 1 ? ' source' : ' sources');
   grid.replaceChildren();
 
-  if (!entries.length) grid.append(node('p', 'empty', '이 조건에 맞는 문장이 없습니다.'));
+  if (!entries.length) grid.append(node('p', 'empty', 'No matching quotations.'));
 
   for (const entry of entries) {
     const article = node('article', 'entry');
     const card = node('button', 'card');
-    const caption = kinds[entry.kind][0] + (entry.full ? ' / 전문' : entry.quotes.length > 1 ? ' / 문장 ' + entry.quotes.length + '개' : '');
+    const caption = kinds[entry.kind] + (entry.quotes.length > 1 ? ' / ' + entry.quotes.length + ' passages' : '');
     card.append(artwork(entry), node('span', 'caption', caption));
 
     for (const item of entry.quotes.slice(0, 2)) card.append(node('span', 'quote', item.text));
@@ -182,7 +423,7 @@ function render() {
   }
 }
 
-for (const [id, label] of [['all', '전체'], ...Object.entries(kinds).map(([id, kind]) => [id, kind[0]])]) {
+for (const [id, label] of [['all', 'All'], ...Object.entries(kinds)]) {
   const button = node('button', 'filter', label);
   button.setAttribute('aria-pressed', String(id === active));
   button.addEventListener('click', () => {
@@ -209,18 +450,9 @@ document.querySelector('#top-link').addEventListener('click', event => {
   window.scrollTo(0, 0);
 });
 
-function openEditor(entry = null) {
-  current = entry;
+function openEditor() {
   form.reset();
   error.textContent = '';
-
-  for (const field of ['source', 'author', 'kind', 'url', 'image']) {
-    form.elements[field].disabled = Boolean(entry);
-  }
-
-  if (entry) {
-    for (const field of ['source', 'author', 'kind', 'url']) form.elements[field].value = entry[field] || '';
-  }
 
   editor.showModal();
   form.elements.quote.focus();
@@ -255,13 +487,13 @@ form.addEventListener('submit', async event => {
   const url = form.elements.url.value.trim();
 
   if (!quote || !source) {
-    error.textContent = '문장과 출처를 입력해 주세요.';
+    error.textContent = 'Enter a quotation and its source.';
 
     return;
   }
 
   if (url && !/^https?:\/\//i.test(url)) {
-    error.textContent = 'https:// 또는 http://로 시작하는 링크를 입력해 주세요.';
+    error.textContent = 'Use a link that starts with https:// or http://.';
 
     return;
   }
@@ -281,16 +513,11 @@ form.addEventListener('submit', async event => {
     localEntries = updated;
     editor.close();
 
-    if (current && detail.open) {
-      detail.close();
-      show(groups().find(group => groupKey(group) === groupKey(entry)));
-    }
-
     render();
   } catch (failure) {
     error.textContent = failure.name === 'QuotaExceededError'
-      ? '브라우저 저장 공간이 부족합니다. 더 작은 이미지를 사용해 주세요.'
-      : '이미지를 열 수 없거나 문장을 저장할 수 없습니다.';
+      ? 'Browser storage is full. Use a smaller image.'
+      : 'The quotation or image could not be saved.';
   } finally {
     submit.disabled = false;
   }

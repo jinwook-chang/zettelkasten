@@ -8,13 +8,23 @@ export const initial = [
     "image": "img/sama.webp",
     "meta": "인용 게시물 · 2026년 11월 26일 02:15 (한국 시간)",
     "url": "https://x.com/sama/status/2125639418849714280",
+    "titleEn": "X · @sama",
+    "authorEn": "Sam Altman",
+    "metaEn": "Quote post · November 26, 2026, 02:15 KST",
     "order": 1,
     "markdown": "cards/sama-hyperstitioning.md",
     "quotes": [
       {
         "text": "hyperstitioning",
         "excerpt": "I don't think I'd heard the word \"**hyperstitioning**\" before, but it's a good one.",
-        "note": "“‘hyperstitioning’이라는 단어는 전에 들어본 적 없는 것 같은데, 좋은 표현이다.” (아카이브 번역)"
+        "reference": "https://x.com/sama/status/2125639418849714280",
+        "translation": [
+          "‘**hyperstitioning**’이라는 단어는 전에 들어본 적 없는 것 같은데, 좋은 표현이다."
+        ],
+        "related": {
+          "text": "You're literally causing the thing you believe to happen.",
+          "url": "https://x.com/vitrupo/status/2125307759327682581"
+        }
       }
     ]
   },
@@ -26,18 +36,32 @@ export const initial = [
     "image": "img/land.webp",
     "meta": "Fanged Noumena · Urbanomic / Sequence Press · pp. 442–443",
     "url": "https://s3.amazonaws.com/arena-attachments/87229/a95227aede6185bf28f96d51c409a55f.pdf#page=455",
+    "titleEn": "Meltdown",
+    "authorEn": "Nick Land",
+    "metaEn": "Fanged Noumena · Urbanomic / Sequence Press · pp. 442–443",
     "order": 2,
     "markdown": "cards/nick-land-meltdown.md",
     "quotes": [
       {
         "text": "Neo-China arrives from the future.",
-        "excerpt": "[…] lurching into crisis. […] **Neo-China arrives from the future.** Hypersynthetic drugs […]",
-        "note": "네오차이나가 미래에서 도착한다. · p. 442"
+        "excerpt": "[…] bacterial sex. **Neo-China arrives from the future.** Hypersynthetic drugs click into digital voodoo.",
+        "reference": "https://stuartjmurray.com/wp-content/uploads/2025/06/Land-Fanged-Noumena-selection.pdf#page=33",
+        "translation": [
+          "소프트엔지니어링이 자기 상자에서 빠져나와 당신의 상자로 미끄러져 들어올 즈음, 인간 안보는 위기로 휘청거리고 있다. 복제, 유전자 데이터의 수평 이동, 횡단적 복제, 사이버 기술이 세균식 성으로의 회귀 한복판에 밀려든다.",
+          "**네오차이나가 미래에서 도착한다.**",
+          "초합성 약물이 디지털 부두교와 맞물린다. 복고 질병. 나노경련.",
+          "신의 심판 너머. 멜트다운. 행성 규모의 차이나 신드롬, 기술권으로 녹아드는 생물권, 투기 거품의 최종 위기, 울트라바이러스, 그리고 기독교 사회주의의 종말론을 모두 벗겨 내고 붕괴한 안보의 타 버린 핵만 남긴 혁명."
+        ]
       },
       {
         "text": "Nothing human makes it out of the near-future.",
-        "excerpt": "[…] 2010, 2011 … **Nothing human makes it out of the near-future.** […] The Greek complex […]",
-        "note": "인간적인 것은 아무것도 가까운 미래를 살아남지 못한다. · p. 443"
+        "excerpt": "[…] 2011 … **Nothing human makes it out of the near-future.** […] The Greek complex […]",
+        "reference": "https://stuartjmurray.com/wp-content/uploads/2025/06/Land-Fanged-Noumena-selection.pdf#page=34",
+        "translation": [
+          "지구의 멜트다운 특이점을 향해 수렴하면서, 퇴장해 가는 문화는 디지털 기술이 달군 적응 지형을 가로질러 가속한다. 그 과정에서 가파른 로지스틱 곡선에 맞춰 배열된 압축의 문턱을 지난다. 1500, 1756, 1884, 1948, 1980, 1996, 2004, 2008, 2010, 2011 …",
+          "**인간적인 것은 아무것도 가까운 미래를 살아남지 못한다.**",
+          "합리화된 가부장적 계보와 유사 보편적 정주 정체성, 제도화된 노예제가 이루는 그리스적 복합체는 정치를 사이버 공간에 맞서는 경찰 활동으로 프로그램한다. 그 활동은 자급자족이라는 편집증적 이상에 복무하고, 인간 안보 체계를 핵으로 삼는다."
+        ]
       }
     ]
   },
@@ -49,13 +73,19 @@ export const initial = [
     "image": "img/eco.webp",
     "meta": "On Literature · 영어 번역 Martin McLaughlin",
     "url": "https://yalereview.org/article/umberto-eco-functions-of-literature",
+    "titleEn": "On Some Functions of Literature",
+    "authorEn": "Umberto Eco",
+    "metaEn": "On Literature · Translated by Martin McLaughlin",
     "order": 3,
     "markdown": "cards/umberto-eco-on-literature.md",
     "quotes": [
       {
         "text": "things go the way they do, and often in spite of what we want.",
         "excerpt": "[…] Hugo resides in the notion that **things go the way they do, and often in spite of what we want.** The beauty of […]",
-        "note": "“일은 흘러가는 대로 흘러가며, 흔히 우리의 바람과는 상관없이 그렇게 된다.” (아카이브 번역)"
+        "reference": "https://yalereview.org/article/umberto-eco-functions-of-literature#:~:text=With%20a%20hypertextual%20structure,however%20sorry%20it%20makes%20us.",
+        "translation": [
+          "하이퍼텍스트 구조라면 워털루 전투를 다시 써서 블뤼허의 독일군 대신 그루시의 프랑스군이 도착하게 할 수도 있다. 그런 일을 할 수 있는 전쟁 게임이 있고, 분명 아주 재미있을 것이다. 하지만 위고가 쓴 그 대목의 비극적 장엄함은 **일이 흘러가는 대로 흘러가며, 흔히 우리의 바람과는 상관없이 그렇게 된다**는 생각에 있다. 《전쟁과 평화》의 아름다움은 우리가 아무리 안타까워해도 안드레이 공작의 고뇌가 그의 죽음으로 끝난다는 데 있다. 위대한 비극을 읽을 때마다 느끼는 고통스러운 경이는, 주인공들이 끔찍한 운명을 피할 수도 있었는데도 나약함이나 맹목 때문에 자신이 어디로 향하는지 깨닫지 못하고, 흔히 자기 손으로 파 놓은 심연에 뛰어든다는 데서 온다. 어쨌든 위고는 워털루에서 나폴레옹이 잡을 수 있었던 다른 기회들을 보여 준 뒤 이렇게 써서 그 뜻을 전한다. “나폴레옹이 그 전투에서 이길 수 있었는가? 우리의 대답은 아니다. 왜인가? 웰링턴 때문인가? 블뤼허 때문인가? 아니다. 신 때문이다.”"
+        ]
       }
     ]
   },
@@ -67,12 +97,19 @@ export const initial = [
     "image": "img/lain.webp",
     "meta": "1998 · 오프닝 내레이션",
     "url": "https://lain.wiki/wiki/Serial_Experiments_Lain",
+    "titleEn": "Serial Experiments Lain",
+    "authorEn": "",
+    "metaEn": "1998 · Layer 01: Weird · Opening narration",
     "order": 4,
     "markdown": "cards/serial-experiments-lain.md",
     "quotes": [
       {
-        "text": "Present day, present time.",
-        "excerpt": "**Present day, present time.**"
+        "text": "Present day, present time!",
+        "excerpt": "**Present day, present time!** [Laughter]",
+        "reference": "https://www.youtube.com/watch?v=NfjsLmya1PI",
+        "translation": [
+          "**현재의 날, 현재의 시간!** 〔웃음소리〕"
+        ]
       }
     ]
   },
@@ -84,13 +121,19 @@ export const initial = [
     "image": "img/fisher.webp",
     "meta": "Mark Fisher, K-Punk · Repeater Books, 2018",
     "url": "https://stealthiswiki.com/library/mark-fisher-k-punk-the-collected-and-unpublished-writings#toc4:~:text=Mark%20wrote%20rivetingly%20about%20high%20culture",
+    "titleEn": "K-Punk · Foreword",
+    "authorEn": "Simon Reynolds",
+    "metaEn": "Mark Fisher, K-Punk · Repeater Books, 2018",
     "order": 5,
     "markdown": "cards/k-punk-foreword.md",
     "quotes": [
       {
         "text": "connected loneliness and distracted boredom",
         "excerpt": "[…] visual arts, photography, literature, highbrow cinema. […] politics, philosophy, mental health, the Internet and social media (the phenomenology of digital life — its peculiar affects of **connected loneliness and distracted boredom**). Often, and most crucially, Mark wrote about many — sometimes all — of these things at the same time.",
-        "note": "연결된 고독과 산만한 권태"
+        "reference": "https://stealthiswiki.com/library/mark-fisher-k-punk-the-collected-and-unpublished-writings#toc4:~:text=Mark%20wrote%20rivetingly%20about%20high%20culture,of%20these%20things%20at%20the%20same%20time.",
+        "translation": [
+          "마크는 고급문화에 대해서도 강렬하게 썼다. 시각예술, 사진, 문학, 예술영화가 그 대상이었다. 그리고 정치, 철학, 정신 건강, 인터넷과 소셜 미디어를 예리하게 다뤘다. 이를테면 디지털 삶의 현상학에서 나타나는 독특한 정동인 **연결된 고독과 산만한 권태** 말이다. 그리고 무엇보다 중요한 것은, 마크가 이 가운데 많은 주제를, 때로는 그 전부를, 한꺼번에 다루곤 했다는 것이다."
+        ]
       }
     ]
   },
@@ -102,11 +145,21 @@ export const initial = [
     "image": "img/mad.webp",
     "meta": "제3권 §125 · Der tolle Mensch",
     "url": "https://www.textlog.de/nietzsche/schriften/froehliche-wissenschaft/der-tolle-mensch",
+    "titleEn": "The Gay Science · The Madman",
+    "authorEn": "Friedrich Nietzsche",
+    "metaEn": "Book III · §125 · Der tolle Mensch",
     "order": 6,
     "markdown": "cards/nietzsche-madman.md",
     "quotes": [
       {
-        "text": "신은 죽었다! 신은 죽은 채로 있다! 그리고 우리가 그를 죽였다!"
+        "text": "God is dead!",
+        "excerpt": "Can you not yet smell the decay of God? Even gods decay!\n\n**God is dead!** God remains dead! And we have killed him! How shall we console ourselves, the murderers of all murderers?",
+        "original": "Riechen wir noch Nichts von der göttlichen Verwesung? — auch Götter verwesen! **Gott ist todt!** Gott bleibt todt! Und wir haben ihn getötet! Wie trösten wir uns, die Mörder aller Mörder?",
+        "reference": "https://www.textlog.de/nietzsche/schriften/froehliche-wissenschaft/der-tolle-mensch#:~:text=auch%20G%C3%B6tter%20verwesen,die%20M%C3%B6rder%20aller%20M%C3%B6rder",
+        "translation": [
+          "신의 썩는 냄새가 아직도 나지 않는가? 신들도 썩는다!”",
+          "“**신은 죽었다!** 신은 죽은 채로 있다! 그리고 우리가 그를 죽였다! 살인자 중의 살인자인 우리는 어떻게 스스로를 위로할 것인가?"
+        ]
       }
     ],
     "full": {
@@ -134,11 +187,21 @@ export const initial = [
     "image": "img/spider.webp",
     "meta": "제2부 · Von den Taranteln",
     "url": "https://projekt-gutenberg.org/authors/friedrich-wilhelm-nietzsche/books/also-sprach-zarathustra-ein-buch-fuer-alle-und-keinen/chapter/31/",
+    "titleEn": "Thus Spoke Zarathustra · On the Tarantulas",
+    "authorEn": "Friedrich Nietzsche",
+    "metaEn": "Part II · Von den Taranteln",
     "order": 7,
     "markdown": "cards/nietzsche-tarantulas.md",
     "quotes": [
       {
-        "text": "보라, 여기가 타란툴라의 굴이다!"
+        "text": "Look, here is the tarantula’s cave!",
+        "excerpt": "**Look, here is the tarantula’s cave!** Do you want to see her for yourself? Here hangs her web: touch it so that it trembles.\n\nHere she comes willingly. Welcome, tarantula! Black upon your back sits your triangle, your distinguishing mark; and I know what sits in your soul as well.",
+        "original": "**Siehe, das ist der Tarantel Höhle!** Willst du sie selber sehn? Hier hängt ihr Netz: rühre daran, dass es erzittert.\n\nDa kommt sie willig: willkommen, Tarantel! Schwarz sitzt auf deinem Rücken dein Dreieck und Wahrzeichen; und ich weiss auch, was in deiner Seele sitzt.",
+        "reference": "https://projekt-gutenberg.org/authors/friedrich-wilhelm-nietzsche/books/also-sprach-zarathustra-ein-buch-fuer-alle-und-keinen/chapter/31/",
+        "translation": [
+          "**보라, 여기가 타란툴라의 굴이다!** 그놈을 직접 보고 싶은가? 여기 그물이 걸려 있다. 건드려서 떨리게 해 보라.",
+          "기꺼이 나오는군. 잘 왔다, 타란툴라야! 네 등에는 검은 삼각형, 너의 표지가 새겨져 있다. 네 영혼에 무엇이 들어 있는지도 나는 안다."
+        ]
       }
     ],
     "full": {
@@ -216,13 +279,20 @@ export const initial = [
     "image": "img/thiel.webp",
     "meta": "Cato Unbound · 2009년 4월 13일",
     "url": "https://www.cato-unbound.org/2009/04/13/peter-thiel/education-libertarian/",
+    "titleEn": "The Education of a Libertarian",
+    "authorEn": "Peter Thiel",
+    "metaEn": "Cato Unbound · April 13, 2009",
     "order": 8,
     "markdown": "cards/peter-thiel-education-of-a-libertarian.md",
     "quotes": [
       {
         "text": "I no longer believe that freedom and democracy are compatible.",
         "excerpt": "[…] question of how to achieve these goals. Most importantly, **I no longer believe that freedom and democracy are compatible.** By tracing out the development […]",
-        "note": "“나는 더 이상 자유와 민주주의가 양립할 수 있다고 믿지 않는다.” (아카이브 번역)"
+        "reference": "https://www.cato-unbound.org/2009/04/13/peter-thiel/education-libertarian/#:~:text=But%20I%20must%20confess,all%20classical%20liberals%20today.",
+        "translation": [
+          "나는 십 대 때 품었던 믿음을 여전히 지킨다. 진정한 인간의 자유가 최고의 선을 위한 전제 조건이라는 믿음이다. 나는 몰수에 가까운 세금과 전체주의적 집단, 그리고 모든 개인의 죽음이 불가피하다는 이데올로기에 반대한다. 이 모든 이유에서 나는 여전히 자신을 ‘자유지상주의자’라고 부른다.",
+          "하지만 지난 20년 동안 그런 목표를 어떻게 이룰 것인지에 관한 내 생각이 근본적으로 바뀌었음을 고백해야 한다. 무엇보다도 **나는 더 이상 자유와 민주주의가 양립할 수 있다고 믿지 않는다.** 내 생각이 어떻게 변해 왔는지 되짚어 보면서, 오늘날 모든 고전적 자유주의자가 마주하는 몇 가지 문제를 짚어 보고자 한다."
+        ]
       }
     ]
   },
@@ -234,13 +304,21 @@ export const initial = [
     "image": "img/anti.webp",
     "meta": "제3장 9절 〈문명화된 자본주의 기계〉 · Les Éditions de Minuit, 프랑스어판 p. 285",
     "url": "https://arsmagica.fr/sites/default/files/Textes/Deleuze_Guattari_LAnti-Oedipe_1972.pdf#page=285",
+    "titleEn": "Anti-Oedipus",
+    "authorEn": "Gilles Deleuze · Félix Guattari",
+    "metaEn": "Chapter 3 · The Civilized Capitalist Machine · Les Éditions de Minuit, p. 285",
+    "originalLang": "fr",
     "order": 9,
     "markdown": "cards/deleuze-guattari-anti-oedipus.md",
     "quotes": [
       {
-        "text": "accélérer le procès",
-        "excerpt": "Non pas se retirer du procès, mais aller plus loin, « **accélérer le procès** », comme disait Nietzsche : en vérité, dans cette matière, nous n’avons encore rien vu.",
-        "note": "“과정에서 물러서지 말고 더 멀리 나아가, 니체가 말했듯 ‘과정을 가속하는’ 것.” (아카이브 번역)"
+        "text": "accelerate the process",
+        "excerpt": "But which is the revolutionary path? Is there one? To withdraw from the world market, as Samir Amin advises Third World countries, in a curious revival of the fascist ‘economic solution’? Or to go in the opposite direction? That is, to go still further in the movement of the market, of decoding and deterritorialization? For perhaps the flows have not yet been sufficiently deterritorialized or decoded, from the standpoint of a theory and practice of flows with a high schizophrenic charge. Not to withdraw from the process but to go further, to **accelerate the process**, as Nietzsche put it. In truth, in this matter, we have seen nothing yet.",
+        "original": "[…] pas assez décodés, […] Non pas se retirer du procès, mais aller plus loin, « **accélérer le procès** », comme disait Nietzsche : en vérité, […]",
+        "reference": "https://arsmagica.fr/sites/default/files/Textes/Deleuze_Guattari_LAnti-Oedipe_1972.pdf#page=285",
+        "translation": [
+          "그렇다면 어떤 것이 혁명적 길인가? 그런 길이 있기는 한가? 사미르 아민이 제3세계 국가들에 권하듯 세계시장에서 물러나는 것인가? 파시즘의 ‘경제적 해법’을 기묘하게 되살리는 방식으로? 아니면 반대 방향으로 가는 것인가? 다시 말해 시장과 탈코드화, 탈영토화의 운동 속으로 한층 더 멀리 들어가는 것인가? 분열증적 성격이 강한 흐름을 다루는 이론과 실천의 관점에서 보면, 흐름은 아직 충분히 탈영토화되지도, 탈코드화되지도 않았을지 모르기 때문이다. 그 과정에서 물러서지 말고 더 멀리 나아가, 니체가 말했듯 ‘**과정을 가속하는**’ 것이다. 사실 이 문제에서 우리는 아직 아무것도 보지 못했다."
+        ]
       }
     ]
   }

@@ -6,16 +6,33 @@ cover: "Also sprach Zarathustra"
 image: "img/spider.webp"
 meta: "제2부 · Von den Taranteln"
 url: "https://projekt-gutenberg.org/authors/friedrich-wilhelm-nietzsche/books/also-sprach-zarathustra-ein-buch-fuer-alle-und-keinen/chapter/31/"
+titleEn: "Thus Spoke Zarathustra · On the Tarantulas"
+authorEn: "Friedrich Nietzsche"
+metaEn: "Part II · Von den Taranteln"
 order: 7
 ---
 
 # 차라투스트라는 이렇게 말했다 · 〈타란툴라에 대하여〉
 
-[원문 · 출처](https://projekt-gutenberg.org/authors/friedrich-wilhelm-nietzsche/books/also-sprach-zarathustra-ein-buch-fuer-alle-und-keinen/chapter/31/)
-
 ## 인용문
 
-> 보라, 여기가 타란툴라의 굴이다!
+> **Siehe, das ist der Tarantel Höhle!** Willst du sie selber sehn? Hier hängt ihr Netz: rühre daran, dass es erzittert.
+>
+> Da kommt sie willig: willkommen, Tarantel! Schwarz sitzt auf deinem Rücken dein Dreieck und Wahrzeichen; und ich weiss auch, was in deiner Seele sitzt.
+
+### 영어 번역
+
+> **Look, here is the tarantula’s cave!** Do you want to see her for yourself? Here hangs her web: touch it so that it trembles.
+>
+> Here she comes willingly. Welcome, tarantula! Black upon your back sits your triangle, your distinguishing mark; and I know what sits in your soul as well.
+
+[이 대목 원문](https://projekt-gutenberg.org/authors/friedrich-wilhelm-nietzsche/books/also-sprach-zarathustra-ein-buch-fuer-alle-und-keinen/chapter/31/)
+
+### 한국어 번역
+
+**보라, 여기가 타란툴라의 굴이다!** 그놈을 직접 보고 싶은가? 여기 그물이 걸려 있다. 건드려서 떨리게 해 보라.
+
+기꺼이 나오는군. 잘 왔다, 타란툴라야! 네 등에는 검은 삼각형, 너의 표지가 새겨져 있다. 네 영혼에 무엇이 들어 있는지도 나는 안다.
 
 ## 한국어 번역 전문 (아카이브 번역)
 

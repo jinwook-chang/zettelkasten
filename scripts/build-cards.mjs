@@ -31,17 +31,26 @@ for (const file of readdirSync(directory).sort()) {
       continue;
     }
 
-    const excerpt = body.match(/^> (.+(?:\n> .+)*)/m);
+    const related = body.match(/^### 인용된 게시물\n\n> (.+)\n\n\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/m);
+    const primary = related ? body.slice(related[0].length) : body;
+    const excerpt = primary.match(/^>[^\n]*(?:\n>[^\n]*)*/m);
 
     if (!excerpt) throw new Error(file + ' has an empty quotation');
 
-    const passage = excerpt[0].replace(/^> /gm, '');
+    const english = primary.match(/^### 영어 번역\n\n(>[^\n]*(?:\n>[^\n]*)*)/m);
+    const passage = (english?.[1] || excerpt[0]).replace(/^> ?/gm, '');
     const highlight = passage.match(/\*\*(.+?)\*\*/s);
-    const note = body.match(/^### 번역 · 주석\n\n([\s\S]*)/m);
+    const reference = primary.match(/^\[이 대목 원문\]\((https:\/\/[^\s)]+)\)$/m);
+    const translation = primary.match(/^### 한국어 번역\n\n([\s\S]*)/m);
+    const note = primary.match(/^### 번역 · 주석\n\n([^\n]+)/m);
 
     const quote = {
       text: highlight ? highlight[1] : passage,
       excerpt: highlight ? passage : undefined,
+      original: english ? excerpt[0].replace(/^> ?/gm, '') : undefined,
+      reference: reference?.[1],
+      translation: translation?.[1].trim().split(/\n\n+/),
+      related: related ? { text: related[1], url: related[3] } : undefined,
       note: note?.[1].trim()
     };
 
