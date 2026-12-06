@@ -15,7 +15,7 @@ order: 16
 
 ## 인용문
 
-> it is for us today much much easier to imagine the end of the world than the end of capitalism, you know.
+> **it is for us today much much easier to imagine the end of the world than the end of capitalism, you know.**
 
 [이 대목 원문](https://www.zizek.org/talk/whither-left#:~:text=it%20is%20for%20us%20today%20much%20much%20easier)
 
