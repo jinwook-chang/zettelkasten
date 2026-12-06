@@ -28,14 +28,14 @@ order: 9
 
 ## 인용문
 
-> […] **capitalism for its part has no exterior limit, but only an interior limit that is capital itself** […]
+> In context: Capitalism is the outer limit of other social orders, yet there is no fixed boundary that stops its own expansion from outside. The limit comes from within: it is capital itself. Capitalism keeps going by shifting that limit and recreating it on a larger scale.
 
 [이 대목 원문](https://files.libcom.org/files/Anti-Oedipus.pdf#page=253)
 
 ### 번역 · 주석
 
-『안티 오이디푸스』 영어판 230–231쪽. 자본주의는 자기 한계를 없애기보다, 그 한계를 계속 옮기며 더 큰 규모에서 재생산한다.
+『안티 오이디푸스』 영어판 230–231쪽. 앞뒤 논지를 함께 읽을 수 있도록 영어와 한국어 모두 문맥을 풀어 옮겼다.
 
 ### 한국어 번역
 
-[…] **자본주의 자체에는 외적 한계가 없고, 자본 그 자체라는 내적 한계만 있다.** […]
+문맥을 풀어 옮기면, 자본주의는 다른 사회 질서의 외적 한계로 작용한다. 하지만 자본주의의 팽창을 바깥에서 멈추게 하는 고정된 경계는 없다. 그 한계는 안에 있다. 바로 자본 그 자체다. 자본주의는 이 한계를 없애는 대신, 한계가 드러나는 지점을 계속 옮기고 더 큰 규모에서 같은 한계를 만들어 내며 지속된다.
