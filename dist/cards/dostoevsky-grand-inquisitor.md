@@ -28,7 +28,7 @@ order: 15
 
 ## 인용문
 
-> “I meant to end it like this. When the Inquisitor ceased speaking he waited some time for his Prisoner to answer him. His silence weighed down upon him. He saw that the Prisoner had listened intently all the time, looking gently in his face and evidently not wishing to reply. The old man longed for Him to say something, however bitter and terrible. **But He suddenly approached the old man in silence and softly kissed him on his bloodless aged lips. That was all His answer.** The old man shuddered. His lips moved. He went to the door, opened it, and said to Him: ‘Go, and come no more ... come not at all, never, never!’ And he let Him out into the dark alleys of the town. The Prisoner went away.”
+> “I meant to end it like this. When the Inquisitor ceased speaking he waited some time for his Prisoner to answer him. His silence weighed down upon him. He saw that the Prisoner had listened intently all the time, looking gently in his face and evidently not wishing to reply. The old man longed for Him to say something, however bitter and terrible. But He suddenly approached the old man in silence and softly kissed him on his bloodless aged lips. That was all His answer. The old man shuddered. His lips moved. He went to the door, opened it, and said to Him: ‘Go, and come no more ... come not at all, never, never!’ And he let Him out into the dark alleys of the town. The Prisoner went away.”
 >
 > “And the old man?”
 >
@@ -38,7 +38,7 @@ order: 15
 
 ### 한국어 번역
 
-“이렇게 끝낼 생각이었어. 심문관은 말을 마치고 죄수가 대답하기를 한동안 기다렸어. 그 침묵이 노인을 짓눌렀지. 죄수는 줄곧 귀 기울여 들으면서 부드러운 눈으로 노인의 얼굴을 바라보았고, 대답할 마음은 없어 보였어. 노인은 아무리 쓰라리고 끔찍한 말이라도 좋으니 그가 무슨 말이든 해주기를 바랐지. **하지만 그는 갑자기 말없이 노인에게 다가가 핏기 없는 늙은 입술에 가만히 입을 맞췄어. 그게 그의 대답 전부였어.** 노인은 몸을 떨었어. 입술을 움직이더니 문으로 가서 열고는 그에게 말했지. ‘가라. 다시는 오지 마라… 아예 오지 마라, 절대로, 절대로!’ 그리고 그를 도시의 어두운 골목으로 내보냈어. 죄수는 떠났어.”
+“이렇게 끝낼 생각이었어. 심문관은 말을 마치고 죄수가 대답하기를 한동안 기다렸어. 그 침묵이 노인을 짓눌렀지. 죄수는 줄곧 귀 기울여 들으면서 부드러운 눈으로 노인의 얼굴을 바라보았고, 대답할 마음은 없어 보였어. 노인은 아무리 쓰라리고 끔찍한 말이라도 좋으니 그가 무슨 말이든 해주기를 바랐지. 하지만 그는 갑자기 말없이 노인에게 다가가 핏기 없는 늙은 입술에 가만히 입을 맞췄어. 그게 그의 대답 전부였어. 노인은 몸을 떨었어. 입술을 움직이더니 문으로 가서 열고는 그에게 말했지. ‘가라. 다시는 오지 마라… 아예 오지 마라, 절대로, 절대로!’ 그리고 그를 도시의 어두운 골목으로 내보냈어. 죄수는 떠났어.”
 
 “그럼 노인은?”
 
