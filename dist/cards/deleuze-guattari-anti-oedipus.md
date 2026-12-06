@@ -28,7 +28,7 @@ order: 9
 
 ## 인용문
 
-> […] capitalism for its part has no exterior limit, but only an interior limit that is **capital itself** […]
+> […] **capitalism for its part has no exterior limit, but only an interior limit that is capital itself** […]
 
 [이 대목 원문](https://files.libcom.org/files/Anti-Oedipus.pdf#page=253)
 
