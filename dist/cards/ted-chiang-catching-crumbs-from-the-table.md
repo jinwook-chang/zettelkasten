@@ -21,7 +21,7 @@ order: 21
 
 > Without DNT, humans could not fully grasp earlier developments nor effectively utilize the new tools needed to conduct research, while metahumans continued to improve DNT and rely on it even more. Journals for human audiences were reduced to vehicles of popularization, and poor ones at that, as even the most brilliant humans found themselves puzzled by translations of the latest findings.
 >
-> No one denies the many benefits of metahuman science, but one of its costs to human researchers was the realization that **they would probably never make an original contribution to science again.** Some left the field altogether, but those who stayed shifted their attentions away from original research and toward hermeneutics: interpreting the scientific work of metahumans.
+> No one denies the many benefits of metahuman science, **but one of its costs to human researchers was the realization that they would probably never make an original contribution to science again. Some left the field altogether**, but those who stayed shifted their attentions away from original research and toward hermeneutics: interpreting the scientific work of metahumans.
 >
 > Textual hermeneutics became popular first, since there were already terabytes of metahuman publications whose translations, although cryptic, were presumably not entirely inaccurate. Deciphering these texts bears little resemblance to the task performed by traditional palaeographers, but progress continues: recent experiments have validated the Humphries decipherment of decade-old publications on histocompatibility genetics.
 
