@@ -7,11 +7,11 @@ cover: "Principles of Economics · Utility and Value"
 image: "img/menger-principles-of-economics-studio.webp"
 coverEdition: "Principles of Economics · Mises Institute edition"
 coverEditionUrl: "https://mises.org/library/book/principles-economics"
-meta: "1871 · 제3장 1절 말미와 2절 첫 문단 · 독일어 초판 및 번역"
+meta: "1871 · 제3장 1절 말미와 2절 첫 문단 · 초판에서 옮김"
 url: "https://www.textgridrep.org/browse/4bmxd.0?lang=de#:~:text=Der%20Werth%20ist%20demnach%20nichts%20den%20G%C3%BCtern%20Anhaftendes"
 titleEn: "Principles of Economics · Utility and Value"
 authorEn: "Carl Menger"
-metaEn: "1871 · Ch. III §§1–2 · German first edition with archive translations"
+metaEn: "1871 · Ch. III §§1–2 · Translated from the first edition"
 order: 18
 ---
 
@@ -28,16 +28,6 @@ order: 18
 > So far we have examined the nature and ultimate causes of value, the elements common to all value. In actual life, however, the value of particular goods appears as something that varies widely and often changes even for the same good. An inquiry into the causes of these differences and into the measure of value is the subject of this section. The direction of the inquiry will become clear from the following consideration.
 
 [이 대목 원문](https://www.textgridrep.org/browse/4bmxd.0?lang=de#:~:text=Der%20Werth%20ist%20demnach%20nichts%20den%20G%C3%BCtern%20Anhaftendes)
-
-### 독일어 원문
-
-Der Güterwerth ist in der Beziehung der Güter zu unseren Bedürfnissen begründet, nicht in den Gütern selbst. Mit dem Wechsel dieses Verhältnisses muss auch der Werth entstehen oder vergehen. Für die Bewohner einer Oase, welchen eine Quelle zu Gebote steht, die ihren Bedarf an Wasser vollauf deckt, wird eine bestimmte Quantität davon an der Quelle selbst keinen Werth haben. Wenn jedoch die Quelle plötzlich durch ein Erdbeben ihren Wasserreichthum so weit einbüssen würde, dass für die Befriedigung der Bedürfnisse der Bewohner jener Oase nicht mehr vollständig vorgesorgt wäre, so zwar, dass die Befriedigung eines jeden concreten Bedürfnisses von der Verfügung über eine bestimmte Quantität abhängig würde, so würde eine solche auch sofort für jeden Bewohner Werth erlangen. Dieser Werth würde aber sogleich schwinden, sobald das alte Verhältniss wieder platzgreifen und die Quelle wieder ihren alten Wasserreichthum zurückerlangen würde. Ein Aehnliches würde stattfinden, wenn die Bewohnerzahl der Oase sich derart vermehren würde, dass das Wasser der Quelle nicht mehr zur Befriedigung aller Bedürfnisse ausreichen würde. Ein solcher Wechsel, herbeigeführt durch die vermehrte Zahl der Consumenten, könnte sogar mit einer gewissen Regelmässigkeit, und zwar zu solchen Zeiten stattfinden, wo die Oase von zahlreichen Karawanen besucht wäre.
-
-**Der Werth ist demnach nichts den Gütern Anhaftendes, keine Eigenschaft derselben, eben so wenig aber auch ein selbstständiges, für sich bestehendes Ding.** Derselbe ist ein Urtheil, welches die wirthschaftenden Menschen über die Bedeutung der in ihrer Verfügung befindlichen Güter für die Aufrechthaltung ihres Lebens und ihrer Wohlfahrt fällen, und demnach ausserhalb des Bewusstseins derselben nicht vorhanden. Es ist demnach auch durchaus irrig, wenn ein Gut, welches für die wirthschaftenden Subjecte Werth hat, ein „Werth“ genannt wird, oder aber die Volkswirthe gar von „Werthen“, gleichwie von selbstständigen realen Dingen sprechen, und der Werth solcherart objectivirt wird. Denn das, was objectiv besteht, sind doch immer nur die Dinge, beziehungsweise die Quantitäten derselben, und ihr Werth ist etwas von denselben wesentlich verschiedenes, ein Urtheil nämlich, welches sich die wirthschaftenden Individuen über die Bedeutung bilden, welche die Verfügung über dieselben für die Aufrechterhaltung ihres Lebens, beziehungsweise ihrer Wohlfahrt hat. Es hat aber die Objectivirung des seiner Natur nach durchaus subjectiven Güterwerthes gleichfalls sehr viel zur Verwirrung der Grundlagen unserer Wissenschaft beigetragen.
-
-§. 2. Ueber das ursprünglichste Mass des Güterwerthes.
-
-Wir haben bisher das Wesen und die letzten Ursachen des Werthes, somit die allem Werthe gemeinsamen Momente in den Kreis unserer Betrachtungen gezogen. Nun tritt uns aber im Leben der Werth der einzelnen Güter als eine sehr verschiedene, ja bei demselben Gute nicht selten wechselnde Grösse entgegen. Die Untersuchung über die Ursachen der Verschiedenheit des Güterwerthes und über das Mass desselben ist nun der Gegenstand, der uns in diesem Abschnitte beschäftigen wird. Der Gang unserer Untersuchung ergibt sich aber aus der nachfolgenden Betrachtung.
 
 ### 한국어 번역
 
