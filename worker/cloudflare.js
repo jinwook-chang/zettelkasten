@@ -5,6 +5,12 @@ import { createQuotation } from './github-quotations.js';
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (url.pathname === '/login' && request.method === 'GET') {
+      const session = await handleGithubAuth(request, env, new URL('/api/session', url));
+      const { loginUrl } = await session.json();
+      if (!loginUrl) return new Response('GitHub login is not configured.', { status: 503 });
+      return Response.redirect(loginUrl, 302);
+    }
     if (url.pathname === '/api/session' || url.pathname.startsWith('/auth/')) {
       return handleGithubAuth(request, env, url);
     }
