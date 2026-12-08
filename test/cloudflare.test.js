@@ -36,6 +36,9 @@ test('authorized owner can create, append and edit GitHub quotations; anonymous 
   });
 
   const req = (route, opts) => app.fetch(new Request(origin + route, opts), env);
+  const alias = await req('/login');
+  assert.equal(alias.status, 302);
+  assert.equal(alias.headers.get('Location'), origin + '/auth/github');
   const login = await req('/auth/github');
   const state = new URL(login.headers.get('Location')).searchParams.get('state');
   const flowCookie = login.headers.get('Set-Cookie').split(';')[0];
