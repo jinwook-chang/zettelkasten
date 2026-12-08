@@ -90,22 +90,34 @@ export async function handleGithubAuth(request, env, url) {
     return new Response('Login expired. Start again from the archive.', { status: 400, headers: { 'Cache-Control': 'no-store' } });
   }
 
+  let step = 'token connection';
   try {
     const tokenResponse = await fetch('https://github.com/login/oauth/access_token', {
-      method: 'POST', headers: { Accept: 'application/json' }, redirect: 'error', signal: AbortSignal.timeout(6000),
+      method: 'POST', headers: { Accept: 'application/json', 'Content-Type': 'application/x-www-form-urlencoded', 'User-Agent': 'Zettelkasten' }, redirect: 'error', signal: AbortSignal.timeout(10000),
       body: new URLSearchParams({
         client_id: env.GITHUB_OAUTH_CLIENT_ID, client_secret: env.GITHUB_OAUTH_CLIENT_SECRET,
         code, code_verifier: flow.verifier, redirect_uri: callback
       })
     });
-    const { access_token: accessToken } = await tokenResponse.json();
-    if (!tokenResponse.ok || !accessToken) throw new Error('Token exchange refused');
+    step = 'token response';
+    const raw = await tokenResponse.text();
+    const result = raw.trim().startsWith('{') ? JSON.parse(raw) : Object.fromEntries(new URLSearchParams(raw));
+    const accessToken = result.access_token;
+    if (!tokenResponse.ok || !accessToken) {
+      const known = ['incorrect_client_credentials', 'redirect_uri_mismatch', 'bad_verification_code', 'unverified_user_email'];
+      if (known.includes(result.error)) step = result.error;
+      throw new Error('Token exchange refused');
+    }
 
+    step = 'identity request';
     const profile = await fetch('https://api.github.com/user', {
       headers: { Authorization: 'Bearer ' + accessToken, Accept: 'application/vnd.github+json', 'User-Agent': 'Zettelkasten' },
       redirect: 'error', signal: AbortSignal.timeout(6000)
     });
-    if (!profile.ok) throw new Error('Identity unavailable');
+    if (!profile.ok) {
+      step = 'identity response ' + profile.status;
+      throw new Error('Identity unavailable');
+    }
 
     if (String((await profile.json()).id) !== ownerId) {
       return new Response('Only the archive owner can edit.', { status: 403, headers: {
@@ -113,10 +125,11 @@ export async function handleGithubAuth(request, env, url) {
       } });
     }
 
+    step = 'session creation';
     const token = await sign({ sub: ownerId }, cfg, 'zettelkasten-editor', '4h');
     return redirect('/', [setCookie(flowName, '', 0), setCookie(sessionName, token, 14400)]);
   } catch {
-    return new Response('GitHub login failed. Start again from the archive.', { status: 502, headers: {
+    return new Response('GitHub login failed (' + step + '). Start again from the archive.', { status: 502, headers: {
       'Cache-Control': 'no-store', 'Set-Cookie': setCookie(flowName, '', 0)
     } });
   }
