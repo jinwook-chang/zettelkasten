@@ -63,8 +63,10 @@ button { cursor: pointer; }
   padding: 6px 12px; font: 700 .75rem/1.25 var(--ui); text-transform: uppercase;
 }
 .primary:hover { background: var(--canvas); color: var(--ink); }
-#add { background: var(--yellow); color: var(--ink); box-shadow: inset 1px 1px var(--canvas), inset -1px -1px var(--ink); }
-#add:hover { background: var(--canvas); }
+#add[hidden], #sign-in[hidden] { display: none; }
+#sign-in { text-decoration: none; }
+#add, #sign-in { background: var(--yellow); color: var(--ink); box-shadow: inset 1px 1px var(--canvas), inset -1px -1px var(--ink); }
+#add:hover, #sign-in:hover { background: var(--canvas); }
 
 .index-label {
   min-height: 42px; padding: 6px 10px; border: 1px solid var(--ink); background: var(--sky);
@@ -181,7 +183,7 @@ mark { background: var(--yellow); color: inherit; box-decoration-break: clone; -
   .index-label { width: fit-content; }
   .search { grid-column: 1 / -1; margin: 0; }
   .search input { flex: 1; width: 0; }
-  #add { grid-column: 2; grid-row: 1; }
+  #add, #sign-in { grid-column: 2; grid-row: 1; }
   #filters { display: grid; grid-column: 1 / -1; grid-template-columns: repeat(5, minmax(0, 1fr)); }
   .filter { min-height: 44px; padding: 4px; text-align: center; }
 }
@@ -195,7 +197,7 @@ mark { background: var(--yellow); color: inherit; box-decoration-break: clone; -
   .index-label h2 { font-size: 1rem; }
   .count { font-size: .68rem; }
   .filter { font-size: .65rem; }
-  #add { min-height: 44px; padding-inline: 6px; font-size: .685rem; }
+  #add, #sign-in { min-height: 44px; padding-inline: 6px; font-size: .685rem; }
   dialog { padding-inline: 12px; }
   .modal-top { margin-inline: -12px; }
 }

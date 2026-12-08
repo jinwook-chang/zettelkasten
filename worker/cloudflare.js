@@ -25,7 +25,11 @@ export default {
     const headers = new Headers(request.headers);
     headers.delete('oai-authenticated-user-id');
     headers.delete('oai-authenticated-user-email');
-    if (url.searchParams.has('card') && await githubEditor(request, env)) {
+    const canEdit = await githubEditor(request, env);
+    if ((request.method === 'PUT' || request.method === 'DELETE') && !canEdit) {
+      return Response.json({ error: 'Only the signed-in archive owner can edit.' }, { status: 403 });
+    }
+    if (url.searchParams.has('card') && canEdit) {
       headers.set('oai-authenticated-user-id', 'github-owner');
       headers.set('oai-authenticated-user-email', 'owner@internal.invalid');
       return site.fetch(new Request(request, { headers }), { ...env, HIGHLIGHT_EDITOR_EMAIL: 'owner@internal.invalid' });

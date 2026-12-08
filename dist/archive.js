@@ -68,6 +68,8 @@ try {
 }
 
 const editorLogin = document.querySelector('#editor-login');
+const addQuotation = document.querySelector('#add');
+const signIn = document.querySelector('#sign-in');
 let sessionPromise;
 function loadEditorSession() {
   sessionPromise ??= fetch('/api/session', { cache: 'no-store' })
@@ -75,13 +77,21 @@ function loadEditorSession() {
     .catch(() => ({}));
   return sessionPromise;
 }
-loadEditorSession().then(session => {
-  if (!session.canEdit && session.loginUrl) {
-    editorLogin.href = session.loginUrl;
-    editorLogin.hidden = false;
+async function updateEditorControls() {
+  const session = await loadEditorSession();
+  const canEdit = session.canEdit === true;
+  addQuotation.hidden = !canEdit;
+  signIn.hidden = canEdit || !session.loginUrl;
+  editorLogin.href = '/login';
+  editorLogin.hidden = signIn.hidden;
+}
+void updateEditorControls();
+window.addEventListener('pageshow', event => {
+  if (event.persisted) {
+    sessionPromise = undefined;
+    void updateEditorControls();
   }
 });
-window.addEventListener('pageshow', event => { if (event.persisted) sessionPromise = undefined; });
 
 let active = 'all';
 let currentReading = null;
@@ -104,7 +114,7 @@ const existingSource = form.elements.existing;
 const notice = document.createElement('p');
 notice.setAttribute('role', 'status');
 notice.className = 'form-note';
-document.querySelector('#add').after(notice);
+addQuotation.after(notice);
 for (const item of [...initial].reverse()) {
   existingSource.add(new Option((item.author ? item.author + ' · ' : '') + item.source, item.markdown.slice(6, -3)));
 }
@@ -679,11 +689,13 @@ for (const dialog of [detail, editor]) {
   dialog.querySelector('.close').addEventListener('click', () => dialog.close());
 }
 
-document.querySelector('#add').addEventListener('click', async () => {
+addQuotation.addEventListener('click', async () => {
   try {
+    sessionPromise = undefined;
     const session = await loadEditorSession();
-    if (session.canEdit) openEditor();
-    else if (session.loginUrl) window.location.assign(session.loginUrl);
+    void updateEditorControls();
+    if (session.canEdit === true) openEditor();
+    else if (session.loginUrl) window.location.assign('/login');
     else notice.textContent = 'GitHub sign-in is not configured.';
   } catch {
     notice.textContent = 'Could not check GitHub sign-in.';

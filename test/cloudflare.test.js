@@ -45,7 +45,9 @@ test('authorized owner can create, append and edit GitHub quotations; anonymous 
   const callback = value => req('/auth/github/callback?code=fixture&state=' + value, { headers: { cookie: flowCookie } });
   assert.equal((await callback('wrong')).status, 400);
   account = 1;
-  assert.equal((await callback(state)).status, 403);
+  const denied = await callback(state);
+  assert.equal(denied.status, 403);
+  assert.ok(!denied.headers.getSetCookie().some(value => value.startsWith('__Host-zk_session=')));
   account = 173550725;
   const success = await callback(state);
   assert.equal(success.status, 303);
@@ -54,6 +56,12 @@ test('authorized owner can create, append and edit GitHub quotations; anonymous 
     origin: from, 'content-type': 'application/json', cookie
   }, body: JSON.stringify(data) });
 
+  const page = await (await req('/')).text();
+  assert.match(page, /id="sign-in" href="\/login" hidden/);
+  assert.match(page, /id="add"[^>]*\bhidden\b/);
+  assert.equal((await write(path, { part: 'english-0' }, 'DELETE', '')).status, 403);
+  assert.equal((await write(path, { part: 'english-0', phrase: 'Some left the field altogether' }, 'PUT', '')).status, 403);
+  assert.equal(writes, 0);
   const cover = await req('/img/ted-chiang-stories-of-your-life-cover.svg');
   assert.equal(cover.headers.get('content-type').split(';')[0], 'image/svg+xml');
   assert.equal((await (await req('/api/session')).json()).canEdit, false);
