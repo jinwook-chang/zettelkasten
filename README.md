@@ -8,7 +8,7 @@ npm run build
 npm run lint
 ```
 
-빌드가 갱신한 `dist/generated-cards.js`도 함께 커밋합니다. Sites의 배포 폴더는 `dist/`입니다. 브라우저에서 추가한 문장은 해당 브라우저에 저장됩니다.
+빌드가 갱신한 `dist/generated-cards.js`도 함께 커밋합니다. Sites의 배포 폴더는 `dist/`입니다. 이전 버전에서 브라우저에 저장한 카드는 같은 브라우저에서 계속 보이지만 자동 게시되지 않습니다.
 
 English is the default reading language. Display only English and Korean text; other-language editions belong in source links, not in extra reading sections. Korean translations are kept alongside the source excerpts in the card Markdown. The archive displays English or Korean passages. When a source is in another language, its original-language edition remains accessible through the source link.
 
@@ -24,9 +24,10 @@ GitHub `main`의 앱 코드와 `dist/cards/*.md`가 편집 원본입니다. `npm
 
 GitHub Actions는 푸시와 PR에서 빌드·테스트·Worker 패키징을 검사합니다. 이 워크플로 자체는 배포하지 않습니다. 운영 전환 전에는 기존 ChatGPT Sites 배포와 도메인을 유지합니다.
 
-### 별도 Cloudflare Worker 검증
+### Cloudflare Worker 편집
 
-1. Cloudflare Workers Builds에 이 저장소를 연결하고 빌드 명령을 `npm ci && npm run build && npm test`, 배포 명령을 `npx wrangler deploy`로 설정합니다. 테스트 브랜치를 먼저 연결하고 배포 명령은 `npx wrangler deploy --env staging`으로 설정한 다음 임시 주소에서 읽기·이미지를 확인합니다. `wrangler.jsonc`의 이름은 Cloudflare Worker 이름과 동일해야 합니다.
-2. 편집에는 Cloudflare Access로 보호한 별도 호스트를 사용합니다. 소유자만 허용하고 Worker에 `ACCESS_ISSUER`(팀 URL), `ACCESS_AUDIENCE`(애플리케이션 AUD), `HIGHLIGHT_EDITOR_EMAIL`(비공개 환경 값)을 설정합니다. 앱은 Access JWT 서명·발급자·대상과 소유자 이메일을 확인합니다. 공개 읽기 호스트에서는 편집이 활성화되지 않아야 합니다.
-3. 저장·삭제는 스테이징이 사용하는 GitHub `highlight-staging` 브랜치를 따로 만들어 검증합니다. `HIGHLIGHTS_GITHUB_BRANCH`를 지정하지 않은 운영 환경만 `main`에 씁니다. **읽기 전용 스테이징에는 GitHub 쓰기 토큰을 넣지 않습니다.** 운영용 쓰기 토큰은 소유자 인증 검증이 끝난 뒤 비공개 Worker Secret으로만 설정합니다. 현재 버전에서는 하이라이트 원본을 GitHub에서 읽고 쓰므로 이전 R2 데이터는 필수 이관 대상이 아닙니다.
-4. 테스트 배포의 영어·한국어 카드와 표지, 소유자 로그인, 편집·삭제, 비로그인 편집 차단을 확인한 후에만 빌드 브랜치를 `main`으로 전환하고 운영 도메인을 연결합니다. 이전 ChatGPT Sites 배포는 롤백 경로로 남깁니다.
+- GitHub OAuth App은 로그인한 계정의 숫자 ID만 확인합니다. 저장소 쓰기 권한은 로그인 토큰에 요청하지 않습니다.
+- Worker 런타임에 `GITHUB_AUTH_ORIGIN`과 `GITHUB_OAUTH_CLIENT_ID`를 설정합니다. OAuth callback은 편집 호스트의 `/auth/github/callback`입니다. 공개 도메인에서 편집 링크를 누르면 해당 편집 호스트로 이동합니다.
+- `GITHUB_OAUTH_CLIENT_SECRET`, 충분히 긴 무작위 `SESSION_SECRET`, 저장소 하나로 제한한 Contents 읽기/쓰기 `GITHUB_HIGHLIGHTS_TOKEN`은 Worker Secret에만 저장합니다.
+- `+ Add a quotation`으로 새 카드를 만들거나 기존 책·출처에 인용문을 추가하면 해당 Markdown을 GitHub에 커밋합니다. 새 인용은 배포 빌드가 끝나면 공개 사이트에 표시됩니다.
+- 운영 전환 전에 읽기·표지, 소유자 로그인, 하이라이트 저장·삭제, 신규 인용 추가, 비로그인 상태의 편집 차단을 확인합니다. 스테이징의 쓰기 브랜치는 `highlight-staging`으로 분리하고 운영만 `main`을 씁니다.
