@@ -1,4 +1,5 @@
 ---
+registeredOn: "2026-12-04"
 kind: "book"
 author: "피터 틸"
 source: "The Education of a Libertarian"

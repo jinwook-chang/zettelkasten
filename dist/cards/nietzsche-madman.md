@@ -1,4 +1,6 @@
 ---
+resetHighlights: {"english-0":"God is dead!","full-0":"신은 죽었다!"}
+registeredOn: "2026-11-26"
 kind: "book"
 author: "프리드리히 니체"
 source: "즐거운 과학 · 〈광인〉"

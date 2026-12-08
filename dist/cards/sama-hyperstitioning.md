@@ -1,4 +1,6 @@
 ---
+resetHighlights: {"english-0":"hyperstitioning"}
+registeredOn: "2026-12-05"
 kind: "social"
 author: "샘 올트먼"
 source: "X · @sama"

@@ -1,4 +1,6 @@
 ---
+resetHighlights: {"english-0":"made the sight of her part of his plea","korean-0":"그녀의 모습을 보여 주는 것으로 호소를 마무리했다."}
+registeredOn: "2026-12-05"
 kind: "book"
 author: "아테나이오스"
 source: "프리네의 재판"

@@ -1,4 +1,5 @@
 ---
+registeredOn: "2026-11-08"
 kind: "book"
 author: "움베르트 에코"
 source: "On Some Functions of Literature"

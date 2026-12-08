@@ -1,4 +1,6 @@
 ---
+resetHighlights: {"english-0":"accelerate the process","korean-0":"과정을 가속하는"}
+registeredOn: "2026-12-04"
 kind: "book"
 author: "질 들뢰즈 · 펠릭스 가타리"
 source: "안티 오이디푸스"

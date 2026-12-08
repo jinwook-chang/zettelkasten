@@ -1,4 +1,5 @@
 ---
+registeredOn: "2026-10-25"
 kind: "screen"
 author: ""
 source: "Serial Experiments Lain"

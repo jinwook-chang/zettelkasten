@@ -1,105 +1,64 @@
-import { syncGithubHighlight } from './github-highlights.js';
+import { getPublicHighlights, syncGithubHighlight } from './github-highlights.js';
 
 function highlightResponse(body, status = 200) {
   return Response.json(body, { status, headers: { 'Cache-Control': 'private, no-store' } });
 }
 
-async function readHighlights(bucket, prefix, pattern) {
-  const entries = [];
-  let cursor;
-
-  do {
-    const page = await bucket.list({ prefix, cursor });
-
-    const objects = await Promise.all(page.objects.map(async ({ key }) => {
-      const part = key.slice(prefix.length);
-
-      if (pattern && !pattern.test(part)) return null;
-
-      const object = await bucket.get(key);
-
-      return object ? [part, await object.text()] : null;
-    }));
-
-    for (const object of objects) {
-      if (object) entries.push(object);
-    }
-
-    cursor = page.truncated ? page.cursor : undefined;
-  } while (cursor);
-
-  return entries;
+function canEditHighlights(request, env) {
+  const user = request.headers.get('oai-authenticated-user-id');
+  const email = request.headers.get('oai-authenticated-user-email')?.toLowerCase();
+  return Boolean(user && env.HIGHLIGHT_EDITOR_EMAIL && email === env.HIGHLIGHT_EDITOR_EMAIL.toLowerCase());
 }
 
 async function handleHighlights(request, env, url) {
-  const user = request.headers.get('oai-authenticated-user-id');
   const card = url.searchParams.get('card');
-
-  if (!user) return highlightResponse({ error: 'Sign-in required' }, 401);
-
-  if (!env.BUCKET) return highlightResponse({ error: 'Highlight storage is unavailable' }, 503);
-
-  const userPrefix = 'highlights/v1/' + encodeURIComponent(user) + '/';
+  const branch = env.HIGHLIGHTS_GITHUB_BRANCH || 'main';
 
   if (request.method === 'GET' && card === null) {
-    const entries = await readHighlights(env.BUCKET, userPrefix, /^[a-z0-9-]{1,80}\/(?:english|korean|full)-[01]$/);
-    const cards = new Map();
-
-    for (const [key, phrase] of entries) {
-      const [id, part] = key.split('/');
-      const saved = cards.get(id) ?? {};
-      saved[part] = phrase;
-      cards.set(id, saved);
-    }
-
-    return highlightResponse(Object.fromEntries(cards));
+    const cards = [...assets.keys()].flatMap(path => {
+      const match = path.match(/^\/cards\/([a-z0-9-]+)\.md$/);
+      return match ? [match[1]] : [];
+    });
+    const entries = await Promise.all(cards.map(async id => [id, await getPublicHighlights(id, branch)]));
+    return highlightResponse(Object.fromEntries(entries));
   }
 
-  if (!card || !/^[a-z0-9-]{1,80}$/.test(card)) return highlightResponse({ error: 'Invalid card' }, 400);
-
-  const prefix = userPrefix + card + '/';
+  if (!card || !/^[a-z0-9-]{1,80}$/.test(card) || !assets.has('/cards/' + card + '.md')) {
+    return highlightResponse({ error: 'Invalid card' }, 400);
+  }
 
   if (request.method === 'GET') {
-    return highlightResponse(Object.fromEntries(await readHighlights(env.BUCKET, prefix)));
+    return highlightResponse({
+      highlights: await getPublicHighlights(card, branch),
+      canEdit: Boolean(env.GITHUB_HIGHLIGHTS_TOKEN) && canEditHighlights(request, env)
+    });
   }
 
   if (request.method !== 'PUT' && request.method !== 'DELETE') {
     return highlightResponse({ error: 'Method not allowed' }, 405);
   }
 
+  if (!canEditHighlights(request, env)) return highlightResponse({ error: 'Editor sign-in required' }, 403);
+  if (!env.GITHUB_HIGHLIGHTS_TOKEN) return highlightResponse({ error: 'GitHub publishing is unavailable' }, 503);
   if (request.headers.get('origin') !== url.origin) return highlightResponse({ error: 'Invalid origin' }, 403);
-
   if (!request.headers.get('content-type')?.startsWith('application/json')) {
     return highlightResponse({ error: 'Expected JSON' }, 415);
   }
 
   const input = await request.json().catch(() => null);
-
-  if (!input || !(/^(english|original|korean|full)-[0-9]{1,2}$/).test(input.part)) {
+  if (!input || !/^(english|korean|full)-[0-9]{1,2}$/.test(input.part)) {
     return highlightResponse({ error: 'Invalid passage' }, 400);
   }
 
-  const key = prefix + input.part;
   const reset = request.method === 'DELETE';
   const phrase = reset ? '' : input.phrase;
-
-  if (Object(phrase) === phrase || String(phrase) !== phrase || phrase.length > 3000) {
+  if (typeof phrase !== 'string' || phrase.length > 3000) {
     return highlightResponse({ error: 'Invalid highlight' }, 400);
   }
 
-  if (env.GITHUB_HIGHLIGHTS_TOKEN) {
-    const result = await syncGithubHighlight(env.GITHUB_HIGHLIGHTS_TOKEN, card, input.part, phrase, reset);
-
-    if (result.error) return highlightResponse({ error: result.error }, result.status);
-  }
-
-  if (reset) {
-    await env.BUCKET.delete(key);
-  } else {
-    await env.BUCKET.put(key, phrase);
-  }
-
-  return highlightResponse({ saved: true, githubSynced: Boolean(env.GITHUB_HIGHLIGHTS_TOKEN) });
+  const result = await syncGithubHighlight(env.GITHUB_HIGHLIGHTS_TOKEN, card, input.part, phrase, reset, branch);
+  if (result.error) return highlightResponse({ error: result.error }, result.status);
+  return highlightResponse({ phrase: result.phrase });
 }
 
 export default {

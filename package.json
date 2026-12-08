@@ -3,11 +3,16 @@
   "private": true,
   "scripts": {
     "lint": "oxlint dist/archive.js scripts/build-cards.mjs scripts/build-worker.mjs worker/",
-    "build": "node scripts/build-cards.mjs && node scripts/build-worker.mjs"
+    "build": "node scripts/build-cards.mjs && node scripts/build-worker.mjs",
+    "test": "node --test"
   },
   "devDependencies": {
     "@oxlint/plugins": "1.96.0",
-    "oxlint": "1.96.0"
+    "oxlint": "1.96.0",
+    "wrangler": "4.171.1"
   },
-  "type": "module"
+  "type": "module",
+  "dependencies": {
+    "jose": "6.3.0"
+  }
 }

@@ -1,4 +1,5 @@
 ---
+registeredOn: "2026-12-05"
 kind: "book"
 author: "프리드리히 하이에크"
 source: "감각적 질서 · 설명의 한계"

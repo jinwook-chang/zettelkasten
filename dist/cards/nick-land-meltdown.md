@@ -1,4 +1,5 @@
 ---
+registeredOn: "2026-12-02"
 kind: "book"
 author: "닉 랜드"
 source: "Meltdown"

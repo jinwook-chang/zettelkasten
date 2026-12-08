@@ -1,4 +1,6 @@
 ---
+resetHighlights: {"english-0":"Look, here is the tarantula’s cave!","full-0":"보라, 여기가 타란툴라의 굴이다!"}
+registeredOn: "2026-11-02"
 kind: "book"
 author: "프리드리히 니체"
 source: "차라투스트라는 이렇게 말했다 · 〈타란툴라에 대하여〉"
