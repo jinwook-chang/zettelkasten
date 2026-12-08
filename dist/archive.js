@@ -31,7 +31,7 @@ const labels = {
   work: 'Work or source',
   sourceUrl: 'Source URL',
   sourceImage: 'Source image',
-  storageNote: 'New quotations are stored in this browser.',
+  storageNote: 'Saved to GitHub and published after the next build.',
   sources: count => count + (count === 1 ? ' source' : ' sources'),
   passages: count => count + ' passages',
   empty: 'No matching quotations.',
@@ -67,6 +67,22 @@ try {
   localEntries = [];
 }
 
+const editorLogin = document.querySelector('#editor-login');
+let sessionPromise;
+function loadEditorSession() {
+  sessionPromise ??= fetch('/api/session', { cache: 'no-store' })
+    .then(response => response.ok ? response.json() : {})
+    .catch(() => ({}));
+  return sessionPromise;
+}
+loadEditorSession().then(session => {
+  if (!session.canEdit && session.loginUrl) {
+    editorLogin.href = session.loginUrl;
+    editorLogin.hidden = false;
+  }
+});
+window.addEventListener('pageshow', event => { if (event.persisted) sessionPromise = undefined; });
+
 let active = 'all';
 let currentReading = null;
 let selectedText = null;
@@ -84,6 +100,21 @@ const editor = document.querySelector('#editor');
 const form = document.querySelector('#entry-form');
 const error = document.querySelector('#form-error');
 const kindInput = form.elements.kind;
+const existingSource = form.elements.existing;
+const notice = document.createElement('p');
+notice.setAttribute('role', 'status');
+notice.className = 'form-note';
+document.querySelector('#add').after(notice);
+for (const item of [...initial].reverse()) {
+  existingSource.add(new Option((item.author ? item.author + ' · ' : '') + item.source, item.markdown.slice(6, -3)));
+}
+function refreshSourceFields() {
+  for (const name of ['author', 'kind', 'source', 'image']) {
+    form.elements[name].disabled = Boolean(existingSource.value);
+  }
+}
+existingSource.addEventListener('change', refreshSourceFields);
+
 const editHighlight = document.querySelector('#edit-highlight');
 const highlightForm = document.querySelector('#highlight-form');
 const highlightPart = highlightForm.elements.part;
@@ -648,7 +679,16 @@ for (const dialog of [detail, editor]) {
   dialog.querySelector('.close').addEventListener('click', () => dialog.close());
 }
 
-document.querySelector('#add').addEventListener('click', () => openEditor());
+document.querySelector('#add').addEventListener('click', async () => {
+  try {
+    const session = await loadEditorSession();
+    if (session.canEdit) openEditor();
+    else if (session.loginUrl) window.location.assign(session.loginUrl);
+    else notice.textContent = 'GitHub sign-in is not configured.';
+  } catch {
+    notice.textContent = 'Could not check GitHub sign-in.';
+  }
+});
 
 document.querySelector('#top-link').addEventListener('click', event => {
   event.preventDefault();
@@ -657,6 +697,7 @@ document.querySelector('#top-link').addEventListener('click', event => {
 
 function openEditor() {
   form.reset();
+  refreshSourceFields();
   error.textContent = '';
 
   editor.showModal();
@@ -691,7 +732,7 @@ form.addEventListener('submit', async event => {
   const source = form.elements.source.value.trim();
   const url = form.elements.url.value.trim();
 
-  if (!quote || !source) {
+  if (!quote || (!source && !existingSource.value)) {
     error.textContent = message('missingQuote');
 
     return;
@@ -706,24 +747,24 @@ form.addEventListener('submit', async event => {
   submit.disabled = true;
 
   try {
-    const image = await readImage(form.elements.image.files[0]);
-
-    const entry = {
-      source, url, image, kind: kindInput.value,
-      registeredOn: currentRegistrationDay(),
-      author: form.elements.author.value.trim(), quotes: [{ text: quote }]
-    };
-
-    const updated = [...localEntries, entry];
-    localStorage.setItem(key, JSON.stringify(updated));
-    localEntries = updated;
+    const image = existingSource.value ? '' : await readImage(form.elements.image.files[0]);
+    const response = await fetch('/api/quotations', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        source, url, image, kind: kindInput.value, existing: existingSource.value,
+        author: form.elements.author.value.trim(), quote, translation: form.elements.translation.value.trim()
+      })
+    });
+    const result = await response.json();
+    if (!response.ok || !result.saved) {
+      error.textContent = result.error || message('entryFailed');
+      return;
+    }
     editor.close();
-
-    render();
-  } catch (failure) {
-    error.textContent = failure.name === 'QuotaExceededError'
-      ? message('storageFull')
-      : message('entryFailed');
+    notice.textContent = 'Saved to GitHub. It will appear when the new build is live.';
+  } catch {
+    error.textContent = 'The save could not be confirmed. Retrying the same quotation will not duplicate it.';
   } finally {
     submit.disabled = false;
   }

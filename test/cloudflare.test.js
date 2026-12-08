@@ -1,67 +1,78 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
-import { exportJWK, generateKeyPair, SignJWT } from 'jose';
 import app from '../worker/cloudflare.js';
 
-test('preview assets and authenticated highlight lifecycle with an isolated GitHub fixture', async t => {
+test('authorized owner can create, append and edit GitHub quotations; anonymous visitors cannot', async t => {
   const origin = 'https://archive.example';
-  const iss = 'https://preview-demo.cloudflareaccess.com';
-  const aud = 'test-audience';
-  const email = 'editor@example.org';
   const card = 'ted-chiang-catching-crumbs-from-the-table';
   const path = '/api/highlights?card=' + card;
-  const env = { ACCESS_AUDIENCE: aud, ACCESS_ISSUER: iss, HIGHLIGHT_EDITOR_EMAIL: email,
-    GITHUB_HIGHLIGHTS_TOKEN: 'fixture-only', HIGHLIGHTS_GITHUB_BRANCH: 'highlight-staging' };
-
-  const { publicKey, privateKey } = await generateKeyPair('RS256');
-  const jwk = { ...await exportJWK(publicKey), kid: 'fixture', alg: 'RS256', use: 'sig' };
-  async function sign(mail, audience = aud) {
-    return new SignJWT({ email: mail }).setProtectedHeader({ alg: 'RS256', kid: 'fixture' })
-      .setIssuer(iss).setAudience(audience).setSubject('owner-id').setExpirationTime('5m').sign(privateKey);
-  }
-
-  let markdown = await readFile(new URL('../dist/cards/' + card + '.md', import.meta.url), 'utf8');
-  let writes = 0;
+  const env = { GITHUB_OAUTH_CLIENT_ID: 'fixture', GITHUB_OAUTH_CLIENT_SECRET: 'fixture-secret',
+    GITHUB_AUTH_ORIGIN: origin, SESSION_SECRET: 'x'.repeat(48), GITHUB_HIGHLIGHTS_TOKEN: 'test-writer',
+    HIGHLIGHTS_GITHUB_BRANCH: 'highlight-staging' };
+  const files = new Map([[card, await readFile(new URL('../dist/cards/' + card + '.md', import.meta.url), 'utf8')]]);
+  let account = 173550725, writes = 0;
   t.mock.method(globalThis, 'fetch', async (url, options) => {
     const target = new URL(url);
-    if (target.origin === iss) return Response.json({ keys: [jwk] });
-    if (target.hostname === 'raw.githubusercontent.com') {
-      assert.match(target.pathname, /\/highlight-staging\/dist\/cards\//);
-      return new Response(markdown);
+    if (target.hostname === 'github.com') {
+      assert.ok(options.body.get('code_verifier'));
+      return Response.json({ access_token: 'fixture' });
     }
+    if (target.pathname === '/user') return Response.json({ id: account });
+    const slug = target.pathname.split('/').at(-1).slice(0, -3);
+    const content = files.get(slug);
+    if (target.hostname === 'raw.githubusercontent.com') return content ? new Response(content) : new Response(null, { status: 404 });
     assert.equal(target.hostname, 'api.github.com');
     if (options?.method === 'PUT') {
       const fields = JSON.parse(options.body);
       assert.equal(fields.branch, 'highlight-staging');
-      markdown = Buffer.from(fields.content, 'base64').toString('utf8');
+      assert.equal(Boolean(fields.sha), Boolean(content));
+      files.set(slug, Buffer.from(fields.content, 'base64').toString('utf8'));
       writes++;
       return Response.json({});
     }
     assert.equal(target.searchParams.get('ref'), 'highlight-staging');
-    return Response.json({ sha: 'test', content: Buffer.from(markdown).toString('base64') });
+    return content ? Response.json({ sha: 'test', content: Buffer.from(content).toString('base64') }) : new Response(null, { status: 404 });
   });
 
-  const send = (route, options) => app.fetch(new Request(origin + route, options), env);
-  const home = await send('/');
-  assert.equal(home.status, 200);
-  const html = await home.text();
-  const asset = html.match(/src="(archive\.[^"]+\.js)"/)?.[1];
-  if (asset) assert.equal((await send('/' + asset)).status, 200);
-  const cover = await send('/img/ted-chiang-stories-of-your-life-cover.svg');
+  const req = (route, opts) => app.fetch(new Request(origin + route, opts), env);
+  const alias = await req('/login');
+  assert.equal(alias.status, 302);
+  assert.equal(alias.headers.get('Location'), origin + '/auth/github');
+  const login = await req('/auth/github');
+  const state = new URL(login.headers.get('Location')).searchParams.get('state');
+  const flowCookie = login.headers.get('Set-Cookie').split(';')[0];
+  const callback = value => req('/auth/github/callback?code=fixture&state=' + value, { headers: { cookie: flowCookie } });
+  assert.equal((await callback('wrong')).status, 400);
+  account = 1;
+  assert.equal((await callback(state)).status, 403);
+  account = 173550725;
+  const success = await callback(state);
+  assert.equal(success.status, 303);
+  const session = success.headers.getSetCookie().find(x => x.startsWith('__Host-zk_session=')).split(';')[0];
+  const write = (route, data, method = 'POST', cookie = session, from = origin) => req(route, { method, headers: {
+    origin: from, 'content-type': 'application/json', cookie
+  }, body: JSON.stringify(data) });
+
+  const cover = await req('/img/ted-chiang-stories-of-your-life-cover.svg');
   assert.equal(cover.headers.get('content-type').split(';')[0], 'image/svg+xml');
-  assert.equal((await (await send(path)).json()).canEdit, false);
-  const write = (method, auth) => send(path, { method, headers: {
-    origin, 'content-type': 'application/json', ...auth
-  }, body: JSON.stringify({ part: 'english-0', phrase: 'Some left the field altogether' }) });
-  assert.equal((await write('PUT', {})).status, 403);
-  assert.equal((await write('PUT', { 'cf-access-jwt-assertion': await sign('another@example.org') })).status, 403);
-  assert.equal((await write('PUT', { 'cf-access-jwt-assertion': await sign(email, 'other-audience') })).status, 403);
-  const auth = { 'cf-access-jwt-assertion': await sign(email) };
-  assert.equal((await (await send(path, { headers: auth })).json()).canEdit, true);
-  assert.equal((await write('PUT', auth)).status, 200);
-  assert.match(markdown, /\*\*Some left the field altogether\*\*/);
-  assert.equal((await write('DELETE', auth)).status, 200);
-  assert.match(markdown, /\*\*they would probably never make an original contribution to science again\.\*\*/);
-  assert.equal(writes, 2);
+  assert.equal((await (await req('/api/session')).json()).canEdit, false);
+  assert.equal((await (await req('/api/session', { headers: { cookie: session } })).json()).canEdit, true);
+  const newCard = { source: 'Test source', author: 'Example', kind: 'book', quote: 'Test quotation', translation: '테스트 인용' };
+  assert.equal((await write('/api/quotations', newCard, 'POST', '')).status, 403);
+  assert.equal((await write('/api/quotations', newCard, 'POST', session, 'https://different.example')).status, 403);
+  const created = await write('/api/quotations', newCard);
+  assert.equal(created.status, 201);
+  const entry = await created.json();
+  assert.match(files.get(entry.slug), /## 인용문\n\n> Test quotation/);
+  assert.equal((await write('/api/quotations', newCard)).status, 200);
+  assert.equal(writes, 1);
+  const repeat = { existing: card, quote: 'Additional quotation' };
+  assert.equal((await write('/api/quotations', repeat)).status, 201);
+  assert.match(files.get(card), /## 인용문\n\n> Additional quotation/);
+  assert.equal((await write(path, { part: 'english-0', phrase: 'Some left the field altogether' }, 'PUT')).status, 200);
+  assert.match(files.get(card), /\*\*Some left the field altogether\*\*/);
+  assert.equal((await write(path, { part: 'english-0' }, 'DELETE')).status, 200);
+  assert.match(files.get(card), /\*\*they would probably never make an original contribution to science again\.\*\*/);
+  assert.equal(writes, 4);
 });
