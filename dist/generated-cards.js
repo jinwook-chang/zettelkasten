@@ -1,6 +1,10 @@
 // Generated from dist/cards/*.md by npm run build.
 export const initial = [
   {
+    "resetHighlights": {
+      "english-0": "hyperstitioning"
+    },
+    "registeredOn": "2026-12-05",
     "kind": "social",
     "author": "샘 올트먼",
     "source": "X · @sama",
@@ -31,6 +35,7 @@ export const initial = [
     ]
   },
   {
+    "registeredOn": "2026-12-02",
     "kind": "book",
     "author": "닉 랜드",
     "source": "Meltdown",
@@ -69,6 +74,7 @@ export const initial = [
     ]
   },
   {
+    "registeredOn": "2026-11-08",
     "kind": "book",
     "author": "움베르트 에코",
     "source": "On Some Functions of Literature",
@@ -96,6 +102,7 @@ export const initial = [
     ]
   },
   {
+    "registeredOn": "2026-10-25",
     "kind": "screen",
     "author": "",
     "source": "Serial Experiments Lain",
@@ -121,6 +128,7 @@ export const initial = [
     ]
   },
   {
+    "registeredOn": "2026-11-24",
     "kind": "book",
     "author": "사이먼 레이놀즈",
     "source": "K-Punk · 서문",
@@ -147,6 +155,11 @@ export const initial = [
     ]
   },
   {
+    "resetHighlights": {
+      "english-0": "God is dead!",
+      "full-0": "신은 죽었다!"
+    },
+    "registeredOn": "2026-11-26",
     "kind": "book",
     "author": "프리드리히 니체",
     "source": "즐거운 과학 · 〈광인〉",
@@ -179,6 +192,11 @@ export const initial = [
     }
   },
   {
+    "resetHighlights": {
+      "english-0": "Look, here is the tarantula’s cave!",
+      "full-0": "보라, 여기가 타란툴라의 굴이다!"
+    },
+    "registeredOn": "2026-11-02",
     "kind": "book",
     "author": "프리드리히 니체",
     "source": "차라투스트라는 이렇게 말했다 · 〈타란툴라에 대하여〉",
@@ -236,6 +254,7 @@ export const initial = [
     }
   },
   {
+    "registeredOn": "2026-12-04",
     "kind": "book",
     "author": "피터 틸",
     "source": "The Education of a Libertarian",
@@ -264,6 +283,11 @@ export const initial = [
     ]
   },
   {
+    "resetHighlights": {
+      "english-0": "accelerate the process",
+      "korean-0": "과정을 가속하는"
+    },
+    "registeredOn": "2026-12-04",
     "kind": "book",
     "author": "질 들뢰즈 · 펠릭스 가타리",
     "source": "안티 오이디푸스",
@@ -286,10 +310,23 @@ export const initial = [
         "translation": [
           "그렇다면 어떤 것이 혁명적 길인가? 그런 길이 있기는 한가? 사미르 아민이 제3세계 국가들에 권하듯 세계시장에서 물러나는 것인가? 파시즘의 ‘경제적 해법’을 기묘하게 되살리는 방식으로? 아니면 반대 방향으로 가는 것인가? 다시 말해 시장과 탈코드화, 탈영토화의 운동 속으로 한층 더 멀리 들어가는 것인가? 분열증적 성격이 강한 흐름을 다루는 이론과 실천의 관점에서 보면, 흐름은 아직 충분히 탈영토화되지도, 탈코드화되지도 않았을지 모르기 때문이다. **그 과정에서 물러서지 말고 더 멀리 나아가, 니체가 말했듯 ‘과정을 가속하는’ 것이다.** 사실 이 문제에서 우리는 아직 아무것도 보지 못했다."
         ]
+      },
+      {
+        "text": "In context: Capitalism is the outer limit of other social orders, yet there is no fixed boundary that stops its own expansion from outside. The limit comes from within: it is capital itself. Capitalism keeps going by shifting that limit and recreating it on a larger scale.",
+        "reference": "https://files.libcom.org/files/Anti-Oedipus.pdf#page=253",
+        "translation": [
+          "문맥을 풀어 옮기면, 자본주의는 다른 사회 질서의 외적 한계로 작용한다. 하지만 자본주의의 팽창을 바깥에서 멈추게 하는 고정된 경계는 없다. 그 한계는 안에 있다. 바로 자본 그 자체다. 자본주의는 이 한계를 없애는 대신, 한계가 드러나는 지점을 계속 옮기고 더 큰 규모에서 같은 한계를 만들어 내며 지속된다."
+        ],
+        "note": "『안티 오이디푸스』 영어판 230–231쪽. 앞뒤 논지를 함께 읽을 수 있도록 영어와 한국어 모두 문맥을 풀어 옮겼다."
       }
     ]
   },
   {
+    "resetHighlights": {
+      "english-0": "an aid not to memory, but to reminiscence",
+      "korean-0": "기억 자체를 돕는 약이 아니라, 기억을 떠올리게 하는 약"
+    },
+    "registeredOn": "2026-12-05",
     "kind": "book",
     "author": "플라톤",
     "source": "파이드로스 · 문자와 기억",
@@ -318,6 +355,11 @@ export const initial = [
     ]
   },
   {
+    "resetHighlights": {
+      "english-0": "made the sight of her part of his plea",
+      "korean-0": "그녀의 모습을 보여 주는 것으로 호소를 마무리했다."
+    },
+    "registeredOn": "2026-12-05",
     "kind": "book",
     "author": "아테나이오스",
     "source": "프리네의 재판",
@@ -338,13 +380,14 @@ export const initial = [
         "excerpt": "Athenaeus preserves two versions of the trial of Phryne of Thespiae. In the account attributed to Hermippus, the orator Hypereides defended her. When his speech seemed unlikely to prevent a conviction, **he brought her before the jurors, tore open her clothing and made the sight of her part of his plea. The jurors, moved by pity and religious awe, let her go.**\n\nAthenaeus also quotes a different account from the comic poet Posidippus. There, Phryne is the one who acts: on trial for her life, she goes from juror to juror and takes their hands in tears. She barely escapes with her life. The two accounts give very different answers to who won the acquittal and how.",
         "reference": "https://greatlibraryproject.com/book/deipnosophistae/590e/",
         "translation": [
-          "아테나이오스는 테스피아이 출신 프리네의 재판에 관한 두 이야기를 전한다. 헤르미포스의 전승에서 그녀를 변호한 사람은 연설가 히페레이데스였다. 말로는 유죄를 막기 어려워 보이자, 그는 **프리네를 배심원 앞에 세워 옷을 찢고 그녀의 모습을 보여 주는 것으로 호소를 마무리했다. 배심원들은 연민과 종교적 두려움에 사로잡혀 그녀를 풀어 주었다.**",
+          "아테나이오스는 테스피아이 출신 프리네의 재판에 관한 두 이야기를 전한다. 헤르미포스의 전승에서 그녀를 변호한 사람은 연설가 히페레이데스였다. 말로는 유죄를 막기 어려워 보이자, 그는 프리네를 배심원 앞에 세워 옷을 찢고 **그녀의 모습을 보여 주는 것으로 호소를 마무리했다. 배심원들은 연민과 종교적 두려움에 사로잡혀 그녀를 풀어 주었다.**",
           "아테나이오스는 희극 시인 포시디포스의 다른 이야기도 인용한다. 여기서는 프리네가 직접 행동한다. 목숨이 걸린 재판에서 그녀는 눈물을 흘리며 배심원들을 한 명씩 찾아가 손을 잡는다. 그녀는 간신히 목숨을 건진다. 두 이야기에서 누가 어떻게 무죄를 이끌어냈는지는 크게 다르다."
         ]
       }
     ]
   },
   {
+    "registeredOn": "2026-12-05",
     "kind": "book",
     "author": "페테르 베셀 자프페",
     "source": "최후의 메시아",
@@ -373,6 +416,7 @@ export const initial = [
     ]
   },
   {
+    "registeredOn": "2026-12-05",
     "kind": "book",
     "author": "프리드리히 하이에크",
     "source": "감각적 질서 · 설명의 한계",
@@ -400,6 +444,7 @@ export const initial = [
     ]
   },
   {
+    "registeredOn": "2026-12-05",
     "kind": "book",
     "author": "막심 고리키",
     "source": "레닌과 베토벤의 열정",
@@ -428,6 +473,7 @@ export const initial = [
     ]
   },
   {
+    "registeredOn": "2026-12-06",
     "kind": "book",
     "author": "표도르 도스토옙스키",
     "source": "카라마조프가의 형제들 · 〈대심문관〉",
@@ -450,15 +496,165 @@ export const initial = [
         "translation": [
           "[…] 내 그대에게 말하겠소. 불운한 인간은 태어날 때 받은 자유라는 선물을 얼른 넘겨줄 사람을 찾는 일만큼 큰 근심에 시달리는 법이 없소. 그러나 그 양심을 달래 줄 수 있는 자만이 사람들에게서 자유를 넘겨받을 수 있소. 빵은 누구도 이길 수 없는 깃발로 그대에게 주어졌소. 빵을 주면 인간은 그대를 경배할 것이오. 빵보다 확실한 것은 없으니까. 하지만 다른 누군가가 그의 양심을 사로잡으면, 아, 그는 그대의 빵을 내던지고 제 양심을 옭아맨 자를 따라갈 것이오. 그 점에서는 그대가 옳았소. 인간 존재의 비밀은 그저 살아가는 데 있는 게 아니라, 무엇을 위해 살아갈지를 아는 데 있으니까. 삶의 목적을 확고히 알지 못한다면 인간은 계속 살아가려 하지 않을 것이오. 빵이 풍족해도 이 땅에 남느니 차라리 스스로 목숨을 끊으려 할 것이오. 맞는 말이오. 하지만 무슨 일이 일어났소? 그대는 사람들에게서 자유를 거두기는커녕 그 자유를 어느 때보다도 크게 만들었소! 인간이 선악을 알고 스스로 선택하는 자유보다 평온을, 심지어 죽음까지도 더 바란다는 것을 잊었소? **인간에게 양심의 자유보다 더 매혹적인 것은 없지만, 그보다 더 큰 고통의 원인도 없소.** […]"
         ]
+      }
+    ]
+  },
+  {
+    "registeredOn": "2026-12-06",
+    "kind": "screen",
+    "author": "슬라보예 지젝",
+    "source": "Whither Left?",
+    "cover": "Whither Left?",
+    "meta": "강연 녹취 · Žižek Archive",
+    "url": "https://www.zizek.org/talk/whither-left",
+    "titleEn": "Whither Left?",
+    "authorEn": "Slavoj Žižek",
+    "metaEn": "Lecture transcript · Žižek Archive",
+    "order": 16,
+    "markdown": "cards/zizek-whither-left.md",
+    "quotes": [
+      {
+        "text": "It is for us today much much easier to imagine the end of the world than the end of capitalism, you know.",
+        "excerpt": "After 1989, capitalism came to seem like the only system that worked. Žižek argues that much of the Left still takes for granted that capitalism is here to stay. He recalls Fredric Jameson’s observation about disaster films:\n\n“**It is for us today much much easier to imagine the end of the world than the end of capitalism, you know.**”\n\nAn asteroid can hit, or a virus can wipe us out, and yet we somehow picture capitalism carrying on. Žižek then asks whether capitalism can keep absorbing its contradictions, or whether those contradictions will eventually prevent it from sustaining itself.",
+        "reference": "https://www.zizek.org/talk/whither-left#:~:text=it%20is%20for%20us%20today%20much%20much%20easier",
+        "translation": [
+          "1989년 이후 자본주의는 유일하게 제대로 작동하는 체제처럼 여겨졌다. 지젝은 좌파의 상당수도 자본주의가 앞으로 계속되리라고 은연중에 전제한다고 말한다. 그러면서 재난 영화에 관한 프레드릭 제임슨의 관찰을 떠올린다.",
+          "“**오늘날 우리에게는 자본주의의 종말보다 세상의 종말을 상상하는 게 훨씬 더 쉽다.**”",
+          "소행성이 지구에 충돌하거나 바이러스로 인류가 사라지는 장면은 상상할 수 있다. 그런데도 자본주의는 어딘가에서 계속될 것만 같다. 지젝은 이어 묻는다. 자본주의는 자기 모순을 끌어안은 채 계속 살아남을 수 있는가, 아니면 그 모순 때문에 결국 유지될 수 없게 되는가?"
+        ],
+        "note": "가운데 문장은 강연 발언을 옮겼으며, 앞뒤 문단은 강연의 논지를 풀어 쓴 것이다."
+      }
+    ]
+  },
+  {
+    "registeredOn": "2026-12-07",
+    "kind": "book",
+    "author": "오이겐 폰 뵘바베르크",
+    "source": "자본의 적극이론 · 시간선호와 이자",
+    "cover": "The Positive Theory of Capital · Time preference and interest",
+    "image": "img/bohm-bawerk-positive-theory-studio.webp",
+    "coverEdition": "The Positive Theory of Capital · Mises Institute edition",
+    "coverEditionUrl": "https://mises.org/library/book/positive-theory-capital",
+    "meta": "제5편 1장 첫 세 문단 · 윌리엄 스마트 영어판(1891)",
+    "url": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=33",
+    "titleEn": "The Positive Theory of Capital · Time Preference and Interest",
+    "authorEn": "Eugen von Böhm-Bawerk",
+    "metaEn": "Book V, Ch. I, opening three paragraphs · William Smart translation (1891)",
+    "order": 17,
+    "markdown": "cards/bohm-bawerk-time-preference.md",
+    "quotes": [
+      {
+        "text": "Present goods are, as a rule, worth more than future goods of like kind and number.",
+        "excerpt": "**Present goods are, as a rule, worth more than future goods of like kind and number.** This proposition is the kernel and centre of the interest theory which I have to present. All the lines of explanation, by which I hope to elucidate the phenomena of interest, run through this fact; and round it, both essentially and superficially, is grouped the whole of the theoretical work we have to do. The first part of our explanation will try to prove the truth of the proposition; the second will then show that, out of the fact, spring, naturally and necessarily, all the manifold forms which the phenomena of interest take. In the present book we have to take up the first part, and I shall try to go into it with that minuteness which is due to the cardinal importance of such a proposition. To this end we shall, first of all, make a general survey of the relations between present and future in human economy—a subject, obviously, of the highest importance, but one which, strangely enough, has up till now attracted but scanty scientific attention. *1\n\nIn the present we live and move, but our future is not a matter of indifference to us, and our desires are, with reason, directed towards a wellbeing not limited by the present. It is only as the logical carrying out of this general principle that we set before us, in our economical arrangements, the larger object of providing for our future as well as for our present wellbeing. As a fact, the future has a great place in our economical provision; a greater, indeed, than people usually think. It is, of course, a commonplace, but, all the same, it is a truth seldom seen in all its bearings, that our economical conduct has exceedingly little reference to the present, but is, almost entirely, taken up with the future.\n\nLet us clearly understand what this latter statement means. It means that our anxiety in the present is to have at our disposal, in the future, means for the satisfaction of wants that will not emerge till the future. In other words, it means that pleasures or pains, which we will only experience in the future, determine as now to provide goods or services, which, again, will only assert their use in the future. But how is it possible that feelings which are not yet felt, and therefore feelings which, essentially, do not exist, can be motives to will and deed?",
+        "reference": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=33",
+        "translation": [
+          "**현재재는 대체로 같은 종류와 수량의 미래재보다 가치가 높다.** 이 명제가 내가 제시하려는 이자 이론의 핵심이자 중심이다. 이자 현상을 밝히기 위해 내가 펼칠 설명은 모두 이 사실을 지나며, 우리가 해야 할 이론적 작업 전체가 본질적으로도 표면적으로도 이 사실을 중심으로 짜여 있다. 설명의 첫 부분에서는 이 명제가 참임을 보이려 하고, 둘째 부분에서는 이자 현상의 여러 형태가 모두 이 사실에서 자연스럽고 필연적으로 나온다는 점을 보일 것이다. 이 편에서는 첫 부분을 다룬다. 이 명제가 근본적으로 중요한 만큼 가능한 한 세밀히 살펴보려 한다. 이를 위해 먼저 인간의 경제생활에서 현재와 미래가 어떤 관계를 맺는지 전반적으로 살펴보자. 명백히 매우 중요한 주제인데도 이상하게도 지금까지 학문적 관심을 거의 받지 못했다.",
+          "우리는 현재를 살아가고 활동하지만, 우리의 미래가 무관심의 대상인 것은 아니다. 우리의 욕구가 현재에 국한되지 않는 안녕을 향하는 데에는 그만한 이유가 있다. 우리의 경제적 활동에서도 현재뿐 아니라 미래의 안녕을 마련한다는 더 큰 목표를 세우는 것은 이 일반 원칙을 논리적으로 따른 결과일 뿐이다. 실제로 미래는 우리가 경제적으로 대비하는 일에서 큰 비중을 차지한다. 사람들이 일반적으로 생각하는 것보다도 더 크게 차지한다. 우리의 경제적 행동이 현재와는 거의 관계가 없고 사실상 거의 전적으로 미래에 관한 것이라는 말은 상식적이지만, 그 모든 함의를 살펴보는 일은 드물다.",
+          "이 마지막 말이 무슨 뜻인지 분명히 해 두자. 우리가 지금 걱정하는 것은 미래에야 생길 욕구를 충족할 수단을 그때 쓸 수 있게 해 두는 일이다. 달리 말하면, 미래에야 느낄 즐거움이나 고통이 우리로 하여금 지금 재화나 서비스를 마련하게 하고, 그것들은 미래에야 쓸모를 발휘한다. 그런데 아직 느끼지 않았고 따라서 본질적으로 아직 존재하지 않는 감정이 어떻게 의지와 행동을 일으킬 수 있는가?"
+        ]
+      }
+    ]
+  },
+  {
+    "registeredOn": "2026-12-07",
+    "kind": "book",
+    "author": "칼 멩거",
+    "source": "경제학 원리 · 효용과 가치",
+    "cover": "Principles of Economics · Utility and Value",
+    "image": "img/menger-principles-of-economics-studio.webp",
+    "coverEdition": "Principles of Economics · Mises Institute edition",
+    "coverEditionUrl": "https://mises.org/library/book/principles-economics",
+    "meta": "1871 · 제3장 1절 말미와 2절 첫 문단 · 초판에서 옮김",
+    "url": "https://www.textgridrep.org/browse/4bmxd.0?lang=de#:~:text=Der%20Werth%20ist%20demnach%20nichts%20den%20G%C3%BCtern%20Anhaftendes",
+    "titleEn": "Principles of Economics · Utility and Value",
+    "authorEn": "Carl Menger",
+    "metaEn": "1871 · Ch. III §§1–2 · Translated from the first edition",
+    "order": 18,
+    "markdown": "cards/menger-utility-and-value.md",
+    "quotes": [
+      {
+        "text": "Value, then, is nothing inherent in goods, no property of them, and still less a thing existing independently.",
+        "excerpt": "The value of goods is grounded in their relation to our needs, not in the goods themselves. As this relation changes, value must also arise or disappear. For inhabitants of an oasis with access to a spring that fully supplies their need for water, a definite amount of water at the spring itself will have no value. If, however, an earthquake were suddenly to reduce the spring’s supply so far that the inhabitants’ needs were no longer fully provided for, and the satisfaction of each particular need depended on having a definite amount of water, that amount would immediately gain value for every inhabitant. This value would disappear again as soon as the former state of affairs returned and the spring recovered its abundance. The same would happen if the population of the oasis grew to the point that the spring could no longer satisfy every need. A change of this kind, brought about by an increase in the number of consumers, might even occur with some regularity, namely at times when many caravans visited the oasis.\n\n**Value, then, is nothing inherent in goods, no property of them, and still less a thing existing independently.** It is a judgment that people engaged in economic activity make about the importance, for the maintenance of their lives and welfare, of the goods at their disposal. It therefore has no existence outside their consciousness. It is thus entirely mistaken to call a good that has value to such people a ‘value’, or for economists to speak of ‘values’ as though they were independently existing things, thereby making value into an objective thing. For only things themselves, or quantities of them, exist objectively. Their value is something essentially different: a judgment that individuals make about the importance, for the preservation of their lives or their welfare, of having those things at their disposal. The objectification of the value of goods, which by its nature is entirely subjective, has also done much to confuse the foundations of our science.\n\n§ 2. The most basic measure of the value of goods.\n\nSo far we have examined the nature and ultimate causes of value, the elements common to all value. In actual life, however, the value of particular goods appears as something that varies widely and often changes even for the same good. An inquiry into the causes of these differences and into the measure of value is the subject of this section. The direction of the inquiry will become clear from the following consideration.",
+        "reference": "https://www.textgridrep.org/browse/4bmxd.0?lang=de#:~:text=Der%20Werth%20ist%20demnach%20nichts%20den%20G%C3%BCtern%20Anhaftendes",
+        "translation": [
+          "재화의 가치는 재화 자체가 아니라 우리 욕구와 재화의 관계에 근거한다. 이 관계가 달라지면 가치도 생겨나거나 사라져야 한다. 물에 대한 필요를 충분히 채워 주는 샘을 쓸 수 있는 오아시스 주민에게, 샘에 있는 일정량의 물은 가치가 없을 것이다. 그러나 지진으로 샘의 물이 갑자기 줄어 주민의 필요를 더 이상 모두 충족할 수 없고, 구체적인 욕구 하나하나를 충족하려면 일정량의 물을 확보해야 한다면, 그 물은 즉시 주민 개개인에게 가치를 갖게 된다. 예전 상태로 돌아가 샘이 다시 풍부한 물을 내기 시작하면, 그 가치는 곧 사라질 것이다. 주민 수가 늘어 샘의 물로 모든 필요를 채울 수 없게 되어도 비슷한 일이 일어날 것이다. 물을 쓰는 사람이 늘어 생기는 이와 같은 변화는, 가령 캐러밴이 많이 찾아오는 시기에 어느 정도 규칙적으로 일어날 수 있다.",
+          "**따라서 가치는 재화에 내재하는 것도, 재화의 속성도, 그 자체로 독립해 존재하는 것도 아니다.** 가치는 경제 활동을 하는 사람들이 자신이 처분할 수 있는 재화가 삶과 안녕을 지키는 데 얼마나 중요한지에 관해 내리는 판단이며, 따라서 그들의 의식 밖에는 존재하지 않는다. 그러므로 경제 활동을 하는 사람에게 가치가 있는 재화 자체를 ‘가치’라고 부르거나, 경제학자가 독립적으로 실재하는 사물에 대해 말하듯 ‘가치들’을 말해 가치를 객관화하는 것은 전적으로 잘못이다. 객관적으로 존재하는 것은 사물과 그 수량뿐이다. 사물의 가치는 그와 본질적으로 다른 것으로, 경제 활동을 하는 개인이 사물을 처분할 수 있다는 사실이 자신의 삶과 안녕을 지키는 데 얼마나 중요한지에 관해 내리는 판단이다. 그 본성이 철저하게 주관적인 재화의 가치를 객관화해 온 일 또한 우리 학문의 기초에 큰 혼란을 가져왔다.",
+          "제2절. 재화의 가치를 재는 가장 기본적인 척도.",
+          "지금까지 우리는 가치의 본질과 궁극적인 원인, 곧 모든 가치에 공통되는 요소를 살펴봤다. 그러나 실제 생활에서 재화마다 가치는 무척 다르고, 같은 재화의 가치조차 자주 변하는 크기로 나타난다. 가치가 달라지는 원인과 그 크기를 재는 척도를 조사하는 일이 이 절의 주제다. 탐구의 방향은 다음 고찰에서 분명해질 것이다."
+        ]
+      }
+    ]
+  },
+  {
+    "registeredOn": "2026-12-07",
+    "kind": "book",
+    "author": "C. H. 더글러스",
+    "cover": "Credit-Power and Democracy",
+    "image": "img/douglas-credit-power-and-democracy-1920-cover.svg",
+    "coverEdition": "Credit-Power and Democracy · 1920 Cecil Palmer cover scan",
+    "coverEditionUrl": "https://archive.org/details/creditpowerdemoc00douguoft",
+    "authorEn": "C. H. Douglas",
+    "source": "신용 권력과 민주주의",
+    "titleEn": "Credit-Power and Democracy",
+    "meta": "1920 · 제2장 구매력과 제1장 식품 폐기 · 원문 발췌",
+    "metaEn": "1920 · Ch. II: purchasing power · Ch. I: food destruction · Original excerpts",
+    "url": "https://michaeljournal.org/images/books/Credit-Power-and-Democracy-C-H-Douglas.pdf#page=10",
+    "order": 20,
+    "markdown": "cards/douglas-purchasing-power-and-credit.md",
+    "quotes": [
+      {
+        "text": "It will be necessary at a later stage to show that this additional purchasing-power is provided by loan-credit (bank overdrafts) or export credit.",
+        "excerpt": "In order to see that this is so, it is necessary to restate in general terms an argument which has been dealt with elsewhere in detail (\"Economic Democracy\"). A factory or other productive organisation has, besides its economic function as a producer of goods, a financial aspect—it may be regarded on the one hand as a device for the distribution of purchasing power to individuals through the media of wages, salaries, and dividends; and on the other hand as a manufactory of prices—financial values. From this standpoint its payments may be divided into two groups:\n\nGroup A—All payments made to individuals (wages, salaries, and dividends).\n\nGroup B—All payments made to other organisations (raw materials, bank charges, and other external costs),\n\nNow the rate of flow of purchasing-power to individuals is represented by A, but since all payments go into prices, the rate of flow of prices cannot be less than A + B. The product of any factory may be considered as something which the public ought to be able to buy, although in many cases it is an intermediate product of no use to individuals but only to a subsequent manufacture; but since A will not purchase A+B, a proportion of the product at least equivalent to B must be distributed by a form of purchasing-power which is not comprised in the descriptions grouped under A. **It will be necessary at a later stage to show that this additional purchasing-power is provided by loan-credit (bank overdrafts) or export credit.**\n\nThis somewhat elusive conception, the grasp of which is vital to an understanding of the modern economic problem, may be made clearer by considering Labour as an intermediate product, the raw material of further production, which is, of course, the orthodox capitalistic view, and imagining a Labour corporation—for instance, a trade union—as being in a position to make up the costs and consequently the selling price of this commodity on orthodox principles. In this case using small letters, group ‘b’ would include all the costs of living—i.e., the overhead charges of the men who are the \"machines\" for the production of Labour—and group ‘a’ would be their direct remuneration, and the \"factory cost\" of the commodity would again be ‘a’ + ‘b’. Let us call this \"factory-cost-of-Labour\" ‘c.’ Now ‘c’ cannot be greater than A in the preceding formula for material-production cost, and yet if human beings are to buy A + B with their earnings and dividends, A + B must be included in ‘c.’ Again we see that this is only possible by the inclusion of an external factor—credit—which allows an ostensibly stable value ‘c’ to mean different things at successive intervals of time.",
+        "reference": "https://michaeljournal.org/images/books/Credit-Power-and-Democracy-C-H-Douglas.pdf#page=10",
+        "translation": [
+          "이 점을 이해하려면 내가 다른 곳(《경제 민주주의》)에서 자세히 다룬 논증을 일반적인 말로 다시 제시해야 한다. 공장이나 그 밖의 생산 조직에는 재화를 만드는 경제적 기능 외에 금융적 측면이 있다. 한편으로는 임금과 급여, 배당으로 개인에게 구매력을 나눠 주는 장치이며, 다른 한편으로는 가격 곧 화폐로 표시되는 가치를 만들어내는 곳이다. 이 관점에서 지급액을 두 부류로 나눌 수 있다.",
+          "A군: 개인에 대한 모든 지급(임금, 급여, 배당).",
+          "B군: 다른 조직에 대한 모든 지급(원재료비, 은행 비용, 그 밖의 외부 비용).",
+          "개인에게 흘러가는 구매력의 속도는 A로 표시된다. 그러나 모든 지급이 가격에 들어가므로 형성되는 가격의 흐름은 A+B보다 작을 수 없다. 어느 공장의 생산물이든 대중이 살 수 있어야 한다고 생각해 볼 수 있다. 다만 그중 많은 것은 개인이 직접 쓸 수 없고 후속 제조 공정에서나 쓸 수 있는 중간재다. 그럼에도 A로 A+B를 살 수 없으므로, 적어도 B에 해당하는 생산량만큼은 A군에 속하지 않는 형태의 구매력으로 유통돼야 한다. **이 추가 구매력이 대출 신용(은행 당좌대월)이나 수출 신용으로 공급된다는 점은 뒤에서 보여줄 필요가 있다.**",
+          "현대의 경제 문제를 이해하는 데 결정적으로 중요한 이 개념은 쉽게 파악되지 않지만, 노동을 후속 생산의 원재료인 중간재로 보면 더 분명해질 수 있다. 이는 물론 정통 자본주의의 관점이다. 노동조합 같은 노동 조직이 정통 원칙에 따라 이 상품의 비용, 따라서 판매가격을 산정할 수 있다고 가정해 보자. 이 경우 소문자를 써서 b군은 모든 생활비, 곧 노동을 생산하는 ‘기계’인 사람들의 간접 비용을 가리키고, a군은 그들이 받는 직접 보수를 가리킨다. 이 상품의 ‘공장 원가’는 다시 a+b다. 이 ‘노동의 공장 원가’를 c라 하자. 앞서 물적 생산비를 구한 식에서 c는 A보다 클 수 없다. 그럼에도 사람들이 소득과 배당으로 A+B를 사려면 A+B가 c에 들어 있어야 한다. 여기서도 신용이라는 외부 요인을 끌어들여야만 이 관계가 성립함을 알 수 있다. 신용 때문에 겉으로 일정한 c가 시기에 따라 다른 값을 뜻할 수 있기 때문이다."
+        ]
       },
       {
-        "text": "But He suddenly approached the old man in silence and softly kissed him on his bloodless aged lips. That was all His answer.",
-        "excerpt": "“I meant to end it like this. When the Inquisitor ceased speaking he waited some time for his Prisoner to answer him. His silence weighed down upon him. He saw that the Prisoner had listened intently all the time, looking gently in his face and evidently not wishing to reply. The old man longed for Him to say something, however bitter and terrible. **But He suddenly approached the old man in silence and softly kissed him on his bloodless aged lips. That was all His answer.** The old man shuddered. His lips moved. He went to the door, opened it, and said to Him: ‘Go, and come no more ... come not at all, never, never!’ And he let Him out into the dark alleys of the town. The Prisoner went away.”\n\n“And the old man?”\n\n“The kiss glows in his heart, but the old man adheres to his idea.”",
-        "reference": "https://www.gutenberg.org/cache/epub/28054/pg28054-images.html#chap36:~:text=I%20meant%20to%20end%20it%20like%20this",
+        "text": "in both countries foodstuffs are allowed to rot, or are being actually destroyed, in order to keep up prices",
+        "excerpt": "A warning in regard to this aspect of the situation is contained in the arbitrary division of society, now so popular with captains of industry, \"sane\" Labour leaders and extremists alike, into ''workers\" and a \"parasitic class,\" the latter being supposed to be without useful function, and having no \"right\" to exist, held up to execration as battening on the virtuous industrial system, and robbing it, by so much as that class consumes, of what is its moral due. I realise the unpopularity of any defence of this class, but it is a defence which has to be undertaken, not from any special liking for the task (though Mr. Bertrand Russell, in his defence of idleness, has shown that to be quite reasonable), but because the attack on it leads nowhere useful. In the first place, when we leave the easy ground of generalities and come down to concrete detail, we find it overwhelmingly difficult to define useful work. Not only is it difficult, but it is in the highest degree mischievous.\n\nIn spite of the fact that the Founder of Christianity directed his most biting invective against the legal and juristic habit of mind of the priests and scribes \" who made the Word of God of none effect by their traditions” this desire to classify and pass sentence upon every variety of human effort has been the curse of the churches and codes of the Christian era. At this time there goes up in Central Europe a cry for bread such as (perhaps) the world has not known for centuries; the mutterings of coming revolution are heard in every country; yet the victims of this deadly habit of mind, both on the side of Capitalism and Labour, are still explaining that, unless a man do \"useful\" work, neither shall he eat; regardless of the fact that both England and America are glutted with goods, that **in both countries foodstuffs are allowed to rot, or are being actually destroyed, in order to keep up prices**, the high-priests of industry cry for more and yet more production as a condition of existence, even though that production may be, as it often is, detrimental to society in general, and the worker in particular.\n\nOn the side of Labour a great part of the force which this movement against \"parasitism\" has acquired is due to the idea that it is only by the strenuous efforts of the orthodox worker, straining every nerve and muscle, that the world is maintained at its present standard of living; whereas it is, on the contrary, only by the most gigantic and organised sabotage on the part of the capitalistic system and Labour itself, not only positive but negative by the refusal to use modern tools and processes, as well as the misuse of them that the standard of living is prevented from rising higher, with the expenditure of less human effort, than the most exacting would require at this time. In effect, the validity of the Labour protest rests, not on any prerogative Labour possesses of fixing the value of any individual to Society, but on the practical question as to whether Society would be benefited if the protest against parasitism were upheld. Since it may be contended that no reasoned argument has yet been brought forward to show that the \"just\" payment of Labour is not measured by the total of what Labour produces, it is one of the objects of the following pages to show that to strain after \"justice\" in this manner is not only to miss it, but is the sure and certain way of handing over the world afresh to the tender mercies of the high-priests and the scribes. In passing, it may be observed that Labour has never been in danger from the Idle Rich; it is the hardworking rich who are the chief champions of the status quo.",
+        "reference": "https://michaeljournal.org/images/books/Credit-Power-and-Democracy-C-H-Douglas.pdf#page=7",
         "translation": [
-          "“이렇게 끝낼 생각이었어. 심문관은 말을 마치고 죄수가 대답하기를 한동안 기다렸어. 그 침묵이 노인을 짓눌렀지. 죄수는 줄곧 귀 기울여 들으면서 부드러운 눈으로 노인의 얼굴을 바라보았고, 대답할 마음은 없어 보였어. 노인은 아무리 쓰라리고 끔찍한 말이라도 좋으니 그가 무슨 말이든 해주기를 바랐지. **하지만 그는 갑자기 말없이 노인에게 다가가 핏기 없는 늙은 입술에 가만히 입을 맞췄어. 그게 그의 대답 전부였어.** 노인은 몸을 떨었어. 입술을 움직이더니 문으로 가서 열고는 그에게 말했지. ‘가라. 다시는 오지 마라… 아예 오지 마라, 절대로, 절대로!’ 그리고 그를 도시의 어두운 골목으로 내보냈어. 죄수는 떠났어.”",
-          "“그럼 노인은?”",
-          "“그 입맞춤은 노인의 가슴속에서 타오르지만, 노인은 자기 생각을 고수해.”"
+          "이 문제의 위험은 사회를 ‘노동자’와 ‘기생 계급’으로 자의적으로 나누는 데서 드러난다. 지금 산업계 지도자, ‘온건한’ 노동 지도자, 극단주의자 모두가 이 구분을 즐겨 쓴다. 이들은 후자를 사회에 유용한 기능도 할 수 없고 존재할 ‘권리’도 없는 부류로 본다. 훌륭한 산업 체계에 빌붙어, 자신들이 소비하는 만큼 그 체계가 마땅히 받을 몫을 빼앗았다고 저주한다. 이 계급을 옹호하는 일이 인기를 끌지 못할 것임은 잘 안다. 그래도 옹호해야 한다. 이 일을 특별히 좋아해서가 아니라(물론 버트런드 러셀이 게으름을 옹호하는 것이 충분히 합리적일 수 있음을 보여주긴 했지만), 이들을 공격해 봐야 아무 데도 이르지 못하기 때문이다. 우선 막연한 일반론을 떠나 구체적으로 따져 보면 유용한 노동을 정의하는 일 자체가 엄청나게 어렵다. 어려울 뿐 아니라 대단히 해롭다.",
+          "기독교의 창시자는 ‘전통으로 하나님의 말씀을 무효로 만든’ 제사장과 율법학자의 법률적이고 재판관 같은 사고방식에 가장 신랄한 비난을 퍼부었다. 그럼에도 사람들의 모든 활동을 분류하고 판결하려는 욕망은 기독교 시대의 교회와 법전이 앓아 온 고질병이었다. 지금 중부 유럽에는 아마 수백 년 동안 들어본 적 없을 만큼 절박하게 빵을 달라는 외침이 울리고, 도처에서 다가오는 혁명의 웅성거림이 들린다. 그런데도 자본과 노동 양쪽에서 이 치명적인 사고 습관에 사로잡힌 사람들은 여전히 ‘유용한’ 노동을 하지 않는 사람은 먹어서도 안 된다고 한다. 영국과 미국에 물자가 넘쳐 **두 나라 모두 가격을 유지하려고 식품을 썩게 내버려 두거나 실제로 폐기하는데도**, 산업계의 대제사장들은 더 많이, 또 더 많이 생산해야만 살아남을 수 있다고 외친다. 그런 생산이 사회 전체에, 특히 노동자에게 해로운 경우가 흔한데도 그렇다.",
+          "노동계에서 이 ‘기생’ 반대 운동이 힘을 얻은 것은 상당 부분 정통적인 노동자가 온 힘을 다해 일하기 때문에만 세계가 지금의 생활수준을 유지한다는 생각 때문이다. 그러나 오히려 자본주의 체제와 노동계 자체가 거대하고 조직적으로 방해하기 때문에, 아무리 까다로운 사람이 요구할 수준보다 더 높게, 더 적은 노력으로 생활수준을 끌어올리지 못한다. 그 방해는 적극적이기도 하고 소극적이기도 하다. 현대적인 도구와 공정을 쓰지 않거나 잘못 쓰는 것이 그 예다. 사실 노동계 항의가 타당한지는 사회에 대한 어느 개인의 가치를 노동계가 결정할 권리에 달린 게 아니라, 기생에 대한 항의가 받아들여질 때 사회에 실제로 이익이 되는지에 달려 있다. 노동자가 마땅히 받을 ‘정당한’ 몫이 그가 생산하는 전부로 정해지는 것은 아니라는 점을 뒷받침할 논증이 아직 없다고 주장할 수도 있다. 따라서 뒤에서 내가 보이고자 하는 것 중 하나는, 이런 방식으로 ‘정의’를 추구하면 정의를 놓칠 뿐 아니라 다시금 대제사장과 율법학자의 자비에 세계를 통째로 맡기게 된다는 것이다. 덧붙이면 노동계를 위협해 온 것은 게으른 부자가 아니었다. 현상 유지의 가장 열성적인 옹호자는 부지런한 부자들이다."
+        ]
+      }
+    ]
+  },
+  {
+    "registeredOn": "2026-12-07",
+    "kind": "book",
+    "author": "테드 창",
+    "source": "Catching crumbs from the table",
+    "cover": "Stories of Your Life and Others",
+    "image": "img/ted-chiang-stories-of-your-life-cover.svg",
+    "coverEdition": "Stories of Your Life and Others · contains The Evolution of Human Science",
+    "coverEditionUrl": "https://www.penguinrandomhouseretail.com/book/?isbn=9781101972120",
+    "meta": "Nature 405, 517쪽 · 2000년 6월 1일 · Futures",
+    "url": "https://www.nature.com/articles/35014679",
+    "titleEn": "Catching crumbs from the table",
+    "authorEn": "Ted Chiang",
+    "metaEn": "Nature 405, p. 517 · 1 June 2000 · Futures",
+    "order": 21,
+    "resetHighlights": {
+      "english-0": "they would probably never make an original contribution to science again.",
+      "korean-0": "아마 다시는 과학에 독창적인 기여를 하지 못하리라는 사실"
+    },
+    "markdown": "cards/ted-chiang-catching-crumbs-from-the-table.md",
+    "quotes": [
+      {
+        "text": "but one of its costs to human researchers was the realization that they would probably never make an original contribution to science again. Some left the field altogether",
+        "excerpt": "Without DNT, humans could not fully grasp earlier developments nor effectively utilize the new tools needed to conduct research, while metahumans continued to improve DNT and rely on it even more. Journals for human audiences were reduced to vehicles of popularization, and poor ones at that, as even the most brilliant humans found themselves puzzled by translations of the latest findings.\n\nNo one denies the many benefits of metahuman science, **but one of its costs to human researchers was the realization that they would probably never make an original contribution to science again. Some left the field altogether**, but those who stayed shifted their attentions away from original research and toward hermeneutics: interpreting the scientific work of metahumans.\n\nTextual hermeneutics became popular first, since there were already terabytes of metahuman publications whose translations, although cryptic, were presumably not entirely inaccurate. Deciphering these texts bears little resemblance to the task performed by traditional palaeographers, but progress continues: recent experiments have validated the Humphries decipherment of decade-old publications on histocompatibility genetics.",
+        "reference": "https://www.nature.com/articles/35014679",
+        "translation": [
+          "디지털 신경 전송(DNT) 없이는 인간은 이전의 발전을 온전히 이해하지도, 연구에 필요한 새 도구를 효과적으로 활용하지도 못했다. 그사이 메타휴먼은 DNT를 계속 개선하며 거기에 더욱 의존했다. 인간 독자를 위한 학술지는 연구를 대중에게 소개하는 매체로 전락했다. 그 역할조차 제대로 하지 못했다. 가장 뛰어난 인간들조차 최신 연구 결과의 번역을 읽고도 무슨 뜻인지 몰라 어리둥절했기 때문이다.",
+          "메타휴먼 과학이 가져온 많은 혜택을 부정하는 사람은 없다. **하지만 그 대가로 인간 연구자들은 아마 다시는 과학에 독창적인 기여를 하지 못하리라는 사실을 깨달았다. 아예 연구를 그만둔 사람도 있었다. 남은 이들은 독창적인 연구에서 해석학으로 관심을 돌렸다.** 메타휴먼의 과학적 성과를 해석하는 일이었다.",
+          "가장 먼저 널리 퍼진 것은 텍스트 해석학이었다. 메타휴먼이 발표한 글이 이미 테라바이트 단위로 쌓여 있었고, 그 번역은 난해하긴 해도 아주 틀리지는 않았으리라 여겼기 때문이다. 이런 글을 해독하는 일은 전통적인 고문자학자의 작업과 거의 닮지 않았지만, 진전은 이어지고 있다. 최근 실험은 10년 전에 발표된 조직적합성 유전학 문헌에 대한 험프리스의 해독이 옳았음을 확인했다."
         ]
       }
     ]

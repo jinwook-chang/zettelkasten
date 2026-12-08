@@ -1,4 +1,5 @@
 ---
+registeredOn: "2026-12-06"
 kind: "book"
 author: "표도르 도스토옙스키"
 source: "카라마조프가의 형제들 · 〈대심문관〉"

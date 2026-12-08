@@ -1,4 +1,6 @@
 ---
+resetHighlights: {"english-0":"an aid not to memory, but to reminiscence","korean-0":"기억 자체를 돕는 약이 아니라, 기억을 떠올리게 하는 약"}
+registeredOn: "2026-12-05"
 kind: "book"
 author: "플라톤"
 source: "파이드로스 · 문자와 기억"

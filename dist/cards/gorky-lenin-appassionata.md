@@ -1,4 +1,5 @@
 ---
+registeredOn: "2026-12-05"
 kind: "book"
 author: "막심 고리키"
 source: "레닌과 베토벤의 열정"

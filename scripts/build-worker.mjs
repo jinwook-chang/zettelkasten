@@ -15,7 +15,8 @@ const contentTypes = {
   css: 'text/css; charset=utf-8',
   html: 'text/html; charset=utf-8',
   md: 'text/markdown; charset=utf-8',
-  webp: 'image/webp'
+  webp: 'image/webp',
+  svg: 'image/svg+xml'
 };
 
 const frontend = ['archive.js', 'generated-cards.js', 'style.css'];
@@ -49,8 +50,9 @@ const assets = [...paths, ...frontend.map(versioned)].map(path => {
   return ['/' + path, [type, source.toString('base64')]];
 });
 
-const github = readFileSync(new URL('../worker/github-highlights.js', import.meta.url), 'utf8').replace('export async function syncGithubHighlight', 'async function syncGithubHighlight');
-const worker = readFileSync(new URL('../worker/index.js', import.meta.url), 'utf8').replace(/^import .*\n/, '');
+const github = readFileSync(new URL('../worker/github-highlights.js', import.meta.url), 'utf8')
+  .replace(/^export (?=(?:async )?function )/gm, '');
+const worker = readFileSync(new URL('../worker/index.js', import.meta.url), 'utf8').replace(/^import [^\r\n]*\r?\n/, '');
 
 mkdirSync(new URL('server/', directory), { recursive: true });
 

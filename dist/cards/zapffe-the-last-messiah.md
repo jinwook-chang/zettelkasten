@@ -1,4 +1,5 @@
 ---
+registeredOn: "2026-12-05"
 kind: "book"
 author: "페테르 베셀 자프페"
 source: "최후의 메시아"

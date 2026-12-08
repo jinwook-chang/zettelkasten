@@ -3,7 +3,6 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="A personal archive of quotations and their sources.">
 <meta name="theme-color" content="#000000">
 <title>Zettelkasten · Quotation archive</title>
 <link rel="stylesheet" href="style.css">
@@ -14,16 +13,15 @@
 <div class="mast-inner">
 <div>
 <h1><a href="./" class="brand">Zettelkasten</a></h1>
-<p class="intro" data-copy="intro">A personal archive of quotations and their sources.</p>
 </div>
 <div class="mast-links">
 <nav class="social-links" aria-label="Social profiles" data-copy-aria="socialProfiles">
 <a href="https://www.instagram.com/zzang_jinuk/" target="_blank" rel="noopener noreferrer">Instagram</a>
 <a href="https://x.com/tranquilmorning" target="_blank" rel="noopener noreferrer">X</a>
 </nav>
-<div class="languages" role="group" aria-label="Language" data-copy-aria="language">
-<button type="button" data-language="ko" aria-pressed="false">KOR</button>
-<button type="button" data-language="en" aria-pressed="true">ENG</button>
+<div class="languages" role="group" aria-label="Quotation language">
+<button type="button" data-preview-language="ko" aria-pressed="true">KOR</button>
+<button type="button" data-preview-language="en" aria-pressed="false">ENG</button>
 </div>
 </div>
 </div>
@@ -41,13 +39,13 @@
 </main>
 <footer class="footer"><a href="#top" id="top-link" data-copy="top">Back to top</a></footer>
 <dialog id="detail" aria-labelledby="detail-title">
-<div class="modal-top"><span class="eyebrow" data-copy="source">Source</span><div class="detail-tools"><button id="edit-highlight" type="button" aria-expanded="false" aria-controls="highlight-form">Edit highlight</button><button class="close" aria-label="Close" data-copy-aria="close">×</button></div></div>
+<div class="modal-top"><span class="eyebrow" data-copy="source">Source</span><div class="detail-tools"><button id="edit-highlight" type="button" hidden aria-expanded="false" aria-controls="highlight-form">Edit highlight</button><button class="close" aria-label="Close" data-copy-aria="close">×</button></div></div>
 <form id="highlight-form" hidden>
 <label><span data-copy="passage">Passage</span> <select name="part"></select></label>
 <label><span data-copy="highlightText">Text to highlight</span> <input name="phrase" type="text" maxlength="3000"></label>
-<p class="form-note" data-copy="highlightHelp">Select text in the passage or enter it here. Leave it blank to remove the highlight.</p>
+<p class="form-note" data-copy="highlightHelp">Select text in the passage or enter it here. Delete highlight keeps the passage intact.</p>
 <p id="highlight-error" class="error" role="alert"></p>
-<div class="highlight-controls"><button type="submit" class="primary" data-copy="save">Save</button><button id="reset-highlight" type="button" data-copy="reset">Reset</button></div>
+<div class="highlight-controls"><button type="submit" class="primary" data-copy="save">Save</button><button id="delete-highlight" type="button" data-copy="deleteHighlight">Delete highlight</button><button id="reset-highlight" type="button" data-copy="reset">Reset to default</button></div>
 </form>
 <div id="detail-body"></div>
 </dialog>

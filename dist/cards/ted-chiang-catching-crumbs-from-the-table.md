@@ -13,6 +13,7 @@ titleEn: "Catching crumbs from the table"
 authorEn: "Ted Chiang"
 metaEn: "Nature 405, p. 517 · 1 June 2000 · Futures"
 order: 21
+resetHighlights: {"english-0":"they would probably never make an original contribution to science again.","korean-0":"아마 다시는 과학에 독창적인 기여를 하지 못하리라는 사실"}
 ---
 
 # Catching crumbs from the table

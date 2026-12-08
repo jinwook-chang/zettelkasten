@@ -1,4 +1,5 @@
 ---
+registeredOn: "2026-12-06"
 kind: "screen"
 author: "슬라보예 지젝"
 source: "Whither Left?"

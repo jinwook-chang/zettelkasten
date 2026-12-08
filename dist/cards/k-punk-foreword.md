@@ -1,4 +1,5 @@
 ---
+registeredOn: "2026-11-24"
 kind: "book"
 author: "사이먼 레이놀즈"
 source: "K-Punk · 서문"
