@@ -100,7 +100,9 @@ export async function handleGithubAuth(request, env, url) {
       })
     });
     step = 'token response';
-    // Never forward an OAuth secret to a redirect destination.\n    if (tokenResponse.status >= 300 && tokenResponse.status < 400) throw new Error('Unexpected token redirect');\n    const raw = await tokenResponse.text();
+    // Never forward an OAuth secret to a redirect destination.
+    if (tokenResponse.status >= 300 && tokenResponse.status < 400) throw new Error('Unexpected token redirect');
+    const raw = await tokenResponse.text();
     const result = raw.trim().startsWith('{') ? JSON.parse(raw) : Object.fromEntries(new URLSearchParams(raw));
     const accessToken = result.access_token;
     if (!tokenResponse.ok || !accessToken) {
