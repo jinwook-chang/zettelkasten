@@ -93,14 +93,14 @@ export async function handleGithubAuth(request, env, url) {
   let step = 'token connection';
   try {
     const tokenResponse = await fetch('https://github.com/login/oauth/access_token', {
-      method: 'POST', headers: { Accept: 'application/json', 'Content-Type': 'application/x-www-form-urlencoded', 'User-Agent': 'Zettelkasten' }, redirect: 'error', signal: AbortSignal.timeout(10000),
+      method: 'POST', headers: { Accept: 'application/json', 'Content-Type': 'application/x-www-form-urlencoded', 'User-Agent': 'Zettelkasten' }, redirect: 'manual', signal: AbortSignal.timeout(10000),
       body: new URLSearchParams({
         client_id: env.GITHUB_OAUTH_CLIENT_ID, client_secret: env.GITHUB_OAUTH_CLIENT_SECRET,
         code, code_verifier: flow.verifier, redirect_uri: callback
       })
     });
     step = 'token response';
-    const raw = await tokenResponse.text();
+    // Never forward an OAuth secret to a redirect destination.\n    if (tokenResponse.status >= 300 && tokenResponse.status < 400) throw new Error('Unexpected token redirect');\n    const raw = await tokenResponse.text();
     const result = raw.trim().startsWith('{') ? JSON.parse(raw) : Object.fromEntries(new URLSearchParams(raw));
     const accessToken = result.access_token;
     if (!tokenResponse.ok || !accessToken) {
@@ -112,7 +112,7 @@ export async function handleGithubAuth(request, env, url) {
     step = 'identity request';
     const profile = await fetch('https://api.github.com/user', {
       headers: { Authorization: 'Bearer ' + accessToken, Accept: 'application/vnd.github+json', 'User-Agent': 'Zettelkasten' },
-      redirect: 'error', signal: AbortSignal.timeout(6000)
+      redirect: 'manual', signal: AbortSignal.timeout(6000)
     });
     if (!profile.ok) {
       step = 'identity response ' + profile.status;
