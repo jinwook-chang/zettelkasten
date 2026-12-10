@@ -146,6 +146,10 @@ dialog::backdrop { background: #0009; }
 .full-section summary { cursor: pointer; font: 700 .85rem/1.4 var(--ui); }
 .full-section p { max-width: 65ch; font: 1.06rem/1.75 var(--text); }
 mark { background: var(--yellow); color: inherit; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.detail-embed { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--ink); }
+.detail-embed[hidden] { display: none; }
+.detail-embed .x-embed-host { width: 100%; }
+.detail-embed .twitter-tweet { margin: 0 auto !important; }
 
 .detail-tools, .highlight-controls { display: flex; align-items: center; gap: 12px; }
 .highlight-controls { flex-wrap: wrap; }

@@ -46,7 +46,8 @@ const labels = {
   missingQuote: 'Enter a quotation and its source.',
   invalidUrl: 'Use a link that starts with https:// or http://.',
   storageFull: 'Browser storage is full. Use a smaller image.',
-  entryFailed: 'The quotation or image could not be saved.'
+  entryFailed: 'The quotation or image could not be saved.',
+  viewOnX: 'View post on X'
 };
 
 const key = 'yeobaek.entries.v1';
@@ -106,6 +107,7 @@ const search = document.querySelector('#search');
 const count = document.querySelector('#count');
 const detail = document.querySelector('#detail');
 const details = document.querySelector('#detail-body');
+const detailEmbed = document.querySelector('#detail-embed');
 const editor = document.querySelector('#editor');
 const form = document.querySelector('#entry-form');
 const error = document.querySelector('#form-error');
@@ -449,6 +451,66 @@ function loadIndexHighlights() {
   return indexHighlightRequest;
 }
 
+const xStatusPattern = /^https:\/\/(?:x\.com|twitter\.com)\/[A-Za-z0-9_]{1,15}\/status\/([0-9]+)$/;
+let xWidgetsPromise;
+
+function loadXWidgets() {
+  if (window.twttr?.widgets?.createTweet) return Promise.resolve(window.twttr.widgets);
+
+  xWidgetsPromise ??= new Promise((resolve, reject) => {
+    const script = document.createElement('script');
+    script.src = 'https://platform.twitter.com/widgets.js';
+    script.async = true;
+
+    script.onload = () => {
+      if (window.twttr?.ready) {
+        window.twttr.ready(twttr => resolve(twttr.widgets));
+      } else if (window.twttr?.widgets?.createTweet) {
+        resolve(window.twttr.widgets);
+      } else {
+        xWidgetsPromise = undefined;
+        reject(new Error('X widgets unavailable'));
+      }
+    };
+
+    script.onerror = () => {
+      xWidgetsPromise = undefined;
+      reject(new Error('Failed to load X widgets'));
+    };
+
+    document.head.append(script);
+  });
+
+  return xWidgetsPromise;
+}
+
+async function renderEmbed(entry, screen) {
+  const match = entry.embed?.match(xStatusPattern);
+  detailEmbed.replaceChildren();
+  detailEmbed.hidden = !match;
+
+  if (!match) return;
+
+  const tweetId = match[1];
+  const host = node('div', 'x-embed-host');
+  const fallback = sourceLink(message('viewOnX'), entry.embed);
+  detailEmbed.append(host, fallback);
+
+  try {
+    const widgets = await loadXWidgets();
+
+    if (currentReading !== screen || !detail.open) return;
+
+    const frame = await widgets.createTweet(tweetId, host, { dnt: true, align: 'center', theme: 'light' });
+
+    if (currentReading !== screen || !detail.open) return;
+
+    if (frame) fallback.remove();
+  } catch {
+    // Keep the direct link to X when third-party embeds are blocked.
+  }
+}
+
 async function show(entry) {
   const screen = { entry, card: articleId(entry) };
   currentReading = screen;
@@ -461,6 +523,7 @@ async function show(entry) {
   renderDetail(entry);
   detail.showModal();
   detail.scrollTop = 0;
+  void renderEmbed(entry, screen);
 
   if (!screen.card) return;
 
@@ -688,6 +751,11 @@ search.addEventListener('input', render);
 for (const dialog of [detail, editor]) {
   dialog.querySelector('.close').addEventListener('click', () => dialog.close());
 }
+
+detail.addEventListener('close', () => {
+  detailEmbed.replaceChildren();
+  detailEmbed.hidden = true;
+});
 
 addQuotation.addEventListener('click', async () => {
   try {

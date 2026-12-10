@@ -80,6 +80,7 @@ order: 24
 | `coverEditionUrl` | 도서 권장 | `coverEdition`에 연결할 검증된 판본·스캔 페이지 `https://` URL. |
 | `meta` / `metaEn` | 권장 | 연도·장·절·쪽수·번역 정보. 상세 모달에는 `metaEn ?? meta`가 `authorEn`과 ` · `로 이어져 링크 텍스트로 표시됨. |
 | `url` | 권장 | 원문 출처 대표 `https://` URL. 가능하면 PDF `#page=N`이나 텍스트 프래그먼트 `#:~:text=...`로 정확한 위치를 가리킴. |
+| `embed` | 선택 | X(Twitter) 게시물 공식 임베드용 `https://x.com/<handle>/status/<id>` URL. 설정 시 상세 모달 하단에 `platform.twitter.com/widgets.js` 기반 공식 임베드(영상 재생 포함)가 표시됨. |
 | `order` | 필수 | 정수. 새 카드는 기존 최댓값 `+ 1`. |
 | `resetHighlights` | 선택 | `{"english-0":"...","korean-0":"..."}`. 편집 UI에서 `Reset to default`를 눌렀을 때 복원할 기본 하이라이트. |
 

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 560" role="img">
+  <title>Javier Milei (@JMilei) X video post: VIVA LA LIBERTAD CARAJO</title>
+  <defs>
+    <filter id="panel-shadow" x="-20%" y="-20%" width="145%" height="155%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+  <rect width="980" height="560" fill="#e3e0d4"/>
+  <rect x="305" y="70" width="380" height="444" fill="#6f6a60" opacity=".36" filter="url(#panel-shadow)"/>
+  <rect x="300" y="58" width="380" height="444" fill="#ededf1"/>
+  <text x="325" y="102" fill="#232328" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" letter-spacing="1.2">X / VIDEO POST</text>
+  <line x1="325" y1="120" x2="655" y2="120" stroke="#45454c" stroke-width="1.5"/>
+  <text x="325" y="162" fill="#1b1b1f" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="700">Javier Milei</text>
+  <text x="488" y="162" fill="#3a3a42" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="19">@JMilei</text>
+  <text x="325" y="236" fill="#18181c" font-family="Georgia, 'Times New Roman', Times, serif" font-size="30" font-weight="400" letter-spacing="0.4">VIVA LA LIBERTAD</text>
+  <text x="325" y="278" fill="#18181c" font-family="Georgia, 'Times New Roman', Times, serif" font-size="30" font-weight="400" letter-spacing="0.4">CARAJO</text>
+  <rect x="325" y="324" width="330" height="46" fill="#e4e4e9" stroke="#45454c" stroke-width="1"/>
+  <polygon points="344,339 344,355 357,347" fill="#18181c"/>
+  <text x="370" y="352" fill="#232328" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" letter-spacing="0.6">VIDEO · 01:02 · BCRA HALL</text>
+  <line x1="325" y1="418" x2="655" y2="418" stroke="#6c6c74" stroke-width="1"/>
+  <text x="325" y="458" fill="#2f2f36" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" letter-spacing="0.8">DEC 9, 2026 · 22:29 UTC</text>
+</svg>
