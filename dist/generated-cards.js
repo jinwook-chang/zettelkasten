@@ -719,24 +719,25 @@ export const initial = [
     "author": "하비에르 밀레이",
     "source": "X · @JMilei",
     "cover": "X / @JMilei",
-    "image": "img/milei-bcra-plaque.svg",
-    "meta": "영상 게시물 · 2026년 12월 10일 07:29 (한국 시간) · 아르헨티나 중앙은행(BCRA) 구 정관 현판 철거",
-    "url": "https://x.com/JMilei/status/2130792042275995883",
-    "embed": "https://x.com/JMilei/status/2130792042275995883",
+    "image": "img/milei-bcra-plaque.webp",
+    "meta": "사진 게시물 · 2026년 12월 10일 10:40 (한국 시간) · 아르헨티나 중앙은행(BCRA) 구 정관 현판 철거",
+    "url": "https://x.com/JMilei",
     "titleEn": "X · @JMilei",
     "authorEn": "Javier Milei",
-    "metaEn": "Video post · December 10, 2026, 07:29 KST · BCRA plaque removal",
+    "metaEn": "Photo post · December 10, 2026, 10:40 KST · BCRA plaque removal",
     "order": 24,
-    "markdown": "cards/milei-viva-la-libertad-carajo-bcra.md",
+    "markdown": "cards/milei-bcra-era-of-stability.md",
     "quotes": [
       {
-        "text": "VIVA LA LIBERTAD CARAJO",
-        "excerpt": "**VIVA LA LIBERTAD CARAJO**",
-        "reference": "https://x.com/JMilei/status/2130792042275995883",
+        "text": "A new era begins in Argentina. The era of stability.",
+        "excerpt": "Historic moment.\n\nTogether with two former presidents of the BCRA and the current president, we are repealing the hyperinflationary charter. **A new era begins in Argentina. The era of stability.**\n\nVLLC!",
+        "reference": "https://x.com/JMilei",
         "translation": [
-          "**자유 만세, 젠장!**"
+          "역사적인 순간",
+          "BCRA의 전직 총재 두 명과 현직 총재와 함께 초극단적 하이퍼인플레이션을 초래한 정관을 폐지하고 있습니다. **아르헨티나에 새로운 시대가 시작됩니다. 안정성의 시대입니다.**",
+          "VLLC!"
         ],
-        "note": "2026년 12월 9일(현지 시각) 아르헨티나 중앙은행(BCRA) 본관 로비에서 2012년 구 정관 현판을 끌어내린 뒤 올린 1분 2초 영상 게시물."
+        "note": "2026년 12월 10일 오전 10:40(한국 시간) `@JMilei` 게시물. 사진은 아르헨티나 중앙은행(BCRA) 전직 총재 두 명(페데리코 스투르세네게르, 루이스 카푸토) 및 현직 총재(산티아고 바우실리)와 함께 2012년 구 정관 현판을 철거하는 장면."
       }
     ]
   }
