@@ -47,7 +47,8 @@ const labels = {
   invalidUrl: 'Use a link that starts with https:// or http://.',
   storageFull: 'Browser storage is full. Use a smaller image.',
   entryFailed: 'The quotation or image could not be saved.',
-  viewOnX: 'View post on X'
+  viewOnX: 'View post on X',
+  watchOnYouTube: 'Watch video on YouTube'
 };
 
 const key = 'yeobaek.entries.v1';
@@ -452,6 +453,7 @@ function loadIndexHighlights() {
 }
 
 const xStatusPattern = /^https:\/\/(?:x\.com|twitter\.com)\/[A-Za-z0-9_]{1,15}\/status\/([0-9]+)$/;
+const youtubePattern = /^https:\/\/(?:(?:www\.)?youtube\.com\/watch\?v=|youtu\.be\/|www\.youtube(?:-nocookie)?\.com\/embed\/)([A-Za-z0-9_-]{11})(?:[?&].*)?$/;
 let xWidgetsPromise;
 
 function loadXWidgets() {
@@ -485,13 +487,29 @@ function loadXWidgets() {
 }
 
 async function renderEmbed(entry, screen) {
-  const match = entry.embed?.match(xStatusPattern);
+  const xMatch = entry.embed?.match(xStatusPattern);
+  const youtubeMatch = entry.embed?.match(youtubePattern);
   detailEmbed.replaceChildren();
-  detailEmbed.hidden = !match;
+  detailEmbed.hidden = !xMatch && !youtubeMatch;
 
-  if (!match) return;
+  if (youtubeMatch) {
+    const host = node('div', 'video-embed-host');
+    const frame = node('iframe', 'video-embed-frame');
+    frame.src = `https://www.youtube-nocookie.com/embed/${youtubeMatch[1]}?rel=0`;
+    frame.title = sourceTitle(entry);
+    frame.loading = 'lazy';
+    frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    frame.referrerPolicy = 'strict-origin-when-cross-origin';
+    frame.allowFullscreen = true;
+    host.append(frame);
+    detailEmbed.append(host, sourceLink(message('watchOnYouTube'), entry.embed));
 
-  const tweetId = match[1];
+    return;
+  }
+
+  if (!xMatch) return;
+
+  const tweetId = xMatch[1];
   const host = node('div', 'x-embed-host');
   const fallback = sourceLink(message('viewOnX'), entry.embed);
   detailEmbed.append(host, fallback);
