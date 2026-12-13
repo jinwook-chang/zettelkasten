@@ -47,9 +47,9 @@ order: 25
 
 ## 인용문
 
-> Today, we celebrate the first glorious anniversary of the Information Purification Directives. We have created, for the first time in all history, a garden of pure ideology—where each worker may bloom, secure from the pests of any contradictory thoughts. Our Unification of Thoughts is more powerful a weapon than any fleet or army on Earth. We are one people, with one will, one resolve, one cause. Our enemies shall talk themselves to death, and we will bury them with their own confusion. We shall prevail!
+> Today, we celebrate the first glorious anniversary of the Information Purification Directives. We have created, for the first time in all history, a garden of pure ideology—**where each worker may bloom, secure from the pests of any contradictory thoughts.** Our Unification of Thoughts is more powerful a weapon than any fleet or army on Earth. We are one people, with one will, one resolve, one cause. Our enemies shall talk themselves to death, and we will bury them with their own confusion. We shall prevail!
 >
-> **On January 24th, Apple Computer will introduce Macintosh. And you’ll see why 1984 won’t be like “1984”.**
+> On January 24th, Apple Computer will introduce Macintosh. And you’ll see why 1984 won’t be like “1984”.
 
 [이 대목 원문](https://en.wikipedia.org/wiki/1984_%28advertisement%29#:~:text=Today%2C%20we%20celebrate%20the%20first%20glorious%20anniversary)
 
