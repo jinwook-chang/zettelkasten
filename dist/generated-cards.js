@@ -315,7 +315,7 @@ export const initial = [
         "text": "In context: Capitalism is the outer limit of other social orders, yet there is no fixed boundary that stops its own expansion from outside. The limit comes from within: it is capital itself. Capitalism keeps going by shifting that limit and recreating it on a larger scale.",
         "reference": "https://files.libcom.org/files/Anti-Oedipus.pdf#page=253",
         "translation": [
-          "문맥을 풀어 옮기면, 자본주의는 다른 사회 질서의 외적 한계로 작용한다. 하지만 자본주의의 팽창을 바깥에서 멈추게 하는 고정된 경계는 없다. 그 한계는 안에 있다. 바로 자본 그 자체다. 자본주의는 이 한계를 없애는 대신, 한계가 드러나는 지점을 계속 옮기고 더 큰 규모에서 같은 한계를 만들어 내며 지속된다."
+          "문맥을 풀어 옮기면, 자본주의는 다른 사회 질서의 외적 한계로 작용한다. 하지만 **자본주의의 팽창을 바깥에서 멈추게 하는 고정된 경계는 없다. 그 한계는 안에 있다. 바로 자본 그 자체다. 자본주의는 이 한계를 없애는 대신, 한계가 드러나는 지점을 계속 옮기고 더 큰 규모에서 같은 한계를 만들어 내며 지속된다.**"
         ],
         "note": "『안티 오이디푸스』 영어판 230–231쪽. 앞뒤 논지를 함께 읽을 수 있도록 영어와 한국어 모두 문맥을 풀어 옮겼다."
       }
@@ -776,12 +776,12 @@ export const initial = [
         "note": "1968년 5월 파리 오데옹 로트루 거리(Rue Rotrou) 벽에 적힌 프랑스어 원문은 “Cours, camarade, le vieux monde est derrière toi !”이다. 16년 뒤 애플 매킨토시 〈1984〉 광고에서 사상경찰의 추격을 등지고 해머를 든 채 빅브라더의 스크린을 향해 전력 질주하는 여성 주자의 이미지는, 낡은 세계를 뒤로하고 달려 나가는 68혁명의 반순응주의적 구호를 개인용 컴퓨터의 해방 서사로 되살려 낸다."
       },
       {
-        "text": "On January 24th, Apple Computer will introduce Macintosh. And you’ll see why 1984 won’t be like “1984”.",
-        "excerpt": "Today, we celebrate the first glorious anniversary of the Information Purification Directives. We have created, for the first time in all history, a garden of pure ideology—where each worker may bloom, secure from the pests of any contradictory thoughts. Our Unification of Thoughts is more powerful a weapon than any fleet or army on Earth. We are one people, with one will, one resolve, one cause. Our enemies shall talk themselves to death, and we will bury them with their own confusion. We shall prevail!\n\n**On January 24th, Apple Computer will introduce Macintosh. And you’ll see why 1984 won’t be like “1984”.**",
+        "text": "where each worker may bloom, secure from the pests of any contradictory thoughts.",
+        "excerpt": "Today, we celebrate the first glorious anniversary of the Information Purification Directives. We have created, for the first time in all history, a garden of pure ideology—**where each worker may bloom, secure from the pests of any contradictory thoughts.** Our Unification of Thoughts is more powerful a weapon than any fleet or army on Earth. We are one people, with one will, one resolve, one cause. Our enemies shall talk themselves to death, and we will bury them with their own confusion. We shall prevail!\n\nOn January 24th, Apple Computer will introduce Macintosh. And you’ll see why 1984 won’t be like “1984”.",
         "reference": "https://en.wikipedia.org/wiki/1984_%28advertisement%29#:~:text=Today%2C%20we%20celebrate%20the%20first%20glorious%20anniversary",
         "translation": [
-          "오늘 우리는 ‘정보 정화 지침’의 첫 번째 영광스러운 기념일을 축하합니다. 우리는 역사상 처음으로 순수한 이데올로기의 정원을 창조했습니다—그곳에서는 모든 노동자가 어떠한 모순된 사상의 해충으로부터도 안전하게 꽃피울 수 있습니다. 우리의 ‘사상 통일’은 지구상의 어떤 함대나 군대보다도 강력한 무기입니다. 우리는 하나의 의지, 하나의 결의, 하나의 대의를 지닌 하나의 민족입니다. 우리의 적들은 스스로 떠들어 대다 자멸할 것이며, 우리는 그들을 그들 자신의 혼란 속에 묻어 버릴 것입니다. 우리는 승리할 것입니다!",
-          "**1월 24일, 애플 컴퓨터가 매킨토시를 선보입니다. 그러면 왜 1984년이 《1984》와 같지 않은지 알게 될 것입니다.**"
+          "오늘 우리는 ‘정보 정화 지침’의 첫 번째 영광스러운 기념일을 축하합니다. 우리는 역사상 처음으로 순수한 이데올로기의 정원을 창조했습니다—그곳에서는 **모든 노동자가 어떠한 모순된 사상의 해충으로부터도 안전하게 꽃피울 수 있습니다.** 우리의 ‘사상 통일’은 지구상의 어떤 함대나 군대보다도 강력한 무기입니다. 우리는 하나의 의지, 하나의 결의, 하나의 대의를 지닌 하나의 민족입니다. 우리의 적들은 스스로 떠들어 대다 자멸할 것이며, 우리는 그들을 그들 자신의 혼란 속에 묻어 버릴 것입니다. 우리는 승리할 것입니다!",
+          "1월 24일, 애플 컴퓨터가 매킨토시를 선보입니다. 그러면 왜 1984년이 《1984》와 같지 않은지 알게 될 것입니다."
         ]
       }
     ]
@@ -812,6 +812,45 @@ export const initial = [
           "그러나 그에 상응하여 안정성과 임금 차원에서는 앞선 시기의 다양한 성과들이 되돌려졌다. 직접적으로가 아니라, 1960년대의 표준 규범이었던 기존의 전일제 정규직 계약보다 훨씬 덜 감독되고 보호 기능도 약한 새로운 메커니즘을 통해서였다. 자율성은 안정성과 맞교환되었고, 이는 자유보다 안정성에 훨씬 더 큰 관심을 두었던 **이전의 정신과 달리 이동성과 적응력의 미덕을 찬양하는 자본주의의 새로운 정신으로 가는 길을 열었다.**",
           "자본주의가 작동시킨 이러한 이동은 사회적 비판에 대응해 점진적으로 구축되어 온 제약들에서 벗어나게 해 주었으며, 다른 비판 조류에서 나온 요구들을 충족하는 것처럼 보였기 때문에 대규모 저항을 불러일으키지 않고도 가능했다."
         ]
+      }
+    ]
+  },
+  {
+    "registeredOn": "2026-12-17",
+    "kind": "book",
+    "author": "나관중",
+    "source": "삼국지연의",
+    "cover": "The Romance of the Three Kingdoms",
+    "image": "img/luo-guanzhong-three-kingdoms-studio.svg",
+    "coverEdition": "The Romance of the Three Kingdoms · Penguin Classics paperback cover",
+    "coverEditionUrl": "https://www.penguinrandomhouse.com/books/570087/the-romance-of-the-three-kingdoms-by-luo-guanzhong-translated-by-martin-palmer/",
+    "meta": "제21회 청매자주론영웅(靑梅煮酒論英雄) · C. H. 브루잇-테일러 영역판(1925)",
+    "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E6%BC%94%E7%BE%A9/%E7%AC%AC021%E5%9B%9E",
+    "titleKo": "삼국지연의 · 청매자주론영웅 (영웅은 영웅을 알아보는 법)",
+    "titleEn": "The Romance of the Three Kingdoms",
+    "authorEn": "Luo Guanzhong",
+    "metaEn": "Ch. 21: Cao Cao Discusses Heroes over Warmed Wine · Trans. C. H. Brewitt-Taylor (1925)",
+    "order": 27,
+    "markdown": "cards/luo-guanzhong-three-kingdoms.md",
+    "quotes": [
+      {
+        "text": "“The only heroes in the world are you and I.”",
+        "excerpt": "“What about Zhang Xiu, Zhang Lu, Han Sui, and all those leaders?”\n\nCao Cao clapped his hands and laughed very loudly, saying, “Paltry people like them are not worth mentioning.”\n\n“With these exceptions I really know none.”\n\n“Now heroes are the ones who cherish lofty designs in their bosoms and have plans to achieve them. They have all-embracing schemes, and the whole world is at their mercy.”\n\n“Who is such a person?” said Liu Bei.\n\nCao Cao pointed his finger first at his guest and then at himself, saying, **“The only heroes in the world are you and I.”**\n\nLiu Bei gasped, and the spoon and chopsticks rattled to the floor. Now just at that moment the storm burst with a tremendous peal of thunder and rush of rain.\n\nLiu Bei stooped down to recover the fallen articles, saying, “What a shock! And it was quite close.”\n\n“What! Are you afraid of thunder?” said Cao Cao.\n\nLiu Bei replied, “Even Confucius paled at a sudden peal of thunder or fierce gust of wind. Why should one not fear?”\n\nThus he glossed over the real fact, that it was the words he had heard that had so startled him.",
+        "reference": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E6%BC%94%E7%BE%A9/%E7%AC%AC021%E5%9B%9E#:~:text=%E4%BB%8A%E5%A4%A9%E4%B8%8B%E8%8B%B1%E9%9B%84",
+        "translation": [
+          "“그렇다면 장수, 장로, 한수 같은 무리는 모두 어떻습니까?”",
+          "조조는 손뼉을 치며 크게 웃고 말했다. “그런 보잘것없는 소인배들이야 어찌 입에 올릴 가치나 있겠소!”",
+          "“이들 말고는 저 유비가 정말 아는 사람이 없습니다.”",
+          "“무릇 영웅이란 가슴에 큰 뜻을 품고 뱃속에 뛰어난 지략을 감추었으며, 우주를 아우르는 기틀과 천지를 삼키고 토해 낼 만한 기개를 지닌 자라오.”",
+          "유비가 물었다. “누가 그에 해당하겠습니까?”",
+          "조조는 손가락으로 먼저 유비를 가리키고, 이어 자기 자신을 가리키며 말했다. **“오늘날 천하의 영웅은 오직 그대와 나 조조뿐이오.”**",
+          "유비는 그 말을 듣고 깜짝 놀라 손에 쥐고 있던 숟가락과 젓가락을 자신도 모르게 바닥에 떨어뜨리고 말았다. 마침 그때 하늘에서 비가 쏟아지려 하며 요란한 천둥소리가 크게 울렸다.",
+          "유비는 침착하게 몸을 숙여 수저를 주우며 말했다. “천둥의 위세가 이토록 대단할 줄이야.”",
+          "조조가 웃으며 물었다. “대장부도 천둥을 두려워하시오?”",
+          "유비가 대답했다. “성인 공자께서도 갑자기 천둥이 치고 사나운 바람이 불면 반드시 안색을 고치셨거늘, 어찌 두려워하지 않을 수 있겠습니까?”",
+          "그리하여 유비는 그 말에 놀라 수저를 떨어뜨린 진짜 까닭을 교묘히 감추어 넘겼다."
+        ],
+        "note": "《삼국지연의》 제21회 〈조조가 술을 데워 영웅을 논하다(曹操煮酒論英雄)〉의 절정으로, 한문 원문은 “今天下英雄，惟使君與操耳”이다. 정사 《삼국지》 〈촉서·선주전〉의 기록에 뿌리를 두고 있으며, 텃밭을 가꾸며 뜻을 숨기던 유비의 진면목을 조조가 단번에 꿰뚫어 본 이 장면은 한국어권에서 ‘영웅은 영웅을 알아보는 법’(英雄識英雄)을 대표하는 고사로 널리 회자된다."
       }
     ]
   }
