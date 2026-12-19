@@ -26,9 +26,13 @@ order: 28
 >
 > Finally, they labour everywhere for the union and agreement of the democratic parties of all countries.
 >
-> The Communists disdain to conceal their views and aims. They openly declare that their ends can be attained only by the forcible overthrow of all existing social conditions. Let the ruling classes tremble at a Communistic revolution. **The proletarians have nothing to lose but their chains. They have a world to win.**
+> The Communists disdain to conceal their views and aims. They openly declare that their ends can be attained only by the forcible overthrow of all existing social conditions. Let the ruling classes tremble at a Communistic revolution. **The proletarians have nothing to lose but their chains. They have a world to win. Working Men of All Countries, Unite!**
 
 [이 대목 원문](https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch04.htm#:~:text=The%20proletarians%20have%20nothing%20to%20lose%20but%20their%20chains)
+
+### 번역 · 주석
+
+1848년 2월 런던에서 출간된 독일어 초판의 마지막 구절은 “Die Proletarier haben nichts in ihr zu verlieren als ihre Ketten. Sie haben eine Welt zu gewinnen. Proletarier aller Länder, vereinigt euch!”이다. 엥겔스가 직접 감수한 새뮤얼 무어(Samuel Moore)의 1888년 공식 영어 번역판에서는 마지막 문장을 “Working Men of All Countries, Unite!”로 옮겼으며, 한국어권에서는 흔히 ‘만국의 노동자여, 단결하라!’로 널리 알려져 있다.
 
 ### 한국어 번역
 
@@ -38,22 +42,4 @@ order: 28
 
 끝으로 그들은 어디에서나 모든 나라 민주주의 정당들의 단합과 협력을 위해 힘쓴다.
 
-공산주의자들은 자신들의 견해와 목적을 숨기는 것을 경멸한다. 그들은 현존하는 모든 사회 조건을 폭력적으로 전복함으로써만 자신들의 목적을 달성할 수 있다고 공개적으로 선언한다. 지배계급들은 공산주의 혁명 앞에서 떨라. **프롤레타리아가 잃을 것은 쇠사슬뿐이요, 얻을 것은 온 세계이다.**
-
-## 인용문
-
-> The Communists disdain to conceal their views and aims. They openly declare that their ends can be attained only by the forcible overthrow of all existing social conditions. Let the ruling classes tremble at a Communistic revolution. The proletarians have nothing to lose but their chains. They have a world to win.
->
-> **Working Men of All Countries, Unite!**
-
-[이 대목 원문](https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch04.htm#:~:text=Working%20Men%20of%20All%20Countries%2C%20Unite!)
-
-### 번역 · 주석
-
-1848년 2월 런던에서 출간된 독일어 초판의 마지막 구절은 “Proletarier aller Länder, vereinigt euch!”(모든 나라의 프롤레타리아여, 단결하라!)이다. 엥겔스가 직접 감수한 새뮤얼 무어(Samuel Moore)의 1888년 공식 영어 번역판에서는 이를 “Working Men of All Countries, Unite!”로 옮겼으며, 한국어권에서는 흔히 ‘만국의 노동자여, 단결하라!’로 널리 알려져 있다.
-
-### 한국어 번역
-
-공산주의자들은 자신들의 견해와 목적을 숨기는 것을 경멸한다. 그들은 현존하는 모든 사회 조건을 폭력적으로 전복함으로써만 자신들의 목적을 달성할 수 있다고 공개적으로 선언한다. 지배계급들은 공산주의 혁명 앞에서 떨라. 프롤레타리아가 잃을 것은 쇠사슬뿐이요, 얻을 것은 온 세계이다.
-
-**만국의 노동자여, 단결하라!**
+공산주의자들은 자신들의 견해와 목적을 숨기는 것을 경멸한다. 그들은 현존하는 모든 사회 조건을 폭력적으로 전복함으로써만 자신들의 목적을 달성할 수 있다고 공개적으로 선언한다. 지배계급들은 공산주의 혁명 앞에서 떨라. **프롤레타리아가 잃을 것은 쇠사슬뿐이요, 얻을 것은 온 세계이다. 만국의 노동자여, 단결하라!**
