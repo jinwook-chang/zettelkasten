@@ -19,9 +19,9 @@ order: 13
 
 ## 인용문
 
-> Hayek treats explanation as a kind of classification. To explain a system in detail, an explaining apparatus has to distinguish the possible states and relations that matter to the system’s operation. His argument is that a classifier capable of doing that must have a structure more complex than the object it classifies.
+> Hayek treats explanation as a kind of classification. To explain a system in detail, an explaining apparatus has to distinguish the possible states and relations that matter to the system’s operation. **His argument is that a classifier capable of doing that must have a structure more complex than the object it classifies.**
 >
-> Applied to the mind, the argument gives a limit: **the human mind cannot give a complete explanation of its own detailed operations**. An apparatus with the necessary complexity would have to exceed the complexity of the mind being explained. Hayek still leaves room for explaining the principle by which the mind works, even where a complete account of particular operations is out of reach.
+> Applied to the mind, the argument gives a limit: the human mind cannot give a complete explanation of its own detailed operations. An apparatus with the necessary complexity would have to exceed the complexity of the mind being explained. Hayek still leaves room for explaining the principle by which the mind works, even where a complete account of particular operations is out of reach.
 
 [이 대목 원문](https://press.uchicago.edu/ucp/books/book/chicago/S/bo8930377.html)
 
