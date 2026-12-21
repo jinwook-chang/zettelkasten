@@ -7,13 +7,12 @@ cover: "There Is No Alternative"
 image: "img/margaret-thatcher-tina.webp"
 coverEdition: "1980 Conservative Party Conference broadcast still (Brighton, Oct 10, 1980)"
 coverEditionUrl: "https://www.margaretthatcher.org/document/104368"
-meta: "1980년 5월 21일 보수당 여성대회 연설 · 1980년 10월 10일 전당대회 영상 임베드 · 원문 발췌"
+meta: "1980년 5월 21일 보수당 여성대회 연설 · 원문 발췌"
 url: "https://www.margaretthatcher.org/document/104368"
-embed: "https://www.youtube.com/watch?v=rQ-M0KEFm9I"
 titleKo: "마거릿 대처 — 대안은 없다 (There Is No Alternative)"
 titleEn: "Speech to Conservative Women’s Conference (TINA)"
 authorEn: "Margaret Thatcher"
-metaEn: "May 21, 1980 · Speech to Conservative Women’s Conference · Oct 10, 1980 Conference Clip Embed"
+metaEn: "May 21, 1980 · Speech to Conservative Women’s Conference · Original excerpt"
 order: 30
 resetHighlights: {"english-0":"What’s the alternative? To go on as we were before? All that leads to is higher spending. And that means more taxes, more borrowing, higher interest rates more inflation, more unemployment.","korean-0":"대안이 무엇인가? 예전처럼 계속 가는 것인가? 그 길이 이끄는 곳은 오직 지출 증가뿐이다. 그리고 그것은 더 많은 세금, 더 많은 차입, 더 높은 금리, 더 심한 인플레이션, 더 많은 실업을 뜻한다."}
 ---
@@ -32,7 +31,7 @@ resetHighlights: {"english-0":"What’s the alternative? To go on as we were bef
 
 ### 번역 · 주석
 
-인용 원문은 1980년 5월 21일 런던 페스티벌 홀 보수당 여성대회 연설(*Speech to Conservative Women’s Conference*) 공식 녹취록 기준이다(같은 연설 앞부분에서도 *"Yet I believe people accept there’s no real alternative."*라고 말하며 TINA 슬로건이 정착했다). 5월 21일 연설의 단독 YouTube 영상이 확인되지 않아, 임베드는 같은 해 10월 10일 브라이튼 보수당 전당대회에서 정책 유턴 요구를 거부한 대표 클립(*“You turn if you want to. The lady’s not for turning.”*)을 연결했다.
+인용 원문은 1980년 5월 21일 런던 페스티벌 홀 보수당 여성대회 연설(*Speech to Conservative Women’s Conference*) 공식 녹취록 기준이다. 같은 연설 앞부분에서도 *"Yet I believe people accept there’s no real alternative."*라고 말하며 TINA(*There Is No Alternative*) 슬로건이 정착했다.
 
 ### 한국어 번역
 
