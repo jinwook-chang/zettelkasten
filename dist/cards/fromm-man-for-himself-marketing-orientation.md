@@ -4,8 +4,9 @@ kind: "book"
 author: "에리히 프롬"
 source: "자기를 위한 인간"
 cover: "Man for Himself"
-coverEdition: "Rinehart & Company, 1947 · Internet Archive / Digital Library of India 스캔"
-coverEditionUrl: "https://archive.org/details/dli.ernet.234308"
+image: "img/fromm-man-for-himself-studio.webp"
+coverEdition: "Rinehart & Company 재킷 (1959년 인쇄본) · Internet Archive 스캔"
+coverEditionUrl: "https://archive.org/details/manforhimself0000eric_n3y2"
 meta: "1947 · 제3장 〈인간의 본성과 성격〉 (d) 시장적 성격 · pp. 68–71 · 원문 발췌"
 url: "https://archive.org/details/dli.ernet.234308"
 titleEn: "Man for Himself: An Inquiry into the Psychology of Ethics"
@@ -37,3 +38,21 @@ order: 31
 성공하려면 주어진 일을 수행할 기술과 장비를 갖추는 것만으로는 충분치 않고, 많은 경쟁자 속에서 자기 인격을 “내세울” 수 있어야 한다는 사실이 자기 자신에 대한 태도를 형성한다. 생계를 꾸리는 데 자신이 아는 것과 할 수 있는 것에만 의존해도 충분하다면, 자존감은 자기 능력, 곧 사용가치에 비례할 것이다. 그러나 성공이 대체로 자기 인격을 어떻게 파느냐에 달려 있기에, **사람은 자신을 상품으로, 더 정확히는 파는 사람이자 팔려야 할 상품으로 동시에 경험한다**. 사람은 자기 삶과 행복이 아니라 팔릴 만한 존재가 되는 데 관심을 쏟는다. 이 느낌은 진열대 위의 핸드백이 느끼고 생각할 수 있다면 갖게 될 느낌에 비길 만하다. 핸드백 하나하나는 고객을 끌기 위해 가능한 한 “매력적”으로 보이려 하고, 경쟁 상대보다 비싼 값을 받기 위해 가능한 한 값비싸 보이려 할 것이다. 가장 비싼 값에 팔린 핸드백은 가장 “값진” 것이 되었다는 뜻이므로 우쭐해할 것이고, 팔리지 않은 핸드백은 슬퍼하며 자신이 무가치하다고 확신할 것이다.
 
 핸드백처럼 사람도 인격 시장에서 유행을 따라야 하고, 유행을 따르려면 어떤 인격이 가장 수요가 많은지 알아야 한다. 이 지식은 유치원에서 대학에 이르는 교육의 전 과정에 걸쳐 일반적인 방식으로 전달되고, 가정에 의해 뒷받침된다.
+
+## 인용문
+
+> Since modern man experiences himself both as the seller and as the commodity to be sold on the market, his self-esteem depends on conditions beyond his control. If he is “successful,” he is valuable; if he is not, he is worthless. The degree of insecurity which results from this orientation can hardly be overestimated. If one feels that one’s own value is not constituted primarily by the human qualities one possesses, but by one’s success on a competitive market with ever-changing conditions, one’s self-esteem is bound to be shaky and in constant need of confirmation by others. Hence one is driven to strive relentlessly for success, and any setback is a severe threat to one’s self-esteem; helplessness, insecurity, and inferiority feelings are the result. If the vicissitudes of the market are the judges of one’s value, the sense of dignity and pride is destroyed.
+>
+> But the problem is not only that of self-evaluation and self-esteem but of one’s experience of oneself as an independent entity, of one’s identity with oneself. As we shall see later, the mature and productive individual derives his feeling of identity from the experience of himself as the agent who is one with his powers; this feeling of self can be briefly expressed as meaning “I am what I do.” In the marketing orientation man encounters his own powers as commodities alienated from him. He is not one with them but they are masked from him because what matters is not his self-realization in the process of using them but his success in the process of selling them. Both his powers and what they create become estranged, something different from himself, something for others to judge and to use; thus his feeling of identity becomes as shaky as his self-esteem; it is constituted by the sum total of roles one can play: **“I am as you desire me.”**
+>
+> Ibsen has expressed this state of selfhood in Peer Gynt: Peer Gynt tries to discover his self and he finds that he is like an onion—one layer after the other can be peeled off and there is no core to be found.
+
+[이 대목 원문](https://archive.org/details/dli.ernet.234308)
+
+### 한국어 번역
+
+현대인은 자신을 시장에서 파는 사람이자 팔려야 할 상품으로 동시에 경험하므로, 그의 자존감은 자기 통제 밖의 조건에 달려 있다. “성공”하면 값어치가 있고, 그렇지 못하면 무가치하다. 이런 지향에서 비롯되는 불안정의 정도는 아무리 과대평가해도 지나치지 않다. 자기 가치가 가진 인간적 자질에서 주로 나오는 것이 아니라 조건이 끊임없이 변하는 경쟁 시장에서의 성공에서 나온다고 느낀다면, 자존감은 흔들릴 수밖에 없고 타인의 확인을 끊임없이 필요로 하게 된다. 그래서 사람은 쉬지 않고 성공을 향해 내몰리며, 어떤 좌절도 자존감에 대한 심각한 위협이 된다. 그 결과는 무력감, 불안정, 열등감이다. 시장의 부침이 자기 가치의 심판자라면 존엄과 자부심은 파괴된다.
+
+그러나 문제는 자기평가와 자존감만이 아니라, 자신을 독립된 존재로 경험하는 것, 곧 자기 자신과의 동일성에 있다. 뒤에서 보겠지만, 성숙하고 생산적인 개인은 자신의 힘들과 하나가 된 행위자로서 자신을 경험하는 데서 정체성의 감정을 얻는다. 이 자기감은 간단히 “나는 내가 하는 것이다”라고 표현할 수 있다. 시장적 지향에서 인간은 자기 자신의 힘을 자신에게서 소외된 상품으로 마주한다. 그는 그 힘들과 하나가 아니며, 오히려 그것들은 그에게 가려진다. 중요한 것은 힘을 사용하는 과정에서의 자기실현이 아니라 그것을 파는 과정에서의 성공이기 때문이다. 그의 힘도 그것이 만들어 내는 것도 낯선 것, 곧 타인이 판단하고 사용할 어떤 것이 된다. 그리하여 그의 정체성 감정도 자존감만큼 흔들리게 되고, 그것은 자신이 연기할 수 있는 역할들의 총합으로 구성된다. **“나는 당신이 원하는 대로의 나다.”**
+
+입센은 《페르 귄트》에서 이런 자아의 상태를 표현했다. 페르 귄트는 자기 자아를 찾으려 하지만, 자신이 양파와 같아서 한 겹씩 벗겨낼 수 있을 뿐 어디에도 핵심이 없음을 발견한다.
