@@ -5,10 +5,10 @@ author: "라이샌더 스푸너"
 source: "반역은 없다: 권위 없는 헌법"
 cover: "No Treason"
 image: "img/spooner-no-treason-studio.webp"
-coverEdition: "No Treason and A Letter to Thomas F. Bayard, Ralph Myles Publisher, 1973 · Internet Archive 스캔 (인용 판본은 1870년 No. VI)"
-coverEditionUrl: "https://archive.org/details/notreasonandlett0000lysa"
+coverEdition: "No Treason No. VI: The Constitution of No Authority, Boston: published by the author, 1870 · Internet Archive 스캔 (속표지)"
+coverEditionUrl: "https://archive.org/details/1870NoTreasonVITheConstitutionOfNoAuthorityLysanderSpooner"
 meta: "1870 · No Treason No. VI 〈권위 없는 헌법〉 · 제6절 · 원문 발췌"
-url: "https://www.gutenberg.org/cache/epub/36145/pg36145.txt#:~:text=A%20man%20is%20none%20the%20less%20a%20slave"
+url: "https://archive.org/details/1870NoTreasonVITheConstitutionOfNoAuthorityLysanderSpooner"
 titleEn: "No Treason, No. VI: The Constitution of No Authority"
 authorEn: "Lysander Spooner"
 metaEn: "1870 · No Treason No. VI: The Constitution of No Authority · Sec. VI · Original excerpt"
@@ -25,7 +25,7 @@ order: 33
 >
 > The right of absolute and irresponsible dominion is the right of property, and the right of property is the right of absolute, irresponsible dominion. The two are identical; the one necessarily implying the other. Neither can exist without the other. If, therefore, Congress have that absolute and irresponsible law-making power, which the Constitution—according to their interpretation of it—gives them, it can only be because they own us as property. If they own us as property, they are our masters, and their will is our law. If they do not own us as property, they are not our masters, and their will, as such, is of no authority over us.
 
-[이 대목 원문](https://www.gutenberg.org/cache/epub/36145/pg36145.txt#:~:text=A%20man%20is%20none%20the%20less%20a%20slave)
+[이 대목 원문](https://archive.org/details/1870NoTreasonVITheConstitutionOfNoAuthorityLysanderSpooner)
 
 ### 한국어 번역
 
