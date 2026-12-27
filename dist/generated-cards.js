@@ -1086,5 +1086,66 @@ export const initial = [
         ]
       }
     ]
+  },
+  {
+    "registeredOn": "2026-12-27",
+    "kind": "book",
+    "author": "한스-헤르만 호페",
+    "source": "The Great Fiction · 〈국가와 전쟁에 대한 성찰〉",
+    "cover": "The Great Fiction",
+    "image": "img/hoppe-great-fiction-studio.webp",
+    "coverEdition": "The Great Fiction, Second Expanded Edition, Mises Institute, 2021",
+    "coverEditionUrl": "https://mises.org/library/book/great-fiction",
+    "meta": "2006/2021 · 제15장 〈Reflections on State and War〉 · 원문 발췌",
+    "url": "https://mises.org/online-book/great-fiction-second-expanded-edition/15-reflections-state-and-war",
+    "titleKo": "한스-헤르만 호페 — 민주주의는 자유와 아무 관련이 없다",
+    "titleEn": "The Great Fiction: Reflections on State and War",
+    "authorEn": "Hans-Hermann Hoppe",
+    "metaEn": "2006/2021 · Ch. 15 “Reflections on State and War” · Original excerpt",
+    "order": 35,
+    "resetHighlights": {
+      "english-0": "Democracy has nothing to do with freedom. Democracy is a soft variant of communism, and rarely in the history of ideas has it been taken for anything else.",
+      "korean-0": "민주주의는 자유와 아무 관련이 없다. 민주주의는 공산주의의 연성 변종이며, 사상사에서 그것이 다른 무언가로 여겨진 일은 드물다."
+    },
+    "markdown": "cards/hoppe-reflections-on-state-and-war.md",
+    "quotes": [
+      {
+        "text": "Democracy has nothing to do with freedom. Democracy is a soft variant of communism, and rarely in the history of ideas has it been taken for anything else.",
+        "excerpt": "First, the theory involves a conceptual conflation of democracy and liberty (freedom) that can only be called scandalous, especially coming from self-proclaimed libertarians. The foundation and cornerstone of liberty is the institution of private property; and private—exclusive—property is logically incompatible with democracy—majority rule. **Democracy has nothing to do with freedom. Democracy is a soft variant of communism, and rarely in the history of ideas has it been taken for anything else.** Incidentally, before the outbreak of the democratic age, i.e., until the beginning of the 20th century, government (state) tax-expenditures (combining all levels of government) in Western European countries constituted somewhere between 7 and 15% of national product, and in the still young United States even less. Less than a hundred years of full-blown majority rule have increased this percentage to about 50% in Europe and 40% in the United States.",
+        "reference": "https://mises.org/online-book/great-fiction-second-expanded-edition/15-reflections-state-and-war",
+        "translation": [
+          "첫째, 이 이론은 민주주의와 자유(freedom)를 개념적으로 혼동하고 있는데, 특히 스스로 자유지상주의자라 부르는 이들에게서 이런 일이 나온다는 점은 그야말로 개탄스럽다. 자유의 토대이자 주춧돌은 사유재산 제도이며, 사적이고 배타적인 재산권은 다수결 통치인 민주주의와 논리적으로 양립할 수 없다. **민주주의는 자유와 아무 관련이 없다. 민주주의는 공산주의의 연성 변종이며, 사상사에서 그것이 다른 무언가로 여겨진 일은 드물다.** 덧붙여 말하자면, 민주주의 시대가 도래하기 전, 곧 20세기 초까지 서유럽 국가들의 정부(국가) 조세 지출(모든 층위의 정부를 합산)은 국민생산의 약 7~15% 수준이었고, 아직 신생국이었던 미국에서는 그보다도 적었다. 전면적인 다수결 통치가 100년도 채 지나지 않아 이 비율은 유럽에서 약 50%, 미국에서 40%까지 불어났다."
+        ]
+      }
+    ]
+  },
+  {
+    "registeredOn": "2026-12-27",
+    "kind": "other",
+    "author": "아인 랜드",
+    "source": "휴 맥레넌에게 보낸 서한 (Letter 131)",
+    "cover": "Letter to Hugh MacLennan",
+    "meta": "1944년 3월 19일 · Ayn Rand Archives (Letter 131) · 원문 발췌",
+    "url": "https://aynrand.org/archives/letters/letter-131/",
+    "titleKo": "아인 랜드 — 집단주의의 피상적인 변형들",
+    "titleEn": "Letter to Hugh MacLennan (March 19, 1944)",
+    "authorEn": "Ayn Rand",
+    "metaEn": "March 19, 1944 · Ayn Rand Archives, Letter 131 · Original excerpt",
+    "order": 36,
+    "resetHighlights": {
+      "english-0": "Fascism, Nazism, Communism and Socialism are only superficial variations of the same monstrous theme—collectivism.",
+      "korean-0": "파시즘, 나치즘, 공산주의, 사회주의는 모두 같은 괴물 같은 주제인 집단주의의 피상적인 변형에 불과하다."
+    },
+    "markdown": "cards/ayn-rand-letter-hugh-maclennan.md",
+    "quotes": [
+      {
+        "text": "Fascism, Nazism, Communism and Socialism are only superficial variations of the same monstrous theme—collectivism.",
+        "excerpt": "Do you think it is a mere co-incidence that all the Fascist leaders are ex-socialists? Mussolini, Hitler, Laval, Oswald Mosley and all the lesser ones. **Fascism, Nazism, Communism and Socialism are only superficial variations of the same monstrous theme—collectivism.**",
+        "reference": "https://aynrand.org/archives/letters/letter-131/",
+        "translation": [
+          "파시스트 지도자들이 모두 전직 사회주의자라는 것이 단순한 우연이라고 생각하는가? 무솔리니, 히틀러, 라발, 오즈월드 모즐리, 그리고 그 밖의 덜 알려진 인물들까지 모두 그렇다. **파시즘, 나치즘, 공산주의, 사회주의는 모두 같은 괴물 같은 주제인 집단주의의 피상적인 변형에 불과하다.**"
+        ]
+      }
+    ]
   }
 ];
